@@ -1,0 +1,25 @@
+# One measurement, no training: self-play's seed 2 as saved at step 200, asked what the programs print that the challengers of self-play's seeds 2 and 3
+# wrote after step 200, 50 from each 40 steps, none of them ever practised by its own run's solver
+# (scripts/duel_programs.py --after 200; levels 1 to 3 are seed 2's steps 201-240, 241-280, 281-300, levels 4 to 6
+# seed 3's 201-240, 241-280, 281-288). No battery. Room for a long trace, as on the upper ladder.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 3000
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0
+solver_samples = 4
+engine_memory = 0.35
+init_from = "runs/duel/selfplay-s2/adapter-0200"
+
+[measure]
+programs_from = "configs/duel/programs/selfplay-late.json"
+proposals = 0
+
+[battery]
+per_family = 0
+standard = 0

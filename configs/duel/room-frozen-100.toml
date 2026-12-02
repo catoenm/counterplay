@@ -1,0 +1,25 @@
+# One measurement, no training: the control's seed 1 as saved at step 100, with more room for every answer.
+# Room: do the top ladder levels and the unfinished battery answers come back when an answer may be twice as long?
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 1536     # the ladder's answers get twice the room of the training runs (768)
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0                   # no pool is written: nothing is practised
+solver_samples = 4
+engine_memory = 0.35
+init_from = "runs/duel/frozen-s1/adapter-0100"
+
+[measure]
+per_level = 40
+proposals = 0
+
+[battery]
+version = 2
+per_family = 60
+standard = 300
+max_tokens = 1800

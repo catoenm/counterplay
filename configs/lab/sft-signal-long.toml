@@ -1,0 +1,28 @@
+# Supervised positive control, second attempt. The first (sft-signal, 48 updates,
+# adapters on the last 8 blocks) only learned the signal bot's action frequencies.
+# This one has four times the labelled decisions and adapters on every block, and
+# evaluates the model's top choice so agreement compares directly with the
+# no-state baselines (0.35 always "hold", 0.46 knowing only the menu size).
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0                 # 0 adapts every block
+train_batch_tokens = 4096       # gradients now reach every block, which needs more memory per token
+
+[train]
+mode = "sft"
+teacher = "signal"
+updates = 192
+games_per_update = 4
+examples_per_update = 256
+lineup = ["signal", "random", "signal", "random"]
+learning_rate = 2e-4
+checkpoint_every = 48
+
+[eval]
+every = 48
+dev_families = 8
+final_families = 32
+greedy = true

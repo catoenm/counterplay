@@ -1,0 +1,60 @@
+# Self-play with promotion: the recipe of selfplay-long.toml, except that a best model is kept.
+#
+# Without promotion, two seeds gained in one generation and gave part of it back in the next: each
+# generation was built on the last whether or not it was better. Here a new generation replaces the
+# best model only if it earned more than the best did in the best's own seat (64 games against 32);
+# otherwise it is dropped and the next one trains from the best again, on new games. The finished
+# run then plays its best model against generation 0 on game seeds that had no part in the choosing.
+#
+# Set selfplay.max_minutes from the pod's deadline (the deadline minus about 60 minutes: setup, the
+# last measuring and the closing check). Needs runs/grpo/imitate-qwen35-2b-s1/imitation here.
+[market]
+rounds = 32
+
+[shifted_market]
+jump_probability = 0.08          # news twice as often
+noise_rate = 6.0                 # half as much again of the uninformed trading
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192
+context_tokens = 2048
+
+[reward]
+kind = "trading"
+horizon = 1                      # the rest of the round and one more: every replayed turn is a model call
+unreadable_cost = 1.0
+
+[train]
+init_from = "runs/grpo/imitate-qwen35-2b-s1/imitation"
+steps = 30                       # per generation: 120 situations, 8 answers each
+max_minutes = 30
+generations = 8                  # answers sampled per situation (not self-play generations)
+situations_per_step = 4
+learning_rate = 1e-5
+mask_truncated = false
+engine_memory = 0.25
+engine_sleeps = false
+
+[selfplay]
+generations = 10
+max_minutes = 240
+games = 20
+per_game = 8                     # 160 situations a generation
+versus_families = 32             # 64 games of one new seat among three old ones, paired with 32 all-old games
+null_check = true
+promote = true                   # keep a best model; a generation that does not beat it is dropped
+players_memory = 0.2
+rival_memory = 0.4
+
+[server]
+memory = 0.45
+
+[eval]
+dev_families = 8
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []
+after = ["plain"]
+plain_tokens = 192

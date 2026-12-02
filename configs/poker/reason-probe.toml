@@ -1,0 +1,36 @@
+# A short trial of reasoning self-play on a rented GPU, before any long run. It answers:
+#   - does the untrained model finish its reasoning and name a legal action in Kuhn poker, and in how many tokens?
+#   - where does it start on the battery of unrelated questions (too easy or too hard to show a change)?
+#   - how long do a training step and a measurement take?
+#   - do the pieces that are new on a GPU work: sampling from the trainer's own engine at checkpoints,
+#     and training on reasoned answers scored by exact action values?
+# Six steps teach nothing; the numbers that matter here are the starting ones and the timings.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = true
+max_completion_tokens = 1024     # reasoning and the one-word answer together
+context_tokens = 2304
+
+[train]
+game = "kuhn"
+reasoning = true
+steps = 6
+max_minutes = 30
+answers = 8
+points_per_step = 12             # every decision point of Kuhn poker, each step
+learning_rate = 1e-5
+rival = "latest"
+pull = 0.1
+table_samples = 8
+refresh = 2
+engine_memory = 0.35
+
+[measure]
+every = 3
+table_samples = 16
+held_out = []
+
+[battery]
+per_family = 20                  # 180 generated questions
+standard = 60                    # and 60 GSM8K problems
+max_tokens = 1536

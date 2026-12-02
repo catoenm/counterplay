@@ -1,0 +1,30 @@
+# One measurement, no training, of an adapter saved by a stakes-selfplay run: the stakes tables it is always measured at, the same tables told as
+# another story (stakes.describe_story), and three games it never trained at. All five others-*.toml are the same
+# measurement; the name says which runs' adapters it is for, and the adapter is chosen at launch:
+#     ... go configs/poker/others-selfplay.toml --seeds 2 --set 'train.init_from="runs/poker/stakes-selfplay-s2/adapter-0200"'
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "stakes"
+cards = 5
+reasoning = true
+style = "brief"
+steps = 0                        # nothing is trained: one measurement
+points_per_step = 20
+rival = "latest"
+pull = 0.5
+min_reason_words = 25
+engine_memory = 0.35
+
+[measure]
+table_samples = 32
+tables = 4
+other_cards = [3, 7]
+other_games = ["kuhn", "leduc-1-raise", "leduc"]   # never trained at: classic Kuhn (J, Q, K), and two-round Leduc
+retold = true                    # the fixed tables as the traders' story, with none of a card game's words
+keep_all = true
+held_out = []

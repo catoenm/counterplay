@@ -1,0 +1,40 @@
+# The same probe as stakes-probe-2b-brief.toml on the base model: Qwen3.5-2B before any instruction tuning. The
+# published transfer from self-play (SPIRAL) is large on a model that was never trained to reason and 1 to 2
+# points on one that was, so this is where an effect should be easiest to see, if the base model can answer
+# in the format at all. That is what this probe finds out. Its tokenizer ends text on "<|endoftext|>", so the
+# end of a chat turn is given explicitly.
+[model]
+name = "Qwen/Qwen3.5-2B-Base"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+end_of_turn = "<|im_end|>"
+
+[train]
+game = "stakes"
+cards = 5
+reasoning = true
+style = "brief"
+steps = 6
+max_minutes = 50
+answers = 8
+points_per_step = 20
+learning_rate = 1e-5
+rival = "latest"
+pull = 0.5
+min_reason_words = 25
+engine_memory = 0.6              # at 0.35 the engine found no memory for its cache with this model (it started fine with the instruct one)
+
+[measure]
+every = 6
+table_samples = 24
+tables = 4
+other_cards = [3, 7]
+keep_all = true
+held_out = []
+
+[battery]
+version = 2
+per_family = 60
+standard = 300
+max_tokens = 900

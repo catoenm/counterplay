@@ -1,0 +1,27 @@
+# The first paid look, on the untrained model: can it write valid programs, how hard are they for it, where on the
+# ladder does it stand, do answers finish, and how long does a step take. Four steps, to time them.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 512
+context_tokens = 2048
+
+[train]
+challenger = "latest"
+steps = 4
+max_minutes = 0
+answers = 8
+challenger_prompts = 6           # 48 programs asked for at each step (self-play only)
+solver_prompts = 14              # 112 practised answers at each step, the same in both settings
+solver_samples = 8
+start_pool = 150
+pool = 300
+learning_rate = 3e-5
+save_every = 0
+engine_memory = 0.35
+
+[measure]
+every = 4
+per_level = 30
+proposals = 64
+keep_all = true

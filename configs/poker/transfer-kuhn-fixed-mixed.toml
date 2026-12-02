@@ -1,0 +1,34 @@
+# transfer-kuhn-mixed.toml against an opponent that plays at random and never changes: the control arm of
+# the repaired experiment. Same pull toward mixed play (0.5) and the same floor on reasoning.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "kuhn"
+reasoning = true
+style = "brief"
+steps = 300
+max_minutes = 320
+answers = 8
+points_per_step = 12
+learning_rate = 1e-5
+rival = "random"                 # a fixed opponent: uniformly random play, never changing
+pull = 0.5
+table_samples = 16
+refresh = 2
+min_reason_words = 25
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 20
+table_samples = 48
+held_out = []
+
+[battery]
+per_family = 60
+standard = 300
+max_tokens = 900

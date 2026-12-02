@@ -1,0 +1,50 @@
+# Stage two: learning from profit, starting from the imitation model instead of the untrained one.
+#
+# The first profit run started from the untrained model, whose orders lose money on average, and
+# learned only to stop trading (docs/exchange.md). Three things are different here:
+#   - the start already trades like the teacher, so answers to a situation are variations of
+#     sensible orders and doing nothing is no longer the best of them;
+#   - a line that is not an order costs a dollar, so a malformed answer is no longer free;
+#   - the steps are four times smaller (5e-6 against 2e-5).
+#
+# Needs runs/grpo/imitate-qwen35-2b-s1/imitation (from imitate-qwen35-2b.toml) on this machine;
+# the launcher sends it up. Sized for one 48 GB A40 with a 2-hour deadline.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192
+context_tokens = 2048
+
+[situations]
+games = 140                      # 1,120 situations from scripted games, one use each over 280 steps
+per_game = 8
+
+[reward]
+kind = "trading"
+horizon = 2
+futures = 4
+continuation = "both"            # the replay continues with the teacher: an answer is scored as one step away from it
+unreadable_cost = 1.0
+
+[train]
+init_from = "runs/grpo/imitate-qwen35-2b-s1/imitation"
+steps = 280
+max_minutes = 72                 # keeps the run inside its deadline whatever the step time turns out to be
+generations = 8
+situations_per_step = 4
+learning_rate = 5e-6
+mask_truncated = false
+engine_sleeps = false            # fine on a 48 GB card; on 24 GB pass --set train.engine_sleeps=true
+
+[eval]
+dev_families = 8
+final_families = 16
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []
+after = ["plain"]                # the start and the end are both scored this way, on both panels
+plain_tokens = 192
+final_panel = true

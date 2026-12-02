@@ -1,0 +1,52 @@
+# Smoke test of self-play: one short generation, to find out whether the new moving parts work on a
+# rented GPU before a long run is paid for. New on a GPU here: two models served at once, a served
+# model sharing the card with the trainer, games in which the model plays every seat, and replays
+# whose turns are written by a served model. The numbers it prints mean little: games are half
+# length and training is four steps.
+#
+# Needs runs/grpo/imitate-qwen35-2b-s1/imitation on this machine; the launcher sends it up.
+[market]
+rounds = 16
+
+[shifted_market]
+jump_probability = 0.08          # news twice as often
+noise_rate = 6.0                 # half as much again of the uninformed trading
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192
+context_tokens = 2048
+
+[reward]
+kind = "trading"
+horizon = 1                      # the rest of the round and one more: every replayed turn is a model call
+unreadable_cost = 1.0
+
+[train]
+init_from = "runs/grpo/imitate-qwen35-2b-s1/imitation"
+steps = 4
+generations = 8                  # answers sampled per situation (not self-play generations)
+situations_per_step = 4
+learning_rate = 1e-5
+mask_truncated = false
+engine_memory = 0.25
+engine_sleeps = false
+
+[selfplay]
+generations = 1
+games = 4
+per_game = 8
+players_memory = 0.2
+rival_memory = 0.4
+
+[server]
+memory = 0.45
+
+[eval]
+dev_families = 4
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []
+after = ["plain"]
+plain_tokens = 192

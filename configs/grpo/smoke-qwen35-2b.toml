@@ -1,0 +1,35 @@
+# Smoke test of the new training stack on Qwen3.5-2B. It answers three questions and nothing more:
+# does the stack install and run on a rented GPU, how does the untrained model play with and
+# without reasoning, and do a few training steps fit in memory and at what speed.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = true
+max_completion_tokens = 768
+context_tokens = 3072            # a prompt is bounded at roughly 1,500 tokens (see text.render)
+
+[situations]
+games = 8                        # 64 situations; six steps use 24
+per_game = 8
+
+[reward]
+kind = "trading"
+horizon = 2
+futures = 4
+continuation = "both"
+
+[train]
+steps = 6
+generations = 8
+situations_per_step = 4
+learning_rate = 1e-5
+engine_sleeps = false            # fine on a 48 GB card; on 24 GB pass --set train.engine_sleeps=true
+
+[eval]
+dev_families = 2                 # half the development panel: enough to see how it plays and how fast
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = ["plain", "thinking"]
+after = ["thinking"]

@@ -1,0 +1,43 @@
+# The transfer experiment, repaired: transfer-kuhn-floor.toml with a ten times stronger pull toward mixed play.
+#
+# Why: in the six runs of 2026-11-24 the model settled within about 100 steps on betting and calling with any
+# card, and then stopped sampling the other actions. With 8 identical answers at a decision point there is no
+# score to compare and nothing to learn from: 90% and more of decision points gave no signal in the last 180
+# steps of four runs, and the one lesson that needs the card (fold a queen to a bet) was never learned
+# (docs/poker.md, "What the six runs showed"). The pull pays an answer for being unusual under the strategy
+# as read: at 0.5 an action never seen in 16 samples is worth 1.8 chips more, so every legal action keeps
+# being tried. The price is a ceiling: a strategy this mixed cannot get below about 0.11 chips a hand.
+#
+# Also new: each checkpoint keeps the strategy as read, and the first and last keep every battery reply.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "kuhn"
+reasoning = true
+style = "brief"
+steps = 300
+max_minutes = 320
+answers = 8
+points_per_step = 12
+learning_rate = 1e-5
+rival = "latest"                 # self-play
+pull = 0.5
+table_samples = 16
+refresh = 2
+min_reason_words = 25
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 20
+table_samples = 48
+held_out = []
+
+[battery]
+per_family = 60
+standard = 300
+max_tokens = 900

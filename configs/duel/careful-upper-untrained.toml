@@ -1,0 +1,25 @@
+# One measurement, no training: the untrained model with other words before each battery question (measure.battery_lead)
+# in place of "Work it out step by step, briefly.": how much of a gain would wording alone give? GSM8K in full and the generated questions.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 1536
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0                   # no pool is written: nothing is practised
+solver_samples = 4
+engine_memory = 0.35
+
+[measure]
+per_level = 1                    # the ladder's own prompt does not change, so it is kept short here
+proposals = 0
+battery_lead = "Work it out step by step, carefully, writing down each intermediate result and keeping track of everything that changes. "
+
+[battery]
+version = 2
+per_family = 60
+standard = 1319
+max_tokens = 1800

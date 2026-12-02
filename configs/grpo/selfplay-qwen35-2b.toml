@@ -1,0 +1,58 @@
+# Self-play in generations on the exchange game, from the imitation start.
+#
+# Each generation the model plays every seat of 20 games, trains on turns from those games with the
+# frozen current model writing every seat in the replays, and is then measured: one seat of it among
+# three of the generation before, against scripted strategies it never trains against, and on a
+# market with changed settings. docs/exchange.md says what each number means.
+#
+# Not run yet. Sized for one 48 GB A40: a generation is estimated at 45 minutes (to be corrected
+# from selfplay-smoke.toml), and the run stops starting generations once selfplay.max_minutes
+# would be passed. Needs runs/grpo/imitate-qwen35-2b-s1/imitation on this machine.
+[market]
+rounds = 32
+
+[shifted_market]
+jump_probability = 0.08          # news twice as often
+noise_rate = 6.0                 # half as much again of the uninformed trading
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192
+context_tokens = 2048
+
+[reward]
+kind = "trading"
+horizon = 1                      # the rest of the round and one more: every replayed turn is a model call
+unreadable_cost = 1.0
+
+[train]
+init_from = "runs/grpo/imitate-qwen35-2b-s1/imitation"
+steps = 30                       # per generation: 120 situations, 8 answers each
+max_minutes = 30
+generations = 8                  # answers sampled per situation (not self-play generations)
+situations_per_step = 4
+learning_rate = 1e-5
+mask_truncated = false
+engine_memory = 0.25
+engine_sleeps = false
+
+[selfplay]
+generations = 3
+max_minutes = 150                # with a 3-hour deadline: room for the last measuring and the copy back
+games = 20
+per_game = 8                     # 160 situations a generation
+versus_families = 16             # 32 games of one new seat among three old ones, paired with 16 all-old games
+players_memory = 0.2
+rival_memory = 0.4
+
+[server]
+memory = 0.45
+
+[eval]
+dev_families = 8
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []
+after = ["plain"]
+plain_tokens = 192

@@ -1,0 +1,39 @@
+# The control with another pool: the same solver practice as frozen.toml, drawn from 1,380 programs that the three
+# self-play runs' challengers wrote (60 from each 40 steps of each run, scripts/duel_programs.py --any), in place of
+# the pool the untrained model writes. None of them is among the 1,200 kept for asking (window-*.toml, late-*.toml).
+# The question: does one solver that practises all three challengers' programs, old and new, hold all three kinds,
+# and does that carry further on the benchmarks than the control's own pool does.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 768      # the probe: at 512, a quarter of ladder answers ran out of room (all of levels 9 and 10)
+context_tokens = 2048
+
+[train]
+challenger = "frozen"
+steps = 300
+max_minutes = 600                # longer programs than the control's, so longer answers; stop cleanly inside the pod deadline
+answers = 8
+challenger_prompts = 6           # 48 programs asked for at each step (self-play only)
+solver_prompts = 14              # 112 practised answers at each step, the same in both settings
+solver_samples = 4               # extra answers per new program, to score the challenger: half the probe's, for time
+start_pool = 0                   # no pool of its own
+pool_from = "configs/duel/programs/mixed-pool.json"
+floor = 0.25                     # the untrained model never solves 980 of the 1,380 (the six-step look): at the default 0.05 two
+                                 # draws a step would go to them, too few to find out when the solver has become able to
+pool = 300
+learning_rate = 3e-5
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 20
+per_level = 40
+proposals = 64
+
+[battery]
+version = 2                      # the far test: 660 generated questions and 300 of GSM8K (selfplay/battery)
+per_family = 60
+standard = 300
+max_tokens = 900
+every = 100

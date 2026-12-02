@@ -1,0 +1,24 @@
+# Reinforcement learning from profit against scripted opponents only.
+# This is the control arm for rl-selfplay.toml: same budget, no self-play.
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+
+[train]
+mode = "rl"
+updates = 96
+games_per_update = 16            # one learner seat per game: 16 x 32 = 512 decisions per update
+lineup = ["learner", "signal", "random", "signal"]
+rotate_seats = true
+learning_rate = 1e-4
+credit = "reward_to_go"
+baseline = "time"
+entropy_coef = 0.01
+checkpoint_every = 16
+
+[eval]
+every = 16
+dev_families = 8
+final_families = 32

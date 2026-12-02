@@ -1,0 +1,37 @@
+# Second leg of rl-fixed-small.toml: the same settings for 128 more updates, starting
+# from that run's final checkpoint (update 128).
+# Asks whether the policy, having dipped and climbed back to the signal bot's level
+# from profit alone, keeps climbing above the bot or only wanders around that level.
+#
+# Run it with --seeds 2. Training games are drawn from (seed, update number), so
+# seed 1 would replay the games the first leg already trained on. The evaluation
+# panels do not depend on the seed, so results stay comparable with the first leg.
+# A checkpoint start restores the adapter weights but not the optimizer's running
+# averages, so those restart here.
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0                  # must match the checkpoint: adapters on every block
+train_batch_tokens = 4096
+
+[train]
+mode = "rl"
+init_from = "runs/lab/rl-fixed-small-s1/checkpoints/update-00128"
+updates = 128
+games_per_update = 16            # one learner seat per game: 16 x 32 = 512 decisions per update
+lineup = ["learner", "signal", "random", "signal"]
+rotate_seats = true
+learning_rate = 2e-5
+steps_per_update = 4             # four optimizer steps of 128 decisions
+credit = "reward_to_go"
+baseline = "time"
+entropy_coef = 0.01
+checkpoint_every = 16
+
+[eval]
+every = 16
+dev_families = 8
+final_families = 32
+greedy = true                    # same evaluation as the supervised run it starts from

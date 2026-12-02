@@ -1,0 +1,27 @@
+# One measurement, no training, answers sampled at temperature 0.6: the untrained model, the battery with its reasoning channel on.
+# The reasoning channel: the battery asked with the model's own reasoning on and no "step by step, briefly" lead, to see how much of a
+# trained model's gain the untrained model gets from that channel alone, and whether a trained one keeps its gain with it.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 1536     # the ladder's answers get twice the room of the training runs (768)
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0                   # no pool is written: nothing is practised
+solver_samples = 4
+engine_memory = 0.35
+
+[measure]
+per_level = 40
+proposals = 0
+battery_thinking = true
+
+[battery]
+version = 2
+per_family = 60
+standard = 300
+max_tokens = 3500
+temperature = 0.6                # at 0 the reasoning goes round in circles and 85% of answers never finish (think-untrained.toml)

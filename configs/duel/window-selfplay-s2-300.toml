@@ -1,0 +1,25 @@
+# One measurement, no training: self-play's seed 2 at the end of its run, step 300, asked what the programs print that the three self-play runs' challengers wrote,
+# 50 from each 40 steps of each run, none of them ever practised by its own run's solver (scripts/duel_programs.py;
+# levels 1 to 7 are seed 1's steps 1-40 to 241-269, 8 to 13 seed 2's to step 220, 14 to 18 seed 3's to step 200).
+# No battery. Room for a long trace, as on the upper ladder.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 3000
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0
+solver_samples = 4
+engine_memory = 0.35
+init_from = "runs/duel/selfplay-s2/adapter"
+
+[measure]
+programs_from = "configs/duel/programs/selfplay-by-window.json"
+proposals = 0
+
+[battery]
+per_family = 0
+standard = 0

@@ -1,0 +1,38 @@
+# stakes-selfplay.toml with three times the learning rate. On Kuhn poker at 1e-5 the model took 160 to 200
+# steps to start reading its card; this checks whether a faster rate gets there sooner without harm.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "stakes"
+cards = 5
+reasoning = true
+style = "brief"
+steps = 600
+max_minutes = 760                # stop cleanly before a 13.5-hour pod deadline
+answers = 8
+points_per_step = 20             # every decision point of a five-card table
+learning_rate = 3e-5
+rival = "latest"                 # self-play
+pull = 0.5
+min_reason_words = 25
+save_every = 200
+engine_memory = 0.35
+
+[measure]
+every = 30
+table_samples = 24
+tables = 4
+other_cards = [3, 7]
+keep_all = true                  # every reply at every checkpoint, to read what changed and to show it
+held_out = []
+
+[battery]
+version = 2
+per_family = 60
+standard = 300
+max_tokens = 900
+every = 60

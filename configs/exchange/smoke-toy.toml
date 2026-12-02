@@ -1,0 +1,25 @@
+# Tiny random model, no download, CPU. Only checks that the whole loop runs:
+#   python -m selfplay.exchange_lab run configs/exchange/smoke-toy.toml --seed 1
+[market]
+rounds = 4
+
+[model]
+name = "toy"
+device = "cpu"
+trainable = "all"
+max_new_tokens = 32
+
+[train]
+mode = "sft"
+updates = 3
+games_per_update = 2
+examples_per_update = 8
+learning_rate = 1e-3
+checkpoint_every = 0
+
+[eval]
+every = 0
+dev_families = 1
+final_families = 1
+opponents = ["both"]
+candidate_seats = [0]

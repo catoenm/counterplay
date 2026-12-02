@@ -1,0 +1,29 @@
+# Self-play on Leduc hold'em from the untrained model, measured exactly.
+#
+# The model plays against its own latest strategy. Each step reads that strategy from the model's answer
+# probabilities at all 288 decision points, scores every action against it exactly, and trains on answers
+# sampled at 16 of the points. A small charge for already-likely choices (train.pull) pulls it toward
+# mixed play: an idealized learner with these scores cycles without it and improves steadily with it.
+#
+# Every 10 steps the strategy is measured, exactly: how much the best possible opponent would win from it
+# in Leduc, and in four games it never trains on (Kuhn poker; Leduc with four ranks, with smaller bets,
+# with three raises). No imitation step, no scripted opponent: the starting strategy is whatever the
+# untrained model answers.
+#
+# Not run yet. The step time on a GPU is unmeasured, so the run carries a time limit.
+[model]
+name = "Qwen/Qwen3.5-2B"
+
+[train]
+game = "leduc"
+steps = 600
+max_minutes = 80
+answers = 8
+points_per_step = 16
+learning_rate = 1e-5
+rival = "latest"
+pull = 0.3
+
+[measure]
+every = 10
+held_out = ["kuhn", "leduc-4-ranks", "leduc-small-bets", "leduc-3-raises"]

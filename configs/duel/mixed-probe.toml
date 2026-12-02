@@ -1,0 +1,33 @@
+# A short paid look at mixed.toml before the long runs: does the pool load and get scored, and how long is a step.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 768      # the probe: at 512, a quarter of ladder answers ran out of room (all of levels 9 and 10)
+context_tokens = 2048
+
+[train]
+challenger = "frozen"
+steps = 6
+max_minutes = 600                # longer programs than the control's, so longer answers; stop cleanly inside the pod deadline
+answers = 8
+challenger_prompts = 6           # 48 programs asked for at each step (self-play only)
+solver_prompts = 14              # 112 practised answers at each step, the same in both settings
+solver_samples = 4               # extra answers per new program, to score the challenger: half the probe's, for time
+start_pool = 0                   # no pool of its own
+pool_from = "configs/duel/programs/mixed-pool.json"
+pool = 300
+learning_rate = 3e-5
+save_every = 0
+engine_memory = 0.35
+
+[measure]
+every = 6
+per_level = 5
+proposals = 0
+
+[battery]
+version = 2                      # the far test: 660 generated questions and 300 of GSM8K (selfplay/battery)
+per_family = 0
+standard = 0
+max_tokens = 900
+every = 100

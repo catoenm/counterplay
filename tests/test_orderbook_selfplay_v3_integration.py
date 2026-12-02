@@ -1,0 +1,67 @@
+"""New tiny-CPU end-to-end wiring tests. They establish no Qwen/CUDA learning."""
+import tempfile
+from pathlib import Path
+import unittest
+from copy import deepcopy
+
+from tests.test_orderbook_selfplay_v3_policy import TinyV3
+from selfplay.orderbook_selfplay_v3.policy import rl_requests
+from selfplay.orderbook_selfplay_v3.schedule import calibration_specs, training_specs, evaluation_specs
+from selfplay.orderbook_selfplay_v3.experiment import collect_training_cohort, collect_evaluation_panel
+from selfplay.orderbook_selfplay_v3.run import Journal, optimizer_progress
+
+
+class SelfplayIntegrationTests(unittest.TestCase):
+    def test_real_cohort_native_sampling_and_batched_reward_step(self):
+        actor,learner=TinyV3('actor',batch_size=8),TinyV3('learner',batch_size=8)
+        with tempfile.TemporaryDirectory() as folder:
+            journal=Journal(Path(folder),'0'*64,10**12)
+            cohort=collect_training_cohort(training_specs(1),actor,actor.binding,journal=journal,prefix='cohort',max_batch_size=8)
+            requests=rl_requests(cohort)
+            self.assertEqual(len(requests),256)
+            self.assertEqual(len(cohort['episodes']),16)
+            self.assertTrue(all(e['learner_seats']==[0,1] for e in cohort['episodes']))
+            scores=actor.score_requests(requests,actor.binding)
+            intent=learner.rl_intent(cohort,scores,'integration-step')
+            journal.write('training/1/optimizer-intent.json',intent)
+            report=learner.rl_step(cohort,learner.binding,scores,intent)
+            journal.write('training/1/optimizer-result.json',report)
+            self.assertEqual(report['optimizer_steps'],1)
+            self.assertEqual(len(report['sampling_rescore_checks']),256)
+            self.assertEqual(len(report['gate_records']),512)
+            progress=optimizer_progress(folder)
+            self.assertEqual(progress['known_completed_optimizer_steps'],1)
+            self.assertEqual(progress['published_checkpoint_updates'],0)
+            self.assertFalse(progress['optimizer_outcome_unknown'])
+
+    def test_final_panel_cannot_be_accessed_early(self):
+        actor=TinyV3('actor',batch_size=8)
+        with tempfile.TemporaryDirectory() as folder:
+            journal=Journal(Path(folder),'0'*64,10**12)
+            with self.assertRaises(ValueError):
+                collect_evaluation_panel(evaluation_specs('final'),actor,actor.binding,panel='final',
+                    completed_training_updates=255,journal=journal,prefix='forbidden',max_batch_size=8)
+            self.assertEqual(len(actor.model.model.calls),0)
+
+    def test_native_evaluation_only_samples_one_seat(self):
+        actor=TinyV3('actor',batch_size=8)
+        with tempfile.TemporaryDirectory() as folder:
+            journal=Journal(Path(folder),'0'*64,10**12)
+            panel=collect_evaluation_panel(evaluation_specs('calibration',2),actor,actor.binding,panel='calibration',
+                completed_training_updates=0,journal=journal,prefix='eval',max_batch_size=8)
+            self.assertEqual(len(panel['episodes']),16)
+            self.assertEqual(len(actor.model.model.calls),16)
+            self.assertEqual(panel['evidence'],'saved_native_policy')
+
+    def test_unfinished_optimizer_intent_is_unknown_not_zero(self):
+        with tempfile.TemporaryDirectory() as folder:
+            journal=Journal(Path(folder),'0'*64,10**12)
+            journal.write('training/1/optimizer-intent.json',{'operation':'once'})
+            progress=optimizer_progress(folder)
+            self.assertTrue(progress['optimizer_outcome_unknown'])
+            self.assertIsNone(progress['retained_updates'])
+            with self.assertRaises(FileExistsError):
+                journal.write('training/1/optimizer-intent.json',{'operation':'again'})
+
+
+if __name__ == '__main__': unittest.main()

@@ -1,0 +1,26 @@
+# Scores the model trained by sft-both.toml (seed 1) on the final panel, without training.
+# That run reached its deadline during its last evaluation, so its final 96-game score is
+# computed here from the checkpoint it saved after update 128.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0
+train_batch_tokens = 4096
+infer_batch_tokens = 32768
+max_new_tokens = 128
+
+[train]
+mode = "sft"
+updates = 0                      # nothing is trained: the starting checkpoint is scored once
+init_from = "runs/exchange/sft-both-s1/checkpoints/update-00128"
+teacher = "both"
+
+[eval]
+every = 0
+dev_families = 1                 # the development panel was already scored during training
+final_families = 16
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+greedy = true

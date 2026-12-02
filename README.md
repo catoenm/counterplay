@@ -44,6 +44,7 @@ The run saves complete trajectories, exact action probabilities, source/schedule
 
 * [Literature review](docs/literature-review.md): proposer–solver methods, games, formal verification, recent curriculum research, and market simulation.
 * [Experiment plan](docs/research-plan.md): hypotheses, controls, evaluation gates and budget.
+* [Environments to investigate next](docs/next-environments.md): fraud versus detection, analyst versus auditor, and other financial self-play ideas not yet built.
 * [Market track](docs/market-track.md): order-book self-play, reward accounting and opponent evaluation.
 * [Reasoning calibration](docs/reasoning-calibration.md): controlled thinking-mode and token-budget follow-up.
 * [Reasoning results](docs/reasoning-results.md): paired accuracy, actual token cost and limitations.

@@ -1,0 +1,61 @@
+# Self-play with four times the data behind every training step, and promotion.
+#
+# Six seeds gained in their first generation of self-play and then stopped climbing: generations 2
+# to 8 were level with the one before. Each generation had trained on 120 situations, which is thin
+# for effects of a dollar or two a decision against a spread of about $17. Here a step averages
+# over 16 situations (128 answers) instead of 4, with the same number of steps and the same step
+# size, so each update is the same size and half as noisy. Everything else is selfplay-promote.toml.
+#
+# A generation is about four times the model calls of the earlier recipe, so this is sized for an
+# H100 (about 40 minutes a generation there; several hours each on an A40).
+# Needs runs/grpo/imitate-qwen35-2b-s1/imitation on this machine.
+[market]
+rounds = 32
+
+[shifted_market]
+jump_probability = 0.08          # news twice as often
+noise_rate = 6.0                 # half as much again of the uninformed trading
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192
+context_tokens = 2048
+
+[reward]
+kind = "trading"
+horizon = 1                      # the rest of the round and one more: every replayed turn is a model call
+unreadable_cost = 1.0
+
+[train]
+init_from = "runs/grpo/imitate-qwen35-2b-s1/imitation"
+steps = 30                       # per generation: 480 situations, 8 answers each
+max_minutes = 60
+generations = 8                  # answers sampled per situation (not self-play generations)
+situations_per_step = 16         # four times the situations behind every step: 128 answers
+learning_rate = 1e-5
+mask_truncated = false
+engine_memory = 0.25
+engine_sleeps = false
+
+[selfplay]
+generations = 8
+max_minutes = 240
+games = 60
+per_game = 8                     # 480 situations a generation
+versus_families = 32             # 64 games of one new seat among three old ones, paired with 32 all-old games
+null_check = true
+promote = true                   # keep a best model; a generation that does not beat it is dropped
+players_memory = 0.2
+rival_memory = 0.4
+
+[server]
+memory = 0.45
+
+[eval]
+dev_families = 8
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []
+after = ["plain"]
+plain_tokens = 192

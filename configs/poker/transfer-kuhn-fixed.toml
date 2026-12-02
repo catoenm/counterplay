@@ -1,0 +1,36 @@
+# The transfer experiment, control arm: transfer-kuhn.toml with one change. The scores are computed
+# against an opponent that plays at random and never changes, in place of the model's own latest strategy.
+# The model still plays Kuhn poker, reasons the same way and trains for as long; what is missing is an
+# opponent that improves with it. If self-play is what carries over to other tasks, this arm should show
+# less of it. (Published work reports no transfer from training against a fixed opponent.)
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "kuhn"
+reasoning = true
+style = "brief"
+steps = 300
+max_minutes = 320
+answers = 8
+points_per_step = 12
+learning_rate = 1e-5
+rival = "random"                 # a fixed opponent: uniformly random play, never changing
+pull = 0.05
+table_samples = 16
+refresh = 2
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 20
+table_samples = 48
+held_out = []
+
+[battery]
+per_family = 60
+standard = 300
+max_tokens = 900

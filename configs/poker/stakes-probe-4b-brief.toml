@@ -1,0 +1,37 @@
+# A probe of the stakes game (selfplay/poker/stakes.py) and the version-2 battery before any long run: where
+# the untrained 4B model starts, how long its answers are, and how long a training step and a measurement
+# take. Reasoning is asked for briefly, as in the Kuhn runs, with room for 400 tokens. Six training steps for the timings; the numbers that matter are the starting ones.
+[model]
+name = "Qwen/Qwen3.5-4B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+game = "stakes"
+cards = 5
+reasoning = true
+style = "brief"
+steps = 6
+max_minutes = 50
+answers = 8
+points_per_step = 20             # every decision point of a five-card table
+learning_rate = 1e-5
+rival = "latest"
+pull = 0.5
+min_reason_words = 25
+engine_memory = 0.3
+
+[measure]
+every = 6
+table_samples = 24
+tables = 4
+other_cards = [3, 7]
+keep_all = true
+held_out = []
+
+[battery]
+version = 2
+per_family = 60
+standard = 300
+max_tokens = 900

@@ -1,0 +1,30 @@
+# Self-play from profit with all four seats played by the current model, starting
+# from the supervised checkpoint that matches the signal bot, +30.90 per game
+# (sft-signal-steps, seed 1).
+# Same number of learner decisions per update as rl-fixed-warm.toml.
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0                  # must match the checkpoint: adapters on every block
+train_batch_tokens = 4096
+
+[train]
+mode = "rl"
+init_from = "runs/lab/sft-signal-steps-s1/checkpoints/update-00192"
+updates = 64
+games_per_update = 4             # four learner seats per game: 4 x 4 x 32 = 512 decisions per update
+lineup = ["learner", "learner", "learner", "learner"]
+learning_rate = 1e-4
+steps_per_update = 4             # four optimizer steps of 128 decisions
+credit = "reward_to_go"
+baseline = "time"
+entropy_coef = 0.01
+checkpoint_every = 16
+
+[eval]
+every = 16
+dev_families = 8
+final_families = 32
+greedy = true                    # same evaluation as the supervised run it starts from

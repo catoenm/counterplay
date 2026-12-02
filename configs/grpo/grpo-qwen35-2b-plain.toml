@@ -1,0 +1,45 @@
+# Learning from profit on the exchange game with reasoning off: Qwen3.5-2B writes its orders
+# directly and is trained on single decisions scored by replay.
+#
+# Why reasoning is off: the smoke test (2026-11-23) showed that with reasoning on, every answer
+# was still reasoning when its 768 tokens ran out, so no answer held an order and no training
+# step had anything to learn from. Without reasoning the untrained model does write orders
+# (and loses money with them), which is what training needs.
+#
+# Sized for one 48 GB A40 with a 2-hour deadline: the training stage stops itself after 70
+# minutes, which leaves room for setup, both evaluations and the copy back.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 192      # room for sixteen order lines
+context_tokens = 2048            # a prompt is bounded at roughly 1,500 tokens (see text.render)
+
+[situations]
+games = 120                      # 960 situations from scripted games, one use each over 240 steps
+per_game = 8
+
+[reward]
+kind = "trading"
+horizon = 2
+futures = 4
+continuation = "both"
+
+[train]
+steps = 240
+max_minutes = 70                 # the step time without reasoning is not measured yet; this keeps the run inside its deadline
+generations = 8
+situations_per_step = 4
+learning_rate = 2e-5
+mask_truncated = false           # the untrained model fills all its room with orders; those answers must count
+engine_sleeps = false            # fine on a 48 GB card; on 24 GB pass --set train.engine_sleeps=true
+
+[eval]
+dev_families = 8                 # scoring without reasoning is quick, so use eight game seeds (1,536 turns) instead of four
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = ["plain"]
+after = ["plain"]
+plain_tokens = 192

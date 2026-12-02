@@ -1,0 +1,33 @@
+# Supervised positive control for the exchange game: can the model learn, through the
+# text prompt, to write the orders of the scripted "both" strategy (take mispriced
+# orders, then keep buy and sell orders resting), and earn what it earns?
+# Examples come from games between the four scripted styles, so the model sees the
+# kinds of books each of them leaves.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0                  # adapters on every block
+train_batch_tokens = 4096        # a prompt is about 920 tokens and an answer about 60
+infer_batch_tokens = 32768
+max_new_tokens = 128
+
+[train]
+mode = "sft"
+updates = 128
+games_per_update = 4             # 4 games x 4 seats x 32 rounds = 512 turns, of which 256 are used
+examples_per_update = 256
+steps_per_update = 16            # sixteen optimizer steps of 16 examples
+lineup = ["both", "taker", "maker", "sniper"]
+teacher = "both"
+learning_rate = 1e-4
+checkpoint_every = 32
+
+[eval]
+every = 32
+dev_families = 4
+final_families = 16
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+greedy = true

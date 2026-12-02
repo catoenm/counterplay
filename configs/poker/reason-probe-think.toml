@@ -1,0 +1,27 @@
+# Measurement only, no training: does the model's own reasoning channel finish if it is given four times the
+# room? The first probe gave it 1,024 tokens in the game and 1,536 on the battery, and 99% and 86% of replies
+# were still reasoning at the end. Here both get 4,096.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = true
+max_completion_tokens = 4096
+context_tokens = 4608
+
+[train]
+game = "kuhn"
+reasoning = true
+style = "think"
+steps = 0
+max_minutes = 40
+table_samples = 4
+engine_memory = 0.5
+
+[measure]
+every = 1
+table_samples = 8
+held_out = []
+
+[battery]
+per_family = 20
+standard = 60
+max_tokens = 4096

@@ -1,0 +1,22 @@
+# Supervised positive control: can the model learn the profitable signal strategy
+# through this prompt and action menu at all? States come from scripted games.
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+
+[train]
+mode = "sft"
+teacher = "signal"
+updates = 48
+games_per_update = 4
+examples_per_update = 256
+lineup = ["signal", "random", "signal", "random"]   # who generates the states the teacher labels
+learning_rate = 2e-4
+checkpoint_every = 16
+
+[eval]
+every = 16
+dev_families = 8
+final_families = 32

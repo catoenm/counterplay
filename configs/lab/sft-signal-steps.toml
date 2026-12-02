@@ -1,0 +1,29 @@
+# Supervised positive control, third attempt. Identical to sft-signal-long (same
+# games, same labelled decisions, adapters on every block) except that each
+# update's 256 examples are split into 16 optimizer steps of 16 examples instead
+# of one step of 256. The earlier runs took only 48 and 192 optimizer steps in
+# total and stayed at the no-state baselines; this one takes 3,072.
+[env]
+max_rounds = 32
+
+[model]
+name = "Qwen/Qwen3-1.7B"
+lora_layers = 0
+train_batch_tokens = 4096
+
+[train]
+mode = "sft"
+teacher = "signal"
+updates = 192
+games_per_update = 4
+examples_per_update = 256
+steps_per_update = 16
+lineup = ["signal", "random", "signal", "random"]
+learning_rate = 2e-4
+checkpoint_every = 48
+
+[eval]
+every = 48
+dev_families = 8
+final_families = 32
+greedy = true

@@ -1,0 +1,39 @@
+# Stage one of learning from profit: teach Qwen3.5-2B to write what the scripted "both" strategy
+# writes, so that the profit stage starts from orders worth comparing. No profit training here.
+#
+# The run ends with the imitation model scored on both panels and its adapter in
+# runs/grpo/imitate-qwen35-2b-s1/imitation, which grpo-from-imitation.toml starts from.
+#
+# Sized for one 48 GB A40 with a 75-minute deadline: the imitation stage stops itself after 28
+# minutes whatever its speed (not measured yet on this model), leaving room for setup, the
+# merge, both scorings and the copy back.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false                 # a scripted teacher has no reasoning to imitate
+max_completion_tokens = 192
+context_tokens = 2048            # a prompt is bounded at roughly 1,500 tokens (see text.render)
+
+[imitation]
+steps = 500                      # 8,000 examples; the earlier imitation run had most of its level by 8,000
+max_minutes = 28
+batch = 8                        # with accumulate = 2, a step learns from 16 examples; 16 at once ran out of memory
+accumulate = 2
+learning_rate = 1e-4
+teacher = "both"
+per_game = 16                    # 500 scripted games
+
+[train]
+steps = 0                        # no profit stage in this run
+
+[eval]
+dev_families = 8
+final_families = 16
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = []                      # the untrained model is already scored on this panel: -$28.73 a game
+after = ["plain"]
+plain_tokens = 192
+final_panel = true

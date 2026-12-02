@@ -1,0 +1,33 @@
+# The control for selfplay.toml: the same solver practice, drawn only from the pool the untrained model wrote before
+# training. No challenger prompts, so a step is 14 prompts where self-play's is 20.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 768      # the probe: at 512, a quarter of ladder answers ran out of room (all of levels 9 and 10)
+context_tokens = 2048
+
+[train]
+challenger = "frozen"
+steps = 300
+max_minutes = 480                # the control has fewer prompts a step; stop cleanly inside a 9-hour pod deadline
+answers = 8
+challenger_prompts = 6           # 48 programs asked for at each step (self-play only)
+solver_prompts = 14              # 112 practised answers at each step, the same in both settings
+solver_samples = 4               # extra answers per new program, to score the challenger: half the probe's, for time
+start_pool = 200
+pool = 300
+learning_rate = 3e-5
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 20
+per_level = 40
+proposals = 64
+
+[battery]
+version = 2                      # the far test: 660 generated questions and 300 of GSM8K (selfplay/battery)
+per_family = 60
+standard = 300
+max_tokens = 900
+every = 100

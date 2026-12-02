@@ -1,0 +1,2702 @@
+[
+ {
+  "level": 1,
+  "source": "n = 99\nfor k in range(2, n - 3, 3):\n    n += k - 1\nprint(n - 4)",
+  "output": 1615,
+  "run": "selfplay-s2",
+  "born": 208,
+  "first_share": 1.0,
+  "steps": 67
+ },
+ {
+  "level": 1,
+  "source": "n = 96\ni = 5\nfor j in range(3, n - 2, 5):\n    i -= 1\n    n += j - 2\nprint(n - i * 2 - 3)",
+  "output": 995,
+  "run": "selfplay-s2",
+  "born": 233,
+  "first_share": 1.0,
+  "steps": 61
+ },
+ {
+  "level": 1,
+  "source": "n = 97\nfor k in range(3, n - 3, 4):\n    n += k - 2\nprint(n + 3)",
+  "output": 1135,
+  "run": "selfplay-s2",
+  "born": 204,
+  "first_share": 1.0,
+  "steps": 49
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 4\nfor j in range(i, n - 9, 3):\n    i += 5\n    n += j + 2\nprint(n)",
+  "output": 1399,
+  "run": "selfplay-s2",
+  "born": 215,
+  "first_share": 0.75,
+  "steps": 88
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ni = 5\nfor j in range(i, n - 7, 5):\n    i += 1\n    n += j + 2\nprint(n)",
+  "output": 893,
+  "run": "selfplay-s2",
+  "born": 207,
+  "first_share": 1.0,
+  "steps": 55
+ },
+ {
+  "level": 1,
+  "source": "n = 95\ni = 3\nfor j in range(3, n - 3, 4):\n    i += 2\n    n -= j + 2\nprint(n - i + 4)",
+  "output": -1077,
+  "run": "selfplay-s2",
+  "born": 229,
+  "first_share": 0.75,
+  "steps": 73
+ },
+ {
+  "level": 1,
+  "source": "n = 92\ni = 2\nfor j in range(2, n - 1, 3):\n    i += 3\n    n += 2 * j - 2\nprint(n - i + 5)",
+  "output": 2675,
+  "run": "selfplay-s2",
+  "born": 226,
+  "first_share": 1.0,
+  "steps": 94
+ },
+ {
+  "level": 1,
+  "source": "n = 74\ni = 5\nfor j in range(4, n - 4, 2):\n    i += 1\n    n -= j - 1\nprint(n - i + 7)",
+  "output": -1112,
+  "run": "selfplay-s2",
+  "born": 227,
+  "first_share": 1.0,
+  "steps": 103
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ns = 0\nfor i in range(3, n - 6, 2):\n    s += i * 2 + 1\nprint(n + s - 1)",
+  "output": 4006,
+  "run": "selfplay-s2",
+  "born": 237,
+  "first_share": 1.0,
+  "steps": 90
+ },
+ {
+  "level": 1,
+  "source": "n = 95\ni = 2\nfor j in range(5, n - 6, 3):\n    i += 2\n    n += j + 1\nprint(n - i * 2 + 3)",
+  "output": 1284,
+  "run": "selfplay-s2",
+  "born": 221,
+  "first_share": 0.5,
+  "steps": 88
+ },
+ {
+  "level": 1,
+  "source": "n = 98\nfor i in range(3, n - 7, 4):\n    n -= i + 1\nprint(n - 4)",
+  "output": -918,
+  "run": "selfplay-s2",
+  "born": 212,
+  "first_share": 1.0,
+  "steps": 47
+ },
+ {
+  "level": 1,
+  "source": "n = 95\nfor k in range(3, n - 5, 5):\n    n += k * 2\nprint(n)",
+  "output": 1733,
+  "run": "selfplay-s2",
+  "born": 206,
+  "first_share": 0.75,
+  "steps": 39
+ },
+ {
+  "level": 1,
+  "source": "n = 96\ni = 4\nfor j in range(3, n - 6, 4):\n    i += 3\n    n += 2 * j - 3\nprint(n - i * 5 + 2)",
+  "output": 1662,
+  "run": "selfplay-s2",
+  "born": 228,
+  "first_share": 1.0,
+  "steps": 70
+ },
+ {
+  "level": 1,
+  "source": "n = 98\ni = 4\nfor j in range(i, n - 8, 4):\n    i += 1\n    n -= j + 3\nprint(n - 1)",
+  "output": -981,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 70
+ },
+ {
+  "level": 1,
+  "source": "n = 84\ni = 3\nfor j in range(i, n - 5, 2):\n    i += 2\n    n += j - 3\nprint(n - i * 4 - 2)",
+  "output": 1172,
+  "run": "selfplay-s2",
+  "born": 222,
+  "first_share": 0.25,
+  "steps": 118
+ },
+ {
+  "level": 1,
+  "source": "n = 90\ni = 4\nfor j in range(3, n - 4, 6):\n    i -= 2\n    n -= j + 2\nprint(n - i * 4 + 2)",
+  "output": -428,
+  "run": "selfplay-s2",
+  "born": 225,
+  "first_share": 0.0,
+  "steps": 46
+ },
+ {
+  "level": 1,
+  "source": "n = 98\ni = 5\nfor j in range(2, n - 2, 3):\n    i += 2\n    n -= j + 1\nprint(n - i + 3)",
+  "output": -1552,
+  "run": "selfplay-s2",
+  "born": 235,
+  "first_share": 1.0,
+  "steps": 100
+ },
+ {
+  "level": 1,
+  "source": "n = 98\ni = 5\nfor j in range(i, n - 6, 3):\n    i += 3\n    n += j + 2\nprint(n)",
+  "output": 1519,
+  "run": "selfplay-s2",
+  "born": 201,
+  "first_share": 1.0,
+  "steps": 91
+ },
+ {
+  "level": 1,
+  "source": "n = 98\nfor i in range(2, n - 5, 2):\n    n -= i + 1\nprint(n + 2 * n // 2 - 3)",
+  "output": -4223,
+  "run": "selfplay-s2",
+  "born": 239,
+  "first_share": 1.0,
+  "steps": 95
+ },
+ {
+  "level": 1,
+  "source": "n = 77\ni = 4\nfor j in range(i, n - 2, 3):\n    i -= 1\n    n += j - 2\nprint(n - i)",
+  "output": 973,
+  "run": "selfplay-s2",
+  "born": 226,
+  "first_share": 1.0,
+  "steps": 76
+ },
+ {
+  "level": 1,
+  "source": "n = 99\nfor i in range(2, n - 2, 3):\n    n += i - 1\nprint(n + 5)",
+  "output": 1624,
+  "run": "selfplay-s2",
+  "born": 215,
+  "first_share": 1.0,
+  "steps": 67
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ni = 4\nfor j in range(i, n - 5, 3):\n    i += 3\n    n += j - 1\nprint(n - i * 4 + 2)",
+  "output": 1037,
+  "run": "selfplay-s2",
+  "born": 213,
+  "first_share": 0.75,
+  "steps": 91
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ni = 4\nfor j in range(2, n - 3, 5):\n    i -= 2\n    n -= j + 4\nprint(n - i + 2)",
+  "output": -745,
+  "run": "selfplay-s2",
+  "born": 234,
+  "first_share": 1.0,
+  "steps": 58
+ },
+ {
+  "level": 1,
+  "source": "n = 99\nfor k in range(2, n - 4, 3):\n    n -= k + 2\nprint(n)",
+  "output": -1420,
+  "run": "selfplay-s2",
+  "born": 206,
+  "first_share": 1.0,
+  "steps": 65
+ },
+ {
+  "level": 1,
+  "source": "n = 95\nfor k in range(1, n - 5, 4):\n    n -= k - 2\nprint(n)",
+  "output": -894,
+  "run": "selfplay-s2",
+  "born": 218,
+  "first_share": 1.0,
+  "steps": 49
+ },
+ {
+  "level": 1,
+  "source": "n = 94\nfor i in range(3, n - 5, 4):\n    n -= i + 4\nprint(n - 3)",
+  "output": -987,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 47
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 2\nfor j in range(i, n - 4, 3):\n    i += 2\n    n += i\nprint(n)",
+  "output": 1151,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 0.0,
+  "steps": 97
+ },
+ {
+  "level": 1,
+  "source": "n = 92\ni = 1\nfor j in range(i, n - 4, 5):\n    i += 3\n    n += j + 2\nprint(n + i)",
+  "output": 966,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 58
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ns = 0\nfor i in range(5, n - 6, 2):\n    s += i * 4 - 1\nprint(n + s - 1)",
+  "output": 7779,
+  "run": "selfplay-s2",
+  "born": 237,
+  "first_share": 1.0,
+  "steps": 88
+ },
+ {
+  "level": 1,
+  "source": "n = 95\nk = 6\nfor x in range(k, n - 4, 3):\n    n -= 2 * x + 1\nprint(n + k * 3 - 2)",
+  "output": -2702,
+  "run": "selfplay-s2",
+  "born": 231,
+  "first_share": 1.0,
+  "steps": 62
+ },
+ {
+  "level": 1,
+  "source": "n = 99\ni = 5\nfor j in range(i, n - 8, 4):\n    i += 4\n    n += j + 3\nprint(n)",
+  "output": 1199,
+  "run": "selfplay-s2",
+  "born": 201,
+  "first_share": 0.75,
+  "steps": 70
+ },
+ {
+  "level": 1,
+  "source": "n = 88\ni = 2\nfor j in range(5, n - 8, 3):\n    i += 2\n    n += j + 1\nprint(n - i * 4 - 5)",
+  "output": 925,
+  "run": "selfplay-s2",
+  "born": 221,
+  "first_share": 0.25,
+  "steps": 79
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 4\nfor j in range(2, n - 4, 2):\n    i -= 1\n    n += 2 * j + 3\nprint(n - 2 * i + 5)",
+  "output": 4648,
+  "run": "selfplay-s2",
+  "born": 239,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 1,
+  "source": "n = 94\nfor i in range(4, n - 5, 2):\n    n -= i - 2\nprint(n + 2)",
+  "output": -1796,
+  "run": "selfplay-s2",
+  "born": 213,
+  "first_share": 1.0,
+  "steps": 89
+ },
+ {
+  "level": 1,
+  "source": "n = 86\ni = 2\nfor j in range(i, n - 4, 3):\n    i += 1\n    n += j - 1\nprint(n - i * 3 - 1)",
+  "output": 1078,
+  "run": "selfplay-s2",
+  "born": 224,
+  "first_share": 0.0,
+  "steps": 85
+ },
+ {
+  "level": 1,
+  "source": "n = 94\ni = 4\nfor j in range(i, n - 5, 4):\n    i += 1\n    n -= j + 3\nprint(n)",
+  "output": -984,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 70
+ },
+ {
+  "level": 1,
+  "source": "n = 88\ni = 4\nfor j in range(6, n - 4, 3):\n    i += 3\n    n += j - 2\nprint(n - i * 4 + 5)",
+  "output": 844,
+  "run": "selfplay-s2",
+  "born": 230,
+  "first_share": 1.0,
+  "steps": 82
+ },
+ {
+  "level": 1,
+  "source": "n = 84\ni = 4\nfor j in range(5, n - 4, 3):\n    i += 2\n    n += j + 2\nprint(n - i * 3 + 5)",
+  "output": 1002,
+  "run": "selfplay-s2",
+  "born": 213,
+  "first_share": 0.0,
+  "steps": 79
+ },
+ {
+  "level": 1,
+  "source": "n = 88\ni = 3\nfor j in range(i, n - 1, 2):\n    n -= j + 2\nprint(n + i)",
+  "output": -1841,
+  "run": "selfplay-s2",
+  "born": 225,
+  "first_share": 1.0,
+  "steps": 88
+ },
+ {
+  "level": 1,
+  "source": "n = 96\ni = 5\nfor j in range(2, n - 3, 3):\n    i += 2\n    n -= j + 3\nprint(n - i + 4)",
+  "output": -1517,
+  "run": "selfplay-s2",
+  "born": 229,
+  "first_share": 1.0,
+  "steps": 97
+ },
+ {
+  "level": 1,
+  "source": "n = 98\nfor i in range(2, n - 3, 3):\n    n += 3 * i - 2\nprint(n - 5)",
+  "output": 4402,
+  "run": "selfplay-s2",
+  "born": 232,
+  "first_share": 0.75,
+  "steps": 65
+ },
+ {
+  "level": 1,
+  "source": "n = 98\ni = 3\nfor j in range(4, n - 4, 2):\n    i += 3\n    n += j + 2\nprint(n - i * 2 + 4)",
+  "output": 2076,
+  "run": "selfplay-s2",
+  "born": 214,
+  "first_share": 0.5,
+  "steps": 139
+ },
+ {
+  "level": 1,
+  "source": "n = 85\nj = 5\nfor k in range(j, n - 4, 2):\n    n += k + 2\n    j += 2\nprint(n - j * 3 + 1)",
+  "output": 1515,
+  "run": "selfplay-s2",
+  "born": 219,
+  "first_share": 0.5,
+  "steps": 118
+ },
+ {
+  "level": 1,
+  "source": "n = 95\ni = 4\nfor j in range(i, n - 4, 3):\n    i -= 1\n    n += j - 2\nprint(n + 1)",
+  "output": 1372,
+  "run": "selfplay-s2",
+  "born": 213,
+  "first_share": 0.75,
+  "steps": 91
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 3\nfor j in range(i, n - 2, 2):\n    i += 2\n    n += j - 1\nprint(n - i + 2)",
+  "output": 2166,
+  "run": "selfplay-s2",
+  "born": 239,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 4\nfor j in range(3, n - 8, 4):\n    i += 2\n    n += j + 1\nprint(n - i * 4 + 3)",
+  "output": 920,
+  "run": "selfplay-s2",
+  "born": 213,
+  "first_share": 0.25,
+  "steps": 70
+ },
+ {
+  "level": 1,
+  "source": "n = 88\ns = 0\nfor i in range(3, n - 5, 2):\n    s += i * (i + 1)\nprint(n - s + 2)",
+  "output": -93470,
+  "run": "selfplay-s2",
+  "born": 226,
+  "first_share": 0.0,
+  "steps": 84
+ },
+ {
+  "level": 1,
+  "source": "n = 97\ni = 4\nfor j in range(i, n - 3, 3):\n    i += 1\n    n += j + 1\nprint(n)",
+  "output": 1552,
+  "run": "selfplay-s2",
+  "born": 216,
+  "first_share": 1.0,
+  "steps": 94
+ },
+ {
+  "level": 1,
+  "source": "n = 99\ni = 4\nfor j in range(i, n - 4, 4):\n    i += 2\n    n += j * 2\nprint(n)",
+  "output": 2307,
+  "run": "selfplay-s2",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 73
+ },
+ {
+  "level": 1,
+  "source": "n = 92\ni = 2\nfor j in range(5, n - 2, 2):\n    i += 2\n    n -= j - 1\nprint(i + n - 3)",
+  "output": -1801,
+  "run": "selfplay-s2",
+  "born": 224,
+  "first_share": 0.0,
+  "steps": 133
+ },
+ {
+  "level": 2,
+  "source": "n = 92\ni = 2\nfor j in range(1, n - 2, 2):\n    i += 2\n    n -= 3 * j + 2\nprint(n - 2 * i - 1)",
+  "output": -6258,
+  "run": "selfplay-s2",
+  "born": 272,
+  "first_share": 0.75,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 93\ni = 2\nfor j in range(2, n - 2, 3):\n    i += 2 * j - 1\n    n -= 2 * j - 1\nprint(n - 2 * i + 3)",
+  "output": -8008,
+  "run": "selfplay-s2",
+  "born": 277,
+  "first_share": 1.0,
+  "steps": 94
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 2\nfor j in range(1, n - 1, 3):\n    i += 2\n    n -= 2 * j + 1\nprint(n - i + 4)",
+  "output": -3038,
+  "run": "selfplay-s2",
+  "born": 246,
+  "first_share": 1.0,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 3\nfor j in range(2, n - 1, 3):\n    i += 2 * j - 1\n    n -= 2 * j\nprint(n - 2 * i + 3)",
+  "output": -8588,
+  "run": "selfplay-s2",
+  "born": 251,
+  "first_share": 0.25,
+  "steps": 97
+ },
+ {
+  "level": 2,
+  "source": "n = 92\ni = 1\nfor j in range(2, n - 2, 2):\n    i += 2 * j\n    n -= 3 * j + 2\nprint(n - 2 * i + 3)",
+  "output": -13855,
+  "run": "selfplay-s2",
+  "born": 276,
+  "first_share": 1.0,
+  "steps": 136
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 3\nfor j in range(i, n - 2, 2):\n    i -= 1\n    n += 2 * j - 2\nprint(n - 2 * i - 1)",
+  "output": 4697,
+  "run": "selfplay-s2",
+  "born": 257,
+  "first_share": 0.5,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 92\ni = 3\nfor j in range(2, n - 1, 2):\n    i += 1\n    n -= j + 2\nprint(n + i - 1)",
+  "output": -2021,
+  "run": "selfplay-s2",
+  "born": 247,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 3\nfor j in range(3, n - 2, 4):\n    i -= 2\n    n -= 3 * j + 1\nprint(n - 2 * i + 4)",
+  "output": -3081,
+  "run": "selfplay-s2",
+  "born": 259,
+  "first_share": 1.0,
+  "steps": 73
+ },
+ {
+  "level": 2,
+  "source": "n = 99\ni = 3\nfor j in range(2, n - 2, 3):\n    i -= 2 * j - 1\n    n -= 2 * j + 2\nprint(n - 2 * i + 3)",
+  "output": 3072,
+  "run": "selfplay-s2",
+  "born": 269,
+  "first_share": 0.0,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 2\nfor j in range(1, n - 2, 2):\n    i += 1\n    n -= 2 * j + 1\nprint(n + 2 * i - 1)",
+  "output": -4459,
+  "run": "selfplay-s2",
+  "born": 265,
+  "first_share": 1.0,
+  "steps": 148
+ },
+ {
+  "level": 2,
+  "source": "n = 99\ni = 4\nfor j in range(1, n - 4, 2):\n    i += 1\n    n -= 2 * j + 1\nprint(n - 2 * i - 1)",
+  "output": -4469,
+  "run": "selfplay-s2",
+  "born": 269,
+  "first_share": 1.0,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 3\nfor j in range(2, n - 2, 3):\n    i += 2 * j\n    n -= 4 * j + 3\nprint(n - 3 * i + 2)",
+  "output": -14575,
+  "run": "selfplay-s2",
+  "born": 279,
+  "first_share": 1.0,
+  "steps": 97
+ },
+ {
+  "level": 2,
+  "source": "n = 97\ni = 3\nfor j in range(2, n - 3, 3):\n    i += 1\n    n -= 2 * j - 1\nprint(n + 2 * i - 5)",
+  "output": -2723,
+  "run": "selfplay-s2",
+  "born": 251,
+  "first_share": 0.75,
+  "steps": 97
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 2\nfor j in range(2, n - 2, 3):\n    i += 3\n    n -= 3 * j - 1\nprint(n - i + 6)",
+  "output": -4618,
+  "run": "selfplay-s2",
+  "born": 258,
+  "first_share": 1.0,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 2\nfor j in range(2, n - 4, 3):\n    i += 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 5)",
+  "output": -2908,
+  "run": "selfplay-s2",
+  "born": 256,
+  "first_share": 1.0,
+  "steps": 97
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j\n    n -= 3 * j - 2\nprint(n - 2 * i + 3)",
+  "output": 2348,
+  "run": "selfplay-s2",
+  "born": 274,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 99\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j - 1\nprint(n - 2 * i + 4)",
+  "output": 4945,
+  "run": "selfplay-s2",
+  "born": 269,
+  "first_share": 0.0,
+  "steps": 148
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 4\nfor j in range(1, n - 5, 2):\n    i -= 1\n    n -= 2 * j + 1\nprint(n - 2 * i - 1)",
+  "output": -4097,
+  "run": "selfplay-s2",
+  "born": 269,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 3\nfor j in range(1, n - 2, 2):\n    i += 1\n    n -= 2 * j - 2\nprint(n - 2 * i + 2)",
+  "output": -4326,
+  "run": "selfplay-s2",
+  "born": 263,
+  "first_share": 0.75,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 97\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j\n    n -= 3 * j + 1\nprint(n - 2 * i + 3)",
+  "output": -15743,
+  "run": "selfplay-s2",
+  "born": 274,
+  "first_share": 1.0,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 97\ns = 0\nfor i in range(2, n - 4, 3):\n    s += i * 3\nprint(n + s - 2)",
+  "output": 4466,
+  "run": "selfplay-s2",
+  "born": 242,
+  "first_share": 0.75,
+  "steps": 66
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 2\nfor j in range(2, n - 3, 2):\n    i += 2\n    n -= 3 * j - 1\nprint(n - 2 * i + 3)",
+  "output": -6252,
+  "run": "selfplay-s2",
+  "born": 268,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 2\nfor j in range(2, n - 2, 3):\n    i += 2\n    n -= 3 * j + 1\nprint(n - 2 * i + 3)",
+  "output": -4719,
+  "run": "selfplay-s2",
+  "born": 254,
+  "first_share": 1.0,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 4\nfor j in range(2, n - 2, 3):\n    i -= 1\n    n += 2 * j + 1\nprint(n - 2 * i + 2)",
+  "output": 3292,
+  "run": "selfplay-s2",
+  "born": 263,
+  "first_share": 1.0,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 2\nfor j in range(2, n - 1, 2):\n    i += 2 * j\n    n -= 2 * j + 3\nprint(n - 2 * i + 5)",
+  "output": -13015,
+  "run": "selfplay-s2",
+  "born": 264,
+  "first_share": 0.25,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 1\nfor j in range(2, n - 2, 2):\n    i += 2 * j + 1\n    n -= 2 * j - 1\nprint(n + 2 * i - 1)",
+  "output": 4558,
+  "run": "selfplay-s2",
+  "born": 278,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 97\ni = 1\nfor j in range(1, n - 3, 2):\n    i += j - 1\n    n -= 2 * j + 3\nprint(n - 2 * i + 4)",
+  "output": -8784,
+  "run": "selfplay-s2",
+  "born": 250,
+  "first_share": 0.0,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 2\nfor j in range(2, n - 2, 5):\n    i += 4\n    n -= 3 * j + 2\nprint(n - 3 * i + 3)",
+  "output": -2850,
+  "run": "selfplay-s2",
+  "born": 261,
+  "first_share": 0.25,
+  "steps": 61
+ },
+ {
+  "level": 2,
+  "source": "n = 93\ni = 2\nfor j in range(2, n - 2, 2):\n    i += j\n    n -= 2 * j + 1\nprint(n - 2 * i - 4)",
+  "output": -8240,
+  "run": "selfplay-s2",
+  "born": 271,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 3 * j - 1\nprint(n - 2 * i + 3)",
+  "output": 2296,
+  "run": "selfplay-s2",
+  "born": 280,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 2\nfor j in range(1, n - 2, 2):\n    i -= 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 3)",
+  "output": -4088,
+  "run": "selfplay-s2",
+  "born": 279,
+  "first_share": 1.0,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j\nprint(n - 3 * i + 2)",
+  "output": 8502,
+  "run": "selfplay-s2",
+  "born": 262,
+  "first_share": 0.0,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 97\ni = 3\nfor j in range(3, n - 3, 2):\n    i += 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 4)",
+  "output": -4459,
+  "run": "selfplay-s2",
+  "born": 245,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 1\n    n -= 2 * j + 2\nprint(n - 2 * i + 6)",
+  "output": -4226,
+  "run": "selfplay-s2",
+  "born": 266,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 1\n    n -= 2 * j + 1\nprint(n + 2 * i + 1)",
+  "output": 4287,
+  "run": "selfplay-s2",
+  "born": 278,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 3\nfor j in range(1, n - 2, 2):\n    i -= 2 * j\n    n += 2 * j + 1\nprint(n - 2 * i + 3)",
+  "output": 12834,
+  "run": "selfplay-s2",
+  "born": 269,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 98\ni = 4\nfor j in range(i, n - 5, 3):\n    i += 2\n    n -= j - 1\nprint(n - i * 3 + 5)",
+  "output": -1484,
+  "run": "selfplay-s2",
+  "born": 246,
+  "first_share": 0.0,
+  "steps": 94
+ },
+ {
+  "level": 2,
+  "source": "n = 95\nfor i in range(2, n - 4, 2):\n    n -= i * 2 - 1\nprint(n - 2 * n // 2 + 4)",
+  "output": 4,
+  "run": "selfplay-s2",
+  "born": 249,
+  "first_share": 0.0,
+  "steps": 93
+ },
+ {
+  "level": 2,
+  "source": "n = 90\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 4 - j\n    n -= 2 * j + 2\nprint(n - 3 * i + 4)",
+  "output": 1378,
+  "run": "selfplay-s2",
+  "born": 270,
+  "first_share": 0.5,
+  "steps": 133
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 3 * j\n    n -= 2 * j - 1\nprint(n - 2 * i - 3)",
+  "output": -17162,
+  "run": "selfplay-s2",
+  "born": 261,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2\n    n += 3 * j - 1\nprint(n - 2 * i + 5)",
+  "output": 6719,
+  "run": "selfplay-s2",
+  "born": 268,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 92\ni = 4\nfor j in range(2, n - 2, 4):\n    i += 3\n    n -= j + 1\nprint(n - i + 4)",
+  "output": -964,
+  "run": "selfplay-s2",
+  "born": 242,
+  "first_share": 0.75,
+  "steps": 70
+ },
+ {
+  "level": 2,
+  "source": "n = 95\ni = 1\nfor j in range(1, n - 2, 3):\n    i += 1\n    n -= 2 * j + 3\nprint(n + 2 * i - 4)",
+  "output": -2790,
+  "run": "selfplay-s2",
+  "born": 267,
+  "first_share": 0.75,
+  "steps": 97
+ },
+ {
+  "level": 2,
+  "source": "n = 99\ni = 3\nfor j in range(2, n - 2, 3):\n    i -= 1\n    n += j + 3\nprint(n - 2 * i + 1)",
+  "output": 1806,
+  "run": "selfplay-s2",
+  "born": 243,
+  "first_share": 0.25,
+  "steps": 100
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2\n    n += 2 * j + 3\nprint(n - 2 * i - 2)",
+  "output": 4183,
+  "run": "selfplay-s2",
+  "born": 258,
+  "first_share": 0.5,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 94\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 1\n    n -= 3 * j + 3\nprint(n - 2 * i + 3)",
+  "output": 1936,
+  "run": "selfplay-s2",
+  "born": 280,
+  "first_share": 0.75,
+  "steps": 139
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 1, 2):\n    i -= 3 * j\n    n -= 2 * j + 1\nprint(n - 2 * i + 3)",
+  "output": 9072,
+  "run": "selfplay-s2",
+  "born": 275,
+  "first_share": 0.5,
+  "steps": 145
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 3 * j - 2\nprint(n + 2 * i - 1)",
+  "output": -15031,
+  "run": "selfplay-s2",
+  "born": 274,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 3\nfor j in range(1, n - 3, 2):\n    i -= 2\n    n -= 2 * j - 1\nprint(n - 3 * i + 5)",
+  "output": -3818,
+  "run": "selfplay-s2",
+  "born": 273,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 2,
+  "source": "n = 96\ni = 4\nfor j in range(1, n - 2, 2):\n    i -= 1\n    n -= 2 * j + 3\nprint(n - 2 * i + 1)",
+  "output": -4376,
+  "run": "selfplay-s2",
+  "born": 263,
+  "first_share": 1.0,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 98\ni = 3\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j - 5\nprint(n - 2 * i + 4)",
+  "output": -13017,
+  "run": "selfplay-s2",
+  "born": 298,
+  "first_share": 0.5,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 91\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 3)",
+  "output": -11570,
+  "run": "selfplay-s2",
+  "born": 285,
+  "first_share": 1.0,
+  "steps": 136
+ },
+ {
+  "level": 3,
+  "source": "n = 91\ni = 3\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 1\n    n -= 2 * j + 1\nprint(n - 2 * i + 2)",
+  "output": -11749,
+  "run": "selfplay-s2",
+  "born": 285,
+  "first_share": 1.0,
+  "steps": 136
+ },
+ {
+  "level": 3,
+  "source": "n = 92\ni = 4\nfor j in range(2, n - 2, 2):\n    i += 3 * j - 2\n    n -= 2 * j - 3\nprint(n - 2 * i + 3)",
+  "output": -15445,
+  "run": "selfplay-s2",
+  "born": 294,
+  "first_share": 1.0,
+  "steps": 136
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 3\nfor j in range(1, n - 1, 2):\n    i -= 2 * j + 1\n    n -= 3 * j - 2\nprint(n - 2 * i + 3)",
+  "output": 2391,
+  "run": "selfplay-s2",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 2\nfor j in range(1, n - 3, 2):\n    i -= 2 * j + 1\n    n -= 2 * j - 2\nprint(n - 2 * i + 2)",
+  "output": 4322,
+  "run": "selfplay-s2",
+  "born": 281,
+  "first_share": 0.75,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 92\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 - j\n    n -= 2 * j - 1\nprint(n - 2 * i + 3)",
+  "output": -7609,
+  "run": "selfplay-s2",
+  "born": 286,
+  "first_share": 1.0,
+  "steps": 136
+ },
+ {
+  "level": 3,
+  "source": "n = 93\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 3 - j\n    n -= 2 * j - 2\nprint(n - 2 * i + 4)",
+  "output": -7829,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 0.75,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 3\n    n -= 2 * j - 3\nprint(n - 2 * i - 3)",
+  "output": 4823,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 3 * j\n    n -= 2 * j + 2\nprint(n - 2 * i + 3)",
+  "output": 8651,
+  "run": "selfplay-s2",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 97\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 3 * j - 2\n    n -= 2 * j + 1\nprint(n - 2 * i - 2)",
+  "output": 8876,
+  "run": "selfplay-s2",
+  "born": 292,
+  "first_share": 0.25,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 98\ni = 1\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 2 * j + 2\nprint(n - 3 * i - 2)",
+  "output": 8741,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 0.75,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 1\n    n -= 2 * j + 2\nprint(n - 2 * i + 3)",
+  "output": 4053,
+  "run": "selfplay-s2",
+  "born": 290,
+  "first_share": 0.75,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 3 * j - 2\nprint(n - 2 * i + 6)",
+  "output": -14764,
+  "run": "selfplay-s2",
+  "born": 296,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 3\n    n -= 2 * j - 1\nprint(n - 2 * i + 2)",
+  "output": -12556,
+  "run": "selfplay-s2",
+  "born": 291,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 5 * j - 3\n    n -= 5 * j - 3\nprint(n - 3 * i + 3)",
+  "output": -42595,
+  "run": "selfplay-s2",
+  "born": 293,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 2)",
+  "output": -12649,
+  "run": "selfplay-s2",
+  "born": 288,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 1, 2):\n    i += 4 * j - 3\n    n -= 2 * j + 2\nprint(n - 2 * i - 3)",
+  "output": -22283,
+  "run": "selfplay-s2",
+  "born": 298,
+  "first_share": 0.75,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(1, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j - 3\nprint(n - 2 * i - 2)",
+  "output": -12285,
+  "run": "selfplay-s2",
+  "born": 297,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(1, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j - 2\nprint(n - 2 * i + 2)",
+  "output": 4509,
+  "run": "selfplay-s2",
+  "born": 300,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 93\ni = 2\nfor j in range(2, n - 2, 3):\n    i += 2 * j - 1\n    n -= 2 * j + 2\nprint(n - 2 * i - 2)",
+  "output": -8103,
+  "run": "selfplay-s2",
+  "born": 281,
+  "first_share": 1.0,
+  "steps": 94
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 3 * j - 2\n    n -= 3 * j + 1\nprint(n - 2 * i - 3)",
+  "output": 6343,
+  "run": "selfplay-s2",
+  "born": 291,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 99\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j + 1\nprint(n - 2 * i - 2)",
+  "output": -13875,
+  "run": "selfplay-s2",
+  "born": 300,
+  "first_share": 1.0,
+  "steps": 148
+ },
+ {
+  "level": 3,
+  "source": "n = 93\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 3 * j + 2\n    n -= 2 * j + 2\nprint(n - 3 * i - 2)",
+  "output": 14749,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 99\ni = 2\nfor j in range(1, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 3 * j + 2\nprint(n - 2 * i - 2)",
+  "output": 2397,
+  "run": "selfplay-s2",
+  "born": 284,
+  "first_share": 1.0,
+  "steps": 148
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 3\n    n -= 2 * j - 1\nprint(n - 2 * i - 3)",
+  "output": 4730,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 - 2 * j\n    n -= 3 * j - 2\nprint(n - 4 * i + 3)",
+  "output": -23239,
+  "run": "selfplay-s2",
+  "born": 296,
+  "first_share": 0.25,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j * 2 + 3\nprint(n - 2 * i - 2)",
+  "output": 42,
+  "run": "selfplay-s2",
+  "born": 286,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 1\n    n -= 2 * j - 4\nprint(n - 2 * i + 2)",
+  "output": 4510,
+  "run": "selfplay-s2",
+  "born": 293,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 1\nfor j in range(2, n - 2, 2):\n    i += 3 * j\n    n -= 3 * j + 2\nprint(n - 2 * i + 5)",
+  "output": -19452,
+  "run": "selfplay-s2",
+  "born": 282,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 3\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 3 * j - 2\nprint(n - 2 * i - 3)",
+  "output": -14772,
+  "run": "selfplay-s2",
+  "born": 294,
+  "first_share": 0.25,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j + 2\nprint(n - 2 * i + 4)",
+  "output": -12236,
+  "run": "selfplay-s2",
+  "born": 291,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 98\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 2\n    n -= 3 * j - 2\nprint(n + 2 * i - 4)",
+  "output": -15788,
+  "run": "selfplay-s2",
+  "born": 296,
+  "first_share": 1.0,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 3\nfor j in range(1, n - 2, 2):\n    i -= 2 * j + 2\n    n -= 2 * j - 1\nprint(n - 3 * i + 3)",
+  "output": 8875,
+  "run": "selfplay-s2",
+  "born": 296,
+  "first_share": 0.25,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 2 * j - 1\nprint(n - 2 * i + 2)",
+  "output": 4276,
+  "run": "selfplay-s2",
+  "born": 294,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 2 * j - 2\nprint(n - 2 * i + 5)",
+  "output": 4328,
+  "run": "selfplay-s2",
+  "born": 292,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 1\n    n -= 3 * j - 2\nprint(n - 2 * i + 3)",
+  "output": 2252,
+  "run": "selfplay-s2",
+  "born": 294,
+  "first_share": 0.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 2 * j - 2\n    n -= 2 * j + 2\nprint(n - 2 * i + 3)",
+  "output": -12786,
+  "run": "selfplay-s2",
+  "born": 291,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 2 * j - 2\nprint(n - 2 * i + 4)",
+  "output": 4327,
+  "run": "selfplay-s2",
+  "born": 292,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j\n    n -= 2 * j - 1\nprint(n - 2 * i + 2)",
+  "output": 4275,
+  "run": "selfplay-s2",
+  "born": 290,
+  "first_share": 1.0,
+  "steps": 139
+ },
+ {
+  "level": 3,
+  "source": "n = 89\ni = 2\nfor j in range(2, n - 2, 3):\n    i += 2 * j - 1\n    n -= 2 * j + 2\nprint(n - 2 * i - 2)",
+  "output": -7573,
+  "run": "selfplay-s2",
+  "born": 281,
+  "first_share": 1.0,
+  "steps": 91
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 4\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 4 * j + 2\nprint(n - 2 * i - 4)",
+  "output": -192,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 3\nfor j in range(2, n - 2, 2):\n    i -= 2 * j - 2\n    n -= 2 * j + 2\nprint(n - 2 * i + 2)",
+  "output": 4140,
+  "run": "selfplay-s2",
+  "born": 295,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 5\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 2\n    n -= 2 * j - 1\nprint(n - 2 * i - 2)",
+  "output": 4638,
+  "run": "selfplay-s2",
+  "born": 297,
+  "first_share": 0.75,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 3\nfor j in range(1, n - 2, 2):\n    i += 2 * j - 3\n    n -= 2 * j\nprint(n - 2 * i + 3)",
+  "output": -12328,
+  "run": "selfplay-s2",
+  "born": 297,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 95\ni = 2\nfor j in range(2, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j - 1\nprint(n - 2 * i + 4)",
+  "output": 4557,
+  "run": "selfplay-s2",
+  "born": 290,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 96\ni = 2\nfor j in range(2, n - 2, 2):\n    i += 5 * j - 3\n    n -= 5 * j - 2\nprint(n - 3 * i + 5)",
+  "output": -42639,
+  "run": "selfplay-s2",
+  "born": 293,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 98\ni = 2\nfor j in range(3, n - 2, 2):\n    i -= 2 * j - 1\n    n -= 2 * j - 2\nprint(n - 2 * i + 3)",
+  "output": 4703,
+  "run": "selfplay-s2",
+  "born": 297,
+  "first_share": 0.75,
+  "steps": 145
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 2\nfor j in range(1, n - 2, 2):\n    i -= 2 * j + 1\n    n -= 2 * j - 2\nprint(n - 2 * i + 4)",
+  "output": 4510,
+  "run": "selfplay-s2",
+  "born": 281,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 3,
+  "source": "n = 94\ni = 2\nfor j in range(1, n - 1, 2):\n    i += 2 * j\n    n -= 3 * j - 1\nprint(n - 2 * i - 1)",
+  "output": -14677,
+  "run": "selfplay-s2",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 142
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\ni = 10\nj = 9\nfor x in range(2):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + x - y + 4 + i + 3\n        s += e + f + g - 1\nprint(s)",
+  "output": 135,
+  "run": "selfplay-s3",
+  "born": 239,
+  "first_share": 0.5,
+  "steps": 28
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\nk = 8\nfor i in range(2):\n    for j in range(3):\n        total = a + b + c + d + e + f + g + h + k - i - j - 3\n        total += a + b + c + d + e + f + g + h + k - 5\nprint(total)",
+  "output": 79,
+  "run": "selfplay-s3",
+  "born": 211,
+  "first_share": 0.75,
+  "steps": 33
+ },
+ {
+  "level": 4,
+  "source": "a = 15\nb = 12\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + 5 - x + y + 2\n        s += a + b + c + d + e + 3 + 1\nprint(s)",
+  "output": 147,
+  "run": "selfplay-s3",
+  "born": 234,
+  "first_share": 1.0,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor x in range(1):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + k + 4 + x + 3 + a + b + c + d + 2\n        s += e + f + 2 + g + h + 1\nprint(s)",
+  "output": 157,
+  "run": "selfplay-s3",
+  "born": 236,
+  "first_share": 1.0,
+  "steps": 21
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 9\nj = 7\nfor k in range(2):\n    for l in range(3):\n        s = a + b + c + d + e + f + g + h + i + j - k - l + 3\n        s += a + b + c + d + e + f + g - 3\nprint(s)",
+  "output": 101,
+  "run": "selfplay-s3",
+  "born": 212,
+  "first_share": 0.75,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 5\nk = 6\nfor m in range(2):\n    for n in range(4):\n        s = a + b + c + d + e + f + g + h - m - n + 5\n        s += a + b + c + d + e - 4\nprint(s)",
+  "output": 104,
+  "run": "selfplay-s3",
+  "born": 206,
+  "first_share": 0.5,
+  "steps": 41
+ },
+ {
+  "level": 4,
+  "source": "a = 15\nb = 14\nc = 13\nd = 12\ne = 11\nf = 10\ng = 9\nh = 8\ni = 7\nj = 6\nk = 5\nfor x in range(1):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + k + 5 - x + y + 4\n        s += a + b + c + d + e + 3 + 2\nprint(s)",
+  "output": 190,
+  "run": "selfplay-s3",
+  "born": 234,
+  "first_share": 1.0,
+  "steps": 21
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 5\nd = 7\ne = 4\nf = 3\ng = 9\nh = 6\ni = 5\nj = 4\nk = 3\nfor x in range(3):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h - x - y + a + b + c + d + e + f\nprint(s)",
+  "output": 78,
+  "run": "selfplay-s3",
+  "born": 216,
+  "first_share": 0.75,
+  "steps": 31
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\nfor i in range(2):\n    for j in range(2):\n        s = a + b + c + d + e + f + g + h - i - j + a + b - 2\n        s += a + b + c - 1\nprint(s)",
+  "output": 70,
+  "run": "selfplay-s3",
+  "born": 202,
+  "first_share": 0.5,
+  "steps": 26
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\nk = 3\nfor m in range(3):\n    for n in range(4):\n        s = a + b + c + d + e + f + g + h - k - m - n + a + b + d - 4\n        s += a + b + c + d - 3\nprint(s)",
+  "output": 115,
+  "run": "selfplay-s3",
+  "born": 205,
+  "first_share": 0.25,
+  "steps": 53
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 7\nc = 5\nd = 4\ne = 3\nf = 2\ng = 1\nh = 6\nfor i in range(2):\n    for j in range(5):\n        s = a + b + c + d + e + f + g + h - i - j + 3\n        s += a + b + c - 2\nprint(s)",
+  "output": 54,
+  "run": "selfplay-s3",
+  "born": 206,
+  "first_share": 1.0,
+  "steps": 44
+ },
+ {
+  "level": 4,
+  "source": "a = 11\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\nk = 3\nl = 2\nfor i in range(3):\n    for j in range(3):\n        s = a + b + c + d + e + f + g + h - i - j - 4 - 3 + k + l + 2 + a + b - 3\n        s += c + d - 2\nprint(s)",
+  "output": 89,
+  "run": "selfplay-s3",
+  "born": 202,
+  "first_share": 0.0,
+  "steps": 45
+ },
+ {
+  "level": 4,
+  "source": "a = 15\nb = 17\nc = 14\nd = 12\ne = 10\nf = 8\ng = 7\nh = 6\ni = 5\nj = 4\nfor k in range(2):\n    for l in range(4):\n        s = a + b + c + d + e + f + g + h + i + (j + 5) + 4 - k + 2\n        s += a + b + c + d + e - 2\nprint(s)",
+  "output": 174,
+  "run": "selfplay-s3",
+  "born": 228,
+  "first_share": 0.75,
+  "steps": 40
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 12\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\nfor i in range(3):\n    for j in range(2):\n        s = a + b + c + d + e + f + g + h + 5 - i + j\n        s += a + b + c - 2\nprint(s)",
+  "output": 94,
+  "run": "selfplay-s3",
+  "born": 201,
+  "first_share": 0.75,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 7\nb = 5\nc = 6\nd = 4\ne = 3\nf = 2\ng = 1\nh = 3\nk = 2\nfor i in range(2):\n    for j in range(3):\n        total = a + b + c + d + e + f + g + h + k + a + b + c + d + e + f - 3 + i + j - 2\n        total += a + g - 1\nprint(total)",
+  "output": 65,
+  "run": "selfplay-s3",
+  "born": 218,
+  "first_share": 0.5,
+  "steps": 33
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 7\nc = 5\nd = 6\ne = 4\nf = 3\ng = 2\nh = 8\ni = 1\nj = 5\nfor x in range(2):\n    for y in range(4):\n        s = a + b + c + d + e + f + g + h + i + j - x + y + a + b + c + d - 5\n        s += e + f - 2\nprint(s)",
+  "output": 79,
+  "run": "selfplay-s3",
+  "born": 216,
+  "first_share": 0.5,
+  "steps": 40
+ },
+ {
+  "level": 4,
+  "source": "a = 11\nb = 13\nc = 7\nd = 10\nfor i in range(2):\n    for j in range(i + 1):\n        a = a + (i + j + 2) * 4 - 3\nprint(a)",
+  "output": 38,
+  "run": "selfplay-s3",
+  "born": 217,
+  "first_share": 1.0,
+  "steps": 16
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 4\nd = 5\ne = 3\nf = 2\ng = 1\nh = 0\nk = 4\nj = 3\nfor i in range(2):\n    for l in range(3):\n        total = a + b + c + d + e + f + g + h + k - i + j + l - 3 + a + d + e + 2\n        total += b + c + f - 1 + g + h + l + 1\nprint(total)",
+  "output": 67,
+  "run": "selfplay-s3",
+  "born": 207,
+  "first_share": 0.25,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 11\nb = 13\nc = 9\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 8\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j - x + 2 * y + g + h + 3 - 2\nprint(s)",
+  "output": 133,
+  "run": "selfplay-s3",
+  "born": 238,
+  "first_share": 0.5,
+  "steps": 29
+ },
+ {
+  "level": 4,
+  "source": "a = 7\nb = 8\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\nk = 3\ni = 2\nj = 3\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + k + a + b + d + e + i + j - x + y + 2\n        total += a + c + h - 2\nprint(total)",
+  "output": 83,
+  "run": "selfplay-s3",
+  "born": 212,
+  "first_share": 0.0,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 3\nfor x in range(4):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g - x - y + a + b + c + d + e + f\nprint(s)",
+  "output": 144,
+  "run": "selfplay-s3",
+  "born": 221,
+  "first_share": 0.0,
+  "steps": 45
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 5\nd = 4\ne = 3\nf = 2\ng = 1\nh = 0\ni = 4\nj = 3\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j - x - y + 3\n        s += a + b + c + d + e + f + g + 4 - 3\nprint(s)",
+  "output": 66,
+  "run": "selfplay-s3",
+  "born": 218,
+  "first_share": 0.5,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\nk = 3\nfor p in range(3):\n    for q in range(4):\n        s = a + b + c + d + e + f + g + h - k - p - q + a + b + c + d - 4\n        s += a + b + c + d - 3\nprint(s)",
+  "output": 124,
+  "run": "selfplay-s3",
+  "born": 205,
+  "first_share": 0.25,
+  "steps": 53
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nfor x in range(3):\n    for y in range(4):\n        s = a + b + c + d + e + f + g + h - i + x + y + a + b + c + d + 4\n        s += a + b + c + d - 2\nprint(s)",
+  "output": 155,
+  "run": "selfplay-s3",
+  "born": 211,
+  "first_share": 0.75,
+  "steps": 53
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\nk = 5\nfor j in range(2):\n    for i in range(3):\n        s = a + b + c + d + e + f + g + h - j - i + 6\n        s += a + b + c - 2\nprint(s)",
+  "output": 93,
+  "run": "selfplay-s3",
+  "born": 210,
+  "first_share": 0.5,
+  "steps": 33
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor x in range(2):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g - x - y + 3\nprint(s)",
+  "output": 139,
+  "run": "selfplay-s3",
+  "born": 232,
+  "first_share": 0.75,
+  "steps": 25
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nfor x in range(3):\n    for y in range(4):\n        s = a + b + c + d + e + f + g + h + i - x - y + a + b + c + d + 4\n        s -= a + b + c + d - 2\nprint(s)",
+  "output": 73,
+  "run": "selfplay-s3",
+  "born": 211,
+  "first_share": 0.5,
+  "steps": 53
+ },
+ {
+  "level": 4,
+  "source": "a = 20\nb = 18\nc = 16\nd = 14\ne = 12\nf = 10\ng = 8\nh = 6\ni = 4\nj = 3\nk = 2\nfor step in range(2):\n    for m in range(3):\n        a = a + (step * 5 + m) * 3 - 2\nprint(a)",
+  "output": 71,
+  "run": "selfplay-s3",
+  "born": 240,
+  "first_share": 0.75,
+  "steps": 29
+ },
+ {
+  "level": 4,
+  "source": "a = 6\nb = 4\nc = 5\nd = 3\ne = 7\nf = 3\ng = 2\nh = 5\ni = 4\nj = 3\nk = 6\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + k - x + y + a + b + c + e - 3 + g - 2\n        total += h + i - 1\nprint(total)",
+  "output": 76,
+  "run": "selfplay-s3",
+  "born": 217,
+  "first_share": 0.0,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 1\nfor x in range(2):\n    for y in range(3):\n        t = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + k + 2 * y + 3 - x + 1\n        t -= 2\nprint(t)",
+  "output": 116,
+  "run": "selfplay-s3",
+  "born": 240,
+  "first_share": 0.5,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\nk = 6\nj = 5\nfor p in range(2):\n    for q in range(3):\n        s = a + b + c + d + e + f + g + h - p - 2 * q + k + 4 + j + 3\n        s += a + b + c + 3\nprint(s)",
+  "output": 117,
+  "run": "selfplay-s3",
+  "born": 219,
+  "first_share": 0.75,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 4\nk = 3\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + (a + b + c + d) + x + 2 * y + f + 3 + g + 2 - x\n        s += h + 4 + i + 1\nprint(s)",
+  "output": 106,
+  "run": "selfplay-s3",
+  "born": 228,
+  "first_share": 0.25,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 11\nb = 12\nc = 10\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 5\nfor k in range(2):\n    for l in range(3):\n        s = a + b + c + d + e + f + g + h + i + j - k - l + 5 - a - b + 3\n        s += c + d - 2\nprint(s)",
+  "output": 76,
+  "run": "selfplay-s3",
+  "born": 220,
+  "first_share": 0.75,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 9\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 3\nk = 2\nfor x in range(2):\n    for y in range(4):\n        t = a + b + c + d + e + f + g + h + i + j + k - x - 3 * y + 4\n        t += 1\nprint(t)",
+  "output": 45,
+  "run": "selfplay-s3",
+  "born": 230,
+  "first_share": 1.0,
+  "steps": 41
+ },
+ {
+  "level": 4,
+  "source": "a = 22\nb = 20\nc = 18\nd = 16\ne = 14\nf = 12\ng = 10\nh = 8\nk = 6\nfor i in range(3):\n    for j in range(i + 2):\n        a = a + (i + j) * 3 - 1\nprint(a)",
+  "output": 76,
+  "run": "selfplay-s3",
+  "born": 229,
+  "first_share": 0.75,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\nk = 2\nl = 1\nfor i in range(2):\n    for j in range(3):\n        s = a + b + c + d + e + f + g + h - i - j + k - 2\n        s += a + b + c - 1\nprint(s)",
+  "output": 75,
+  "run": "selfplay-s3",
+  "born": 207,
+  "first_share": 0.75,
+  "steps": 34
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 7\nc = 8\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\nk = 4\nfor m in range(3):\n    for n in range(3):\n        s = a + b + c + d + e + f + g + h - m - n + k + 3\n        s += a + b + c + 2\nprint(s)",
+  "output": 70,
+  "run": "selfplay-s3",
+  "born": 202,
+  "first_share": 1.0,
+  "steps": 44
+ },
+ {
+  "level": 4,
+  "source": "a = 13\nb = 12\nc = 11\nd = 10\ne = 9\nf = 8\ng = 7\nh = 6\ni = 5\nj = 4\nfor x in range(3):\n    for y in range(4):\n        s = a + b + c + d + e + f + g + h + i + j - x - y - a + b + c + d + 5\n        s += a + b + c + d - 1\nprint(s)",
+  "output": 150,
+  "run": "selfplay-s3",
+  "born": 220,
+  "first_share": 0.25,
+  "steps": 54
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 10\ni = 4\nj = 3\nk = 2\nfor x in range(4):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j - x + y + 6 - a + b + c - 4 + d - 3 + e + f - 2\n        s += g + h - 3\nprint(s)",
+  "output": 98,
+  "run": "selfplay-s3",
+  "born": 224,
+  "first_share": 0.0,
+  "steps": 57
+ },
+ {
+  "level": 4,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 4\nfor x in range(3):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + x + y + a + b + c + d + e + f + g + x + y\nprint(s)",
+  "output": 112,
+  "run": "selfplay-s3",
+  "born": 221,
+  "first_share": 0.0,
+  "steps": 37
+ },
+ {
+  "level": 4,
+  "source": "a = 20\nb = 18\nc = 16\nd = 14\ne = 12\nf = 10\ng = 8\nh = 6\ni = 4\nj = 2\nfor m in range(4):\n    for n in range(m + 6):\n        a = a + (m + n) * 2 + 5\nprint(a)",
+  "output": 470,
+  "run": "selfplay-s3",
+  "born": 226,
+  "first_share": 0.0,
+  "steps": 80
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 7\nd = 5\ne = 4\nf = 3\ng = 4\nh = 3\nk = 2\nfor i in range(2):\n    for j in range(3):\n        s = a + b + c + d + e + f + g + h + k - i - j + a + b + c + d - 2\n        s += a + e + f - 3\nprint(s)",
+  "output": 75,
+  "run": "selfplay-s3",
+  "born": 212,
+  "first_share": 0.75,
+  "steps": 33
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 11\nc = 10\nd = 9\ne = 8\nf = 8\ng = 7\nh = 6\nfor i in range(3):\n    for j in range(i + 4):\n        a = a + (i + j) * 5 - 4\nprint(a)",
+  "output": 192,
+  "run": "selfplay-s3",
+  "born": 216,
+  "first_share": 0.0,
+  "steps": 46
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 4\nd = 5\ne = 3\nf = 2\ng = 1\nh = 0\nk = 3\nj = 4\nfor i in range(3):\n    for m in range(3):\n        total = a + b + c + d + e + f + g + h - i - j + m + 2 + a + d + e + 4\n        total += b + c + f - 1 + g + h + m\nprint(total)",
+  "output": 61,
+  "run": "selfplay-s3",
+  "born": 207,
+  "first_share": 0.0,
+  "steps": 45
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 5\nd = 7\ne = 4\nf = 3\ng = 9\nh = 5\ni = 6\nj = 4\nk = 7\nfor x in range(3):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j - x - y + a + b + c + d + e + f\nprint(s)",
+  "output": 87,
+  "run": "selfplay-s3",
+  "born": 216,
+  "first_share": 0.75,
+  "steps": 31
+ },
+ {
+  "level": 4,
+  "source": "a = 8\nb = 6\nc = 7\nd = 5\ne = 4\nf = 5\ng = 3\nh = 4\ni = 6\nj = 5\nk = 4\nfor step in range(2):\n    for m in range(3):\n        total = a + b + c + d + e + f + g + h + i + k + a + c + e + m + 3\n        total -= m + 2\nprint(total)",
+  "output": 72,
+  "run": "selfplay-s3",
+  "born": 231,
+  "first_share": 1.0,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 16\nb = 15\nc = 14\nd = 13\ne = 12\nf = 11\ng = 10\nh = 9\nk = 8\nl = 7\nm = 6\nfor i in range(2):\n    for j in range(4):\n        s = a + b + c + d + e + f + g + h + k + m + a + b + c + d + e - 5 + 2 * i - 3 * j + k - 4\n        s += a + b + f - 3\nprint(s)",
+  "output": 215,
+  "run": "selfplay-s3",
+  "born": 213,
+  "first_share": 0.25,
+  "steps": 41
+ },
+ {
+  "level": 4,
+  "source": "a = 15\nb = 18\nc = 12\nd = 10\ne = 9\nf = 8\ng = 7\nh = 6\ni = 5\nj = 4\nk = 3\nfor x in range(1):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + 5 + x + y + h + 2 + 4 - 3 + i + 2 + 1\n        s += j + k + 2 - x\nprint(s)",
+  "output": 130,
+  "run": "selfplay-s3",
+  "born": 237,
+  "first_share": 0.25,
+  "steps": 24
+ },
+ {
+  "level": 4,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 4\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e - 3 + k + f + g - 2\n        s += i + h + d - 1\nprint(s)",
+  "output": 136,
+  "run": "selfplay-s3",
+  "born": 227,
+  "first_share": 0.5,
+  "steps": 35
+ },
+ {
+  "level": 4,
+  "source": "a = 5\nb = 6\nc = 4\nd = 8\ne = 3\nf = 2\ng = 0\nh = 0\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + x + 2 * y + 1\n        total += x\n        g += total\n        h += total\nprint(g + h)",
+  "output": 384,
+  "run": "selfplay-s3",
+  "born": 202,
+  "first_share": 0.25,
+  "steps": 44
+ },
+ {
+  "level": 5,
+  "source": "a = 30\nb = 25\nc = 20\nd = 18\ne = 15\nf = 12\ng = 10\nh = 8\ni = 6\nj = 4\nk = 3\nfor step in range(1):\n    for m in range(3):\n        a = a + (step * 3 + m) * 5 + 3\nprint(a)",
+  "output": 54,
+  "run": "selfplay-s3",
+  "born": 254,
+  "first_share": 1.0,
+  "steps": 21
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 1\nfor x in range(1):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + d + f + 4 + x + 1 + (a + b + c + d + e + f + g + h + i + j) - 3\nprint(s)",
+  "output": 134,
+  "run": "selfplay-s3",
+  "born": 242,
+  "first_share": 0.5,
+  "steps": 19
+ },
+ {
+  "level": 5,
+  "source": "a = 11\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 3\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + a + c + e + f + g + h + i + j + x * 3 + y + 4 + k\nprint(total)",
+  "output": 108,
+  "run": "selfplay-s3",
+  "born": 264,
+  "first_share": 0.5,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 9\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 2\nk = 3\nfor x in range(1):\n    for y in range(2):\n        total = a + b + c + d + e + f + g + h + i + j + k + 4 + x + 2 * y + h + 3 + g + i + j + 2\n        total += k + y - x + 1\nprint(total)",
+  "output": 74,
+  "run": "selfplay-s3",
+  "born": 249,
+  "first_share": 0.5,
+  "steps": 21
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 3\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + 7 + x + 3 + y + 1 + a + b + c + d + e - 2 + i\nprint(s)",
+  "output": 112,
+  "run": "selfplay-s3",
+  "born": 243,
+  "first_share": 0.75,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 20\nb = 15\nc = 12\nd = 10\ne = 8\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor step in range(2):\n    for r in range(2):\n        a = a + (step * 3 + r) * 2 + 4\nprint(a)",
+  "output": 52,
+  "run": "selfplay-s3",
+  "born": 250,
+  "first_share": 1.0,
+  "steps": 25
+ },
+ {
+  "level": 5,
+  "source": "a = 25\nb = 20\nc = 18\nd = 15\ne = 12\nf = 10\ng = 8\nh = 6\ni = 4\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + a + b + c + d + e + f + g + h + i + b + c + d + e + f + 2 * x + g + 3\nprint(total)",
+  "output": 326,
+  "run": "selfplay-s3",
+  "born": 267,
+  "first_share": 0.75,
+  "steps": 17
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor k in range(3):\n    for l in range(4):\n        result = a + b + c + d + e + f + (g + h + i) + (j + l * 3 + k * 4) + 7\nprint(result)",
+  "output": 79,
+  "run": "selfplay-s3",
+  "born": 271,
+  "first_share": 0.75,
+  "steps": 42
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a * 2 + 4 * x + 7 + h + c - b + i\nprint(total)",
+  "output": 94,
+  "run": "selfplay-s3",
+  "born": 266,
+  "first_share": 1.0,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + g + h + 2 * x + 7\nprint(total)",
+  "output": 128,
+  "run": "selfplay-s3",
+  "born": 273,
+  "first_share": 1.0,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 10\nfor x in range(2):\n    total = a + b + c + d + e + f + g + h + i + j + a + d + f + 3 + x + 2 + e + k\nprint(total)",
+  "output": 99,
+  "run": "selfplay-s3",
+  "born": 254,
+  "first_share": 1.0,
+  "steps": 17
+ },
+ {
+  "level": 5,
+  "source": "a = 22\nb = 18\nc = 15\nd = 13\ne = 11\nf = 9\ng = 7\nh = 6\ni = 5\nj = 4\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + f + e + d + c + b + a + 2 * x + 5 + 3\nprint(total)",
+  "output": 320,
+  "run": "selfplay-s3",
+  "born": 278,
+  "first_share": 0.75,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + c + e + d + f + 2 * g + 3 * i + b + x + h + 4\nprint(total)",
+  "output": 123,
+  "run": "selfplay-s3",
+  "born": 271,
+  "first_share": 1.0,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor k in range(3):\n    total = a + b * k + (c + d * k) + (e + f * k) + (g + h * k) + (i + j * k) + 10 * k + 7\nprint(total)",
+  "output": 107,
+  "run": "selfplay-s3",
+  "born": 268,
+  "first_share": 0.75,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 1\nk = 1\nfor x in range(1):\n    total = a + b + c + d + e + f + g + h + i + j + a + c + e + d + 3 + x + (b + g + h + i) - 1\nprint(total)",
+  "output": 91,
+  "run": "selfplay-s3",
+  "born": 254,
+  "first_share": 1.0,
+  "steps": 15
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(2):\n    total = a + b + c + d + e + f + g + h + i + j + a + d + e + c + b + f + 3 * x + g + h + i + 4\nprint(total)",
+  "output": 116,
+  "run": "selfplay-s3",
+  "born": 272,
+  "first_share": 1.0,
+  "steps": 16
+ },
+ {
+  "level": 5,
+  "source": "a = 20\nb = 15\nc = 12\nd = 10\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor x in range(5):\n    total = a + 3 * b + 2 * c + d + 4 * e + 3 * f + 2 * g + h + 2 * i + j + k * x + 10\nprint(total)",
+  "output": 198,
+  "run": "selfplay-s3",
+  "born": 279,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 5,
+  "source": "a = 13\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + a + d + e + f + g + h + i + j + k + 4 + x + 2 + y + 3 - b + c + f - 1 + i + k + 2\nprint(s)",
+  "output": 139,
+  "run": "selfplay-s3",
+  "born": 242,
+  "first_share": 0.0,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 11\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 1\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + (a + d) + (e + g) + (f + h) + (i + k) + (b + c) + x + 4\nprint(total)",
+  "output": 118,
+  "run": "selfplay-s3",
+  "born": 264,
+  "first_share": 1.0,
+  "steps": 19
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\ns = 0\nfor x in range(4):\n    for y in range(3):\n        s = a * 3 + b * 2 + c + d * 2 + e + f * 3 + g * 2 + h + i * y + j * x + (a + b + c + d) * x + (e + f + g + h) * y + 12 * x + 7 * y + 5\nprint(s)",
+  "output": 302,
+  "run": "selfplay-s3",
+  "born": 275,
+  "first_share": 0.5,
+  "steps": 45
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(2):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + c + e + 2 + y + 3 + d + g + x + 1\nprint(s)",
+  "output": 98,
+  "run": "selfplay-s3",
+  "born": 259,
+  "first_share": 1.0,
+  "steps": 24
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + 2 * x + 3 * x + 8 + k + 5 * x + 3\nprint(total)",
+  "output": 172,
+  "run": "selfplay-s3",
+  "born": 280,
+  "first_share": 0.5,
+  "steps": 23
+ },
+ {
+  "level": 5,
+  "source": "a = 22\nb = 18\nc = 15\nd = 12\ne = 10\nf = 8\ng = 7\nh = 6\ni = 5\nj = 4\nk = 3\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + b + c + d + e + f + g + h + i + j + k + f + e + d + c + b + a + 2 * x + 7 + 3\nprint(total)",
+  "output": 319,
+  "run": "selfplay-s3",
+  "born": 278,
+  "first_share": 0.0,
+  "steps": 19
+ },
+ {
+  "level": 5,
+  "source": "a = 7\nb = 9\nc = 8\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 4\nj = 3\nk = 5\nfor x in range(2):\n    for y in range(2):\n        total = a + b + c + d + e + f + g + h + i + j + k + 6 + x + 2 * y + h + 3 + g + i + 2 + j + 1\n        total += k + 3 - x\nprint(total)",
+  "output": 90,
+  "run": "selfplay-s3",
+  "born": 244,
+  "first_share": 0.25,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 6\nc = 5\nd = 4\ne = 3\nf = 2\ng = 1\nh = 1\ni = 1\nj = 1\nk = 1\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + y + 4 + k\nprint(total)",
+  "output": 70,
+  "run": "selfplay-s3",
+  "born": 258,
+  "first_share": 0.75,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 7\nb = 6\nc = 5\nd = 4\ne = 3\nf = 2\ng = 1\nh = 2\ni = 3\nj = 2\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + c + e + 3 + x + y + 2 + g + i + b + d - 1 + a + f + h + 1\nprint(s)",
+  "output": 83,
+  "run": "selfplay-s3",
+  "born": 248,
+  "first_share": 1.0,
+  "steps": 28
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\nfor k in range(2):\n    for l in range(k + 4):\n        a = a + (3 * k + l + 2) + 4\nprint(a)",
+  "output": 93,
+  "run": "selfplay-s3",
+  "born": 253,
+  "first_share": 1.0,
+  "steps": 32
+ },
+ {
+  "level": 5,
+  "source": "a = 20\nb = 18\nc = 16\nd = 14\ne = 12\nf = 10\ng = 8\nh = 7\ni = 6\nj = 5\nk = 4\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + d + f + 4 + x + y + 2 + d + c + 3\nprint(s)",
+  "output": 202,
+  "run": "selfplay-s3",
+  "born": 243,
+  "first_share": 0.5,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 1\nfor x in range(1):\n    s = a + b + c + d + e + f + g + h + i + j + a + c + e + g + 3 + x + i + 2\nprint(s)",
+  "output": 78,
+  "run": "selfplay-s3",
+  "born": 259,
+  "first_share": 1.0,
+  "steps": 14
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\ni = 2\nj = 1\nfor x in range(1):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + (x + 1) - y + 2 + e + 2 + f + 1\n        s += g + h\nprint(s)",
+  "output": 92,
+  "run": "selfplay-s3",
+  "born": 245,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 6\nc = 5\nd = 7\ne = 4\nf = 3\ng = 5\nh = 6\ni = 4\nj = 5\nk = 3\nfor step in range(1):\n    total = a + b + c + d + e + f + g + h + i + j + a + d + 2 + step + 1 + b + 2 + g + 1 + c + 3 + i + 1\nprint(total)",
+  "output": 98,
+  "run": "selfplay-s3",
+  "born": 245,
+  "first_share": 0.75,
+  "steps": 15
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + i + a + 3 + y - x\nprint(total)",
+  "output": 126,
+  "run": "selfplay-s3",
+  "born": 259,
+  "first_share": 0.75,
+  "steps": 28
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 7\nc = 6\nd = 5\ne = 4\nf = 3\ng = 2\nh = 1\ni = 1\nj = 1\nk = 1\nfor i in range(2):\n    for j in range(3):\n        total = a + b + c + d + e + f + g + (h + i) + (j + 2) + k\nprint(total)",
+  "output": 42,
+  "run": "selfplay-s3",
+  "born": 258,
+  "first_share": 0.5,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 20\nb = 15\nc = 12\nd = 10\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor step in range(2):\n    for m in range(3):\n        a = a + (step * 3 + m) * 4 + 2\nprint(a)",
+  "output": 92,
+  "run": "selfplay-s3",
+  "born": 250,
+  "first_share": 1.0,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(2):\n    total = a + b + c + d + e + f + (g + h) + (i + j) + a + b + c + d + e + f + g + h + i + 4 + j - 2\nprint(total)",
+  "output": 112,
+  "run": "selfplay-s3",
+  "born": 265,
+  "first_share": 0.75,
+  "steps": 16
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + (2 * x + 4) + 3 * c + 2\nprint(total)",
+  "output": 144,
+  "run": "selfplay-s3",
+  "born": 274,
+  "first_share": 0.75,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 1\nfor x in range(1):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + b + c + 4 + d + e + h + i + j\nprint(total)",
+  "output": 106,
+  "run": "selfplay-s3",
+  "born": 256,
+  "first_share": 1.0,
+  "steps": 15
+ },
+ {
+  "level": 5,
+  "source": "a = 22\nb = 18\nc = 16\nd = 14\ne = 12\nf = 10\ng = 8\nh = 7\ni = 6\nj = 5\nk = 4\nfor x in range(2):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + c + f + 3 + x + y + 2 + d + e + 1\nprint(s)",
+  "output": 201,
+  "run": "selfplay-s3",
+  "born": 248,
+  "first_share": 0.25,
+  "steps": 29
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 12\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 6\nj = 5\nk = 4\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + k + 3 + x + y + h + 1 + 2 + g + i + 1 + j + 1\n        total += k + 2 - x\nprint(total)",
+  "output": 112,
+  "run": "selfplay-s3",
+  "born": 241,
+  "first_share": 0.75,
+  "steps": 35
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + 3 * x + 4 * a + 2 * b + 7 + c\nprint(total)",
+  "output": 137,
+  "run": "selfplay-s3",
+  "born": 274,
+  "first_share": 1.0,
+  "steps": 20
+ },
+ {
+  "level": 5,
+  "source": "a = 12\nb = 10\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + k + 3 + (x + 2) - y + 2\n        total += d + 2\nprint(total)",
+  "output": 149,
+  "run": "selfplay-s3",
+  "born": 243,
+  "first_share": 0.25,
+  "steps": 35
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 7\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + i + (j + 3 * x + k) + a + 4 * c + 6 * e + 3 * f\nprint(total)",
+  "output": 315,
+  "run": "selfplay-s3",
+  "born": 276,
+  "first_share": 0.75,
+  "steps": 19
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 6\nc = 5\nd = 4\ne = 3\nf = 2\ng = 1\nh = 7\ni = 5\nj = 4\nk = 3\nfor x in range(1):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + a + d + e + f + g + h + 3 + y + k\nprint(s)",
+  "output": 78,
+  "run": "selfplay-s3",
+  "born": 254,
+  "first_share": 0.75,
+  "steps": 21
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + x * 3 + 7 + 2 * x + x * 4\nprint(total)",
+  "output": 309,
+  "run": "selfplay-s3",
+  "born": 275,
+  "first_share": 0.5,
+  "steps": 20
+ },
+ {
+  "level": 5,
+  "source": "a = 12\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + a + c + d + e + f + g + h + i + j + a + b + x + 7 + c - 2 + e\nprint(total)",
+  "output": 145,
+  "run": "selfplay-s3",
+  "born": 268,
+  "first_share": 0.75,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 11\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(1):\n    s = a + b + c + d + e + f + g + h + i + j + a + c + d + e + 3 + g + h - 2 + i + j + 1\nprint(s)",
+  "output": 100,
+  "run": "selfplay-s3",
+  "born": 251,
+  "first_share": 1.0,
+  "steps": 14
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 7 + x * 3\nprint(total)",
+  "output": 338,
+  "run": "selfplay-s3",
+  "born": 278,
+  "first_share": 0.75,
+  "steps": 22
+ },
+ {
+  "level": 5,
+  "source": "a = 8\nb = 6\nc = 5\nd = 4\ne = 3\nf = 2\ng = 7\nh = 5\ni = 4\nj = 3\nfor x in range(3):\n    total = a + b + c + d + e + f + g + h + i + j + 3 * x + a + 2 * c + 3 * d + 2 * e + g + b + h + i + 4 + j\nprint(total)",
+  "output": 118,
+  "run": "selfplay-s3",
+  "born": 271,
+  "first_share": 1.0,
+  "steps": 18
+ },
+ {
+  "level": 5,
+  "source": "a = 9\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 1\nfor x in range(2):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + 3 + (x + 1) - y + 2\n        total += d + 1\nprint(total)",
+  "output": 104,
+  "run": "selfplay-s3",
+  "born": 243,
+  "first_share": 0.25,
+  "steps": 34
+ },
+ {
+  "level": 5,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 3\nfor x in range(2):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + c + e + 4 + x + 2 + b + d + i + 3\nprint(total)",
+  "output": 110,
+  "run": "selfplay-s3",
+  "born": 263,
+  "first_share": 1.0,
+  "steps": 17
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(4):\n    total = a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + (5 * x + 3 * k) + 2 * c + 4 * d + 6 * f + 8 * g + 10 * h + 7 * j + 5 * x + 4\nprint(total)",
+  "output": 415,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.25,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(7):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * k + 2 * x + 3 * x * x + 4 * x + 5 * x * 2 + 6 * x * 3 + 7 * x * 4 + 8 * x * 5 + 9 * x * 6 + 10 * x * 7 + 11 * x * 8 + 12\nprint(total)",
+  "output": 2400,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 27
+ },
+ {
+  "level": 6,
+  "source": "a = 15\nb = 18\nc = 14\nd = 16\ne = 13\nf = 11\ng = 10\nh = 9\ni = 8\nj = 7\nk = 6\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + g + h + i + j + k + f + e + d + c + b + a + x * 6 + 20 - 4 * x\nprint(total)",
+  "output": 397,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(4):\n    total = a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + (k * x + 4 * a + 3 * b + 2 * c + x * 7 + 5) + 3 * x + 6 + 2 * a + 4 * b + 3 * c + 2 * d + x * 6\nprint(total)",
+  "output": 474,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.0,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 10\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a * 2 + b * 3 + c * 4 + d * 3 + e * 2 + f * 3 + g * 2 + h * 4 + i * 3 + j * 4 + k * x + 6 * x + 5\nprint(total)",
+  "output": 281,
+  "run": "selfplay-s3",
+  "born": 288,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 8\nb = 9\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 10\nk = 7\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k * 3 + 2 * x + (a * 4 + b * 3 + c * 2 + d * 3 + e * 2 + f * 4 + g * 3 + h + i + j * 2 + k + 5 * x + 3)\nprint(total)",
+  "output": 263,
+  "run": "selfplay-s3",
+  "born": 286,
+  "first_share": 0.25,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 8\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i * 10 + j * 5 + k * 2 + x * 3 + 7 + 4 * b + 3 * c + 2 * d + 1 * e + a + 6 * f + 5 * g + 4 * h + 3 * i + 2 * j\nprint(total)",
+  "output": 283,
+  "run": "selfplay-s3",
+  "born": 288,
+  "first_share": 0.5,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 14\nfor x in range(2):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + k + 2 * x + 3 * x + 5\nprint(total)",
+  "output": 134,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.75,
+  "steps": 17
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 15\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + b + c + d + e + f + g + h + i + j + k + 3 * x + 2 * x + 12 + 5 * x + 8\nprint(total)",
+  "output": 200,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.75,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 7 * x + 4 * x + 3 * x * 2 + 5 * x + 12 + 2 * x * 3 + x * 6 + 8\nprint(total)",
+  "output": 465,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * k + x + 7 * (x + 3) - 4\nprint(total)",
+  "output": 445,
+  "run": "selfplay-s3",
+  "born": 286,
+  "first_share": 0.75,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 8\nb = 10\nc = 7\nd = 9\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 12\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + (i + j + k + x) * 3 + 7 + 2 * x\nprint(total)",
+  "output": 319,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 0.25,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + b + c + d + e + f + g + h + i + j + k + 3 * x + 2 * x + 15 + x + 7\nprint(total)",
+  "output": 172,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + b + c + d + e + f + g + h + i + j + k + 3 * x + 5 + 2 * x + 8\nprint(total)",
+  "output": 160,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 15\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 9\nfor step in range(7):\n    total = a + b + c + d + e + f + g + h + i + j + (k * 6 + 4 * step) + (2 * step * 5 + 3) + (a * 3 + b + 2 * c + d * 3 + e * 2 + f + g * 4 + h + i) + (step * 3 + 6) + (2 * step + 1) + (step * 5 + 2)\nprint(total)",
+  "output": 391,
+  "run": "selfplay-s3",
+  "born": 281,
+  "first_share": 0.0,
+  "steps": 27
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\ns = 0\nfor x in range(3):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 12 * y + (a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j) - 5\nprint(s)",
+  "output": 414,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 31
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 10\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + k + 2 * a + 3 * b + 4 * c + 5 * d + 6 * e + 7 * f + 8 * g + 9 * h + 10 * i + 11 * x + 5 * x + 3\nprint(total)",
+  "output": 411,
+  "run": "selfplay-s3",
+  "born": 288,
+  "first_share": 1.0,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 10\np = 1\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * p + 12 * x + 7 - 3 * x + 4 * x + 6\nprint(total)",
+  "output": 361,
+  "run": "selfplay-s3",
+  "born": 286,
+  "first_share": 0.75,
+  "steps": 24
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + k * 3 + 2 * x + 4 * x + 7 - a\nprint(total)",
+  "output": 149,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 13\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 11\nfor step in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + (k * 6 + 2 * step) + (a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + h + 2 * i + 3 * j + 4 * step + 5) + (7 * step + 3)\nprint(total)",
+  "output": 410,
+  "run": "selfplay-s3",
+  "born": 281,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 0\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 12 * x + 13 * x + 14 + 15 * x\nprint(total)",
+  "output": 430,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.25,
+  "steps": 22
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 8\ns = 0\nfor x in range(3):\n    for y in range(2):\n        s = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + k + 2 * x + 3 * y + (a + b + c + d + e + f + g + h + i + j + k) - 5\nprint(s)",
+  "output": 183,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 32
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nl = 10\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * l + 5 * x + 4 * x + 3\nprint(total)",
+  "output": 424,
+  "run": "selfplay-s3",
+  "born": 288,
+  "first_share": 0.75,
+  "steps": 24
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 6\nfor step in range(3):\n    for k in range(4):\n        a = a + (step * 7 + k * 3) * 5 + (2 * step + 3 * k) + 4\nprint(a)",
+  "output": 826,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 42
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 8\nfor x in range(7):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 5 * k + 3 * x + 4 * x + 6 * x * x + 7 * x * 2 + 8\nprint(total)",
+  "output": 701,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 27
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 13\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 11\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k * 4 + 3 * x + 2 * a + b + c + d + e + f + g + h + i + j + k * 2 + 5 * x + 8 + 4 * a + 3 * b + 2 * c + d + e + f + g + h + i + j + k + 7\nprint(total)",
+  "output": 400,
+  "run": "selfplay-s3",
+  "born": 286,
+  "first_share": 0.25,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(4):\n    total = a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + (k * x + 4 * a + 3 * b + 2 * c + x * d + 5 * e + 7 * f + 9 * g + 11 * h + 13 * i + 15 * j + 17 * x) + 6 + 2 * x + 3\nprint(total)",
+  "output": 583,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.0,
+  "steps": 21
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 12\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j * x + k * x + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 10 * i + 12 * j + 5 * x + 7 + 3 * x + 4\nprint(total)",
+  "output": 394,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 0.0,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 8\nb = 10\nc = 9\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + g + h + i + j + f + e + d + c + b + a + 4 * x + 20 - 2 * x + 7\nprint(total)",
+  "output": 200,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 22
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 12\nc = 8\nd = 9\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + 2 * c + 3 * d + 2 * e + f + 2 * g + 3 * h + 4 * i + 2 * j + 5 * x + 7 + 3 * a + 2 * b + c + d + e + f + g + h + i + j + 4 * x + 6\nprint(total)",
+  "output": 336,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 14\nc = 12\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nl = 1\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k + l + a + b + c + d + e + f + g + h + i + j + k + l + e + d + c + b + a + 4 * x + 7 + 2 * (a + b) + 3\nprint(total)",
+  "output": 289,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.0,
+  "steps": 24
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 8\nfor x in range(8):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 7 * k + 5 * x + 4 * x * 3 + 3 * x * 4 + 2 * x * 5 + 1 * x * 6 + 7 + 2 * x * 8 + 3 * x * 7 + 4 * x * 6 + 5 * x * 5 + 6 * x * 3 + 7\nprint(total)",
+  "output": 1424,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 29
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(7):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 7 * x + 4 * x + 6\nprint(total)",
+  "output": 424,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.75,
+  "steps": 27
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 6\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j + k * x + a * 2 + 3 * x + 4 * x + 5 * x + 6 * x + 7 * x + 8 + x\nprint(total)",
+  "output": 243,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 1.0,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 7 * x + 4 + 2 * x + 3\nprint(total)",
+  "output": 393,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.25,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 10\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j * x + a + 2 * x + k + 3 * x + 7 + x\nprint(total)",
+  "output": 109,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + 2 * x + 3 * f + 4 * g + 5 * h + 6 * i + 7 * j + 10 + 3 * x + 2\nprint(total)",
+  "output": 202,
+  "run": "selfplay-s3",
+  "born": 281,
+  "first_share": 0.75,
+  "steps": 20
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nfor x in range(4):\n    total = a + b + c + d + e + f + g + h + i * 5 + j * 4 + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 7\nprint(total)",
+  "output": 326,
+  "run": "selfplay-s3",
+  "born": 281,
+  "first_share": 0.5,
+  "steps": 20
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 13\nc = 11\nd = 9\ne = 8\nf = 7\ng = 6\nh = 5\ni = 4\nj = 3\nk = 2\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + a + b + c + d + e + f + g + h + i + j + g + h + i + j + k + b + c + d + e + f + g + h + i + j + k + 4 * x + 20 - 2 * x\nprint(total)",
+  "output": 268,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 15\nb = 12\nc = 10\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor step in range(3):\n    for layer in range(4):\n        a = a + (step * 7 + layer * 4) * 3 + (2 * step + 3 * layer) + 5 + layer\nprint(a)",
+  "output": 639,
+  "run": "selfplay-s3",
+  "born": 282,
+  "first_share": 0.0,
+  "steps": 43
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 11\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor step in range(8):\n    total = a + b + c + d + e + f + g + h + i + j + a * 2 + b * 3 + c * 4 + d * 3 + e * 2 + f * 3 + g * 4 + h * 5 + i * 6 + j * 4 + k * (3 * step + 5) + (2 * step + 3) + (4 * step + 1)\nprint(total)",
+  "output": 348,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.0,
+  "steps": 29
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 11\nc = 9\nd = 8\ne = 7\nf = 6\ng = 5\nh = 4\ni = 3\nj = 2\nk = 1\nfor step in range(6):\n    total = a + b + c + d + e + f + g + h + i + j + k * step * 4 + a * 3 + b * 2 + c * 1 + d * 2 + e * 3 + f * 2 + g * 4 + h * 3 + i * 2 + (5 * step + 7) + (3 * step + 5)\nprint(total)",
+  "output": 285,
+  "run": "selfplay-s3",
+  "born": 283,
+  "first_share": 0.25,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j + k + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * x + 7 + 2 * x + 4\nprint(total)",
+  "output": 362,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.75,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 8\nc = 7\nd = 6\ne = 5\nf = 4\ng = 3\nh = 2\ni = 1\nj = 9\nk = 11\nfor x in range(6):\n    total = a + b + c + d + e + f + g + h + i + j * x + k * x + 2 * x + 5 * x + 10 + 3 * x + 7\nprint(total)",
+  "output": 213,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 1.0,
+  "steps": 25
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 0\ns = 0\nfor x in range(4):\n    for y in range(3):\n        s = a + b + c + d + e + f + g + h + i + j + k + a + b + c + d + e + f + g + h + i + j + 2 * x + 3 * y + 5 + 2 * x + y\nprint(s)",
+  "output": 135,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.5,
+  "steps": 46
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 0\nfor x in range(5):\n    total = a + b + c + d + e + f + g + h + i + j + k + 2 * x + 3 * a + 4 * b + 5 * c + 6 * d + 7 * e + 8 * f + 9 * g + 10 * h + 11 * i + 12 * j + 13 * k + 7 + 2 * x + 4 * g + 6 * h + 8 * i + 10 * j\nprint(total)",
+  "output": 468,
+  "run": "selfplay-s3",
+  "born": 288,
+  "first_share": 0.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(4):\n    for y in range(4):\n        total = a + b + c + d + e + f + g + h + i + j + k + 2 * a + 3 * b + 4 * c + 5 * d + 6 * e + 7 * f + 8 * g + 9 * h + 10 * i + 11 * j + 12 * x + 8 * y + 5\nprint(total)",
+  "output": 406,
+  "run": "selfplay-s3",
+  "born": 287,
+  "first_share": 0.75,
+  "steps": 53
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 11\nfor x in range(4):\n    for y in range(3):\n        total = a + b + c + d + e + f + g + h + i + j + k + 2 * a + 3 * b + 4 * c + 5 * d + 6 * e + 7 * f + 8 * g + 9 * h + 10 * i + 11 * j + 12 * y + 13 * x + 7 + 6 * (a + b) + 5 * (c + d) + 4 * (e + f) + 3 * (g + h) + 2 * (i + j) + 10\nprint(total)",
+  "output": 681,
+  "run": "selfplay-s3",
+  "born": 284,
+  "first_share": 0.25,
+  "steps": 45
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 1\nfor x in range(5):\n    result = a + b + c + d + e + 2 * f + 3 * g + 4 * h + 5 * i + (j + 2 * x) + (a + 2 * b + 3 * c - x) + 4 + 2 * x + k\nprint(result)",
+  "output": 154,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 1.0,
+  "steps": 23
+ },
+ {
+  "level": 6,
+  "source": "a = 10\nb = 9\nc = 8\nd = 7\ne = 6\nf = 5\ng = 4\nh = 3\ni = 2\nj = 1\nk = 9\nfor x in range(8):\n    total = a + b + c + d + e + f + g + h + i + j + a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + 9 * i + 10 * j + 11 * a + 12 * b + 13 * c + 14 * d + 15 * e + 16 * f + 17 * g + 18 * h + 19 * i + 20 * j + 21 * k + 22 * x + 23 * x + 24 * x * x + 25 * x + 26\nprint(total)",
+  "output": 2926,
+  "run": "selfplay-s3",
+  "born": 285,
+  "first_share": 0.0,
+  "steps": 29
+ }
+]

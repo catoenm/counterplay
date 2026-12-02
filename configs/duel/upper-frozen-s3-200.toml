@@ -1,0 +1,27 @@
+# One measurement, no training: the control's seed 3 as saved at step 200, on all fifteen ladder levels and the whole of GSM8K's test set.
+# The first ten levels were used up after 100 steps of practice (docs/duel.md); levels 11 to 15 run two to four times
+# as long and need room. GSM8K in full (1,319 problems, not the first 300) for a narrower interval on the public benchmark.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 3000     # a level-15 program runs about 230 steps; a line of working for each pass has to fit
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0                   # no pool is written: nothing is practised
+solver_samples = 4
+engine_memory = 0.35
+init_from = "runs/duel/frozen-s3/adapter-0200"
+
+[measure]
+per_level = 40
+levels = 15
+proposals = 0
+
+[battery]
+version = 2
+per_family = 60
+standard = 1319
+max_tokens = 1800

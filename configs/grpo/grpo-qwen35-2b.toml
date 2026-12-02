@@ -1,0 +1,38 @@
+# Learning from profit with reasoning on: Qwen3.5-2B, trained on single decisions scored by replay.
+#
+# Do not run this as it stands. The smoke test (2026-11-23) showed that every answer was still
+# reasoning when its 768 tokens ran out, so no answer held an order and training had nothing to
+# learn from. It needs a much larger `max_completion_tokens` (and `context_tokens`) first, and a
+# measurement of how long the reasoning runs. grpo-qwen35-2b-plain.toml is the reasoning-off run.
+[market]
+rounds = 32
+
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = true
+max_completion_tokens = 768
+context_tokens = 3072
+
+[situations]
+games = 48                       # 384 situations from scripted games; 80 steps use 320
+per_game = 8
+
+[reward]
+kind = "trading"
+horizon = 2
+futures = 4
+continuation = "both"
+
+[train]
+steps = 80
+generations = 8
+situations_per_step = 4
+learning_rate = 1e-5
+engine_sleeps = false            # fine on a 48 GB card; on 24 GB pass --set train.engine_sleeps=true
+
+[eval]
+dev_families = 4
+opponents = ["both", "taker", "maker"]
+candidate_seats = [0, 2]
+before = ["plain", "thinking"]
+after = ["thinking"]

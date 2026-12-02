@@ -1,0 +1,24 @@
+# Tiny random model, no download. Checks that the whole loop runs; it will not learn to trade.
+[env]
+max_rounds = 4
+
+[model]
+name = "toy"
+trainable = "all"
+infer_batch_tokens = 200000
+train_batch_tokens = 200000
+
+[train]
+mode = "rl"
+updates = 3
+games_per_update = 2
+learning_rate = 1e-3
+checkpoint_every = 1
+snapshot_every = 1
+lineup = ["learner", "past", "signal", "random"]
+
+[eval]
+every = 2
+dev_families = 2
+final_families = 2
+bootstrap = 200

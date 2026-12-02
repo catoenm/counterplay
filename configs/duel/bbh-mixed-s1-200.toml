@@ -1,0 +1,27 @@
+# One measurement, no training: the mixed-pool control's seed 1 as saved at step 200, on the whole of BIG-Bench Hard (27 tasks, 6,511 questions).
+# A published benchmark with more room at the top than GSM8K, none of it about programs. The ladder is asked too because a
+# run always asks it; one program a level keeps that short.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 1536
+context_tokens = 4096
+
+[train]
+challenger = "frozen"
+steps = 0
+start_pool = 0                   # no pool is written: nothing is practised
+solver_samples = 4
+engine_memory = 0.35
+init_from = "runs/duel/mixed-s1/adapter-0200"
+
+[measure]
+per_level = 1
+proposals = 0
+
+[battery]
+version = 2
+per_family = 0
+standard = 0
+bbh = 250
+max_tokens = 1800
