@@ -1,6 +1,7 @@
 """Score paired thinking-mode action draws and estimate their finite-sampling uncertainty."""
 from __future__ import annotations
 
+import argparse
 from collections import Counter, defaultdict
 from functools import lru_cache
 from hashlib import sha256
@@ -17,7 +18,8 @@ from selfplay.gamekit.run import point_name
 from scripts.gamekit_rule_flip import digest
 from scripts.gamekit_rule_flip_results import durable
 
-ROOT = Path("runs/gamekit-thinking-transfer-v1")
+ROOT = Path("runs/gamekit-thinking-transfer-v2")
+LEGACY_ROOT = Path("runs/gamekit-thinking-transfer-v1")
 PRIOR = Path("runs/gamekit-warm-transfer-120-v1")
 LABELS = ("original", "warm", "selfplay-7201", "selfplay-7202", "selfplay-7203")
 MODES = ("off", "on")
@@ -58,7 +60,21 @@ def classify_reply(table, point, reply, mode):
     return action, "valid"
 
 
-def load_actions(folder, table, ns, mode, game_index, tokenizer, end_id, prompt_ids):
+def length_policy(receipts, *, legacy):
+    """Use the context actually reported for each checkpoint."""
+    contexts = {}
+    expected_cap = 2048 if legacy else None
+    for label, receipt in receipts.items():
+        context = receipt["context"]
+        if type(context) is not int or context <= 0 or receipt["max_tokens"] != expected_cap:
+            raise ValueError(f"Unexpected generation settings for {label}")
+        if legacy and context != 3072:
+            raise ValueError(f"Unexpected historical context window for {label}")
+        contexts[label] = context
+    return contexts, expected_cap
+
+
+def load_actions(folder, table, ns, mode, game_index, tokenizer, end_id, prompt_ids, context, max_tokens):
     points = engine.infosets(table.game)
     actions = []
     reasons = Counter()
@@ -71,7 +87,10 @@ def load_actions(folder, table, ns, mode, game_index, tokenizer, end_id, prompt_
             assert row["prompt"] == table.show(point, "brief")
             signature = (row["prompt_ids_sha256"], row["prompt_tokens"])
             assert signature == prompt_signature(tokenizer, row["prompt"], mode)
-            assert signature[1] + 2048 <= 3072
+            room = context - signature[1]
+            if room <= 0 or (max_tokens is not None and max_tokens > room):
+                raise ValueError("Prompt leaves insufficient context for the declared evaluation")
+            allowance = room if max_tokens is None else max_tokens
             assert prompt_ids.setdefault((mode, table.name, row_index), signature) == signature
             legal = engine.legal(table.game, point[3])
             samples = []
@@ -80,7 +99,9 @@ def load_actions(folder, table, ns, mode, game_index, tokenizer, end_id, prompt_
                 seed = 8120000 + game_index * 100000 + row_index * 100 + j
                 assert reply["seed"] == seed
                 ids = reply["token_ids"]
-                assert len(ids) == reply["tokens"] and 0 <= len(ids) <= 2048
+                assert len(ids) == reply["tokens"] and len(ids) <= allowance
+                if max_tokens is None and reply["finish_reason"] == "length" and len(ids) != room:
+                    raise ValueError("Generation stopped for length before exhausting the context window")
                 assert id_digest(ids) == reply["output_token_ids_sha256"]
                 assert reply["finished"] == (reply["finish_reason"] == "stop")
                 text_ids = ids[:-1] if ids and ids[-1] == end_id else ids
@@ -210,48 +231,70 @@ def outcome_text(mode, result):
             "both directions.")
 
 
+def unequal_context_truncation(contexts, outcomes, labels, mode):
+    return len({contexts[label] for label in labels}) > 1 and any(
+        outcomes[label][mode][game]["truncated"] > 0 for label in labels for game in TARGETS
+    )
+
+
+def continuation_decision(comparisons):
+    primary = [comparisons[mode]["warm"] for mode in MODES]
+    if any(result["resolved"] and result["replicated_pattern"] == "joint_gain" for result in primary):
+        return "joint_gain_in_a_mode"
+    on = comparisons["on"]["warm"]
+    if on["resolved"] and on["replicated_pattern"] in ("poker_up_dice_down", "poker_down_dice_up"):
+        return "focused_training_indicated"
+    if any(result.get("unequal_context_truncation", False) for result in primary):
+        return "inconclusive_unequal_context_truncation"
+    return "no_resolved_on_split"
+
+
 def report(root=ROOT):
     from scripts.gamekit_thinking_eval import panel
     from transformers import AutoTokenizer
     root = Path(root)
     prior = load(PRIOR/"results.json")["training"]
     hashes = {"original": prior["warm"]["start"], **{label: prior[label]["end"] for label in LABELS[1:]}}
-    if root == ROOT or (root/"intent.json").exists():
+    root_data = root/"recovered" if (root/"recovered").exists() else root
+    receipts = {label:load(root_data/label/"complete.json") for label in LABELS}
+    legacy = root.name == LEGACY_ROOT.name or (root.name != ROOT.name and receipts["original"]["max_tokens"] == 2048)
+    protocol = "docs/gamekit-thinking-transfer.md" if legacy else "docs/gamekit-thinking-transfer-v2.md"
+    if root.name in (ROOT.name, LEGACY_ROOT.name) or (root/"intent.json").exists():
         intent = load(root/"intent.json")
         assert intent["labels"] == list(LABELS)
         assert {Path(k).name:v for k,v in intent["weights"].items()} == hashes
-        protocol = "docs/gamekit-thinking-transfer.md"
         worker = "scripts/gamekit_thinking_eval.py"
         assert digest(Path(protocol)) == intent["files"][protocol]
-        if (root/"inference-batch-amendment.json").exists():
+        original = root/"worker-as-dispatched.py"
+        if legacy and (root/"inference-batch-amendment.json").exists():
             amendment = load(root/"inference-batch-amendment.json")
-            original = root/"worker-as-dispatched.py"
             assert intent["files"][worker] == amendment["before"] == digest(original)
-            assert amendment["after"] == digest(Path(worker))
-            assert original.read_text().replace("per_device_train_batch_size=2,","per_device_train_batch_size=128,") == Path(worker).read_text()
+            original_bytes = original.read_bytes()
+            setting = b"per_device_train_batch_size=2,"
+            assert original_bytes.count(setting) == 1
+            amended = original_bytes.replace(setting, b"per_device_train_batch_size=128,")
+            assert sha256(amended).hexdigest() == amendment["after"]
             dispatch = load(root/"amended-dispatch.json")
             assert dispatch["change_receipt"] == digest(root/"inference-batch-amendment.json")
             assert dispatch["archived_incomplete_sha256"] == digest(root/"pre-batch-fix.tgz")
         else:
-            assert digest(Path(worker)) == intent["files"][worker]
+            assert digest(original if legacy and original.exists() else Path(worker)) == intent["files"][worker]
     tokdir = PRIOR/"recovered/warm/adapter"
     tokenizer = AutoTokenizer.from_pretrained(str(tokdir), local_files_only=True)
     end_id = tokenizer.eos_token_id
     assert end_id is not None
     panels = list(panel())
     assert [(t.name, n) for t,n in panels] == [("ante-two-kuhn",24), ("asymmetric-leduc",8), ("double-rising-dice",8)]
-    root_data = root/"recovered" if (root/"recovered").exists() else root
     raw_hashes, outcomes, boot = {}, {}, {}
     prompt_ids = {}
-    receipts = {label:load(root_data/label/"complete.json") for label in LABELS}
+    contexts, max_tokens = length_policy(receipts, legacy=legacy)
     for label, receipt in receipts.items():
         assert receipt["label"] == label and receipt["adapter_sha256"] == hashes[label]
-        assert receipt["max_tokens"] == 2048 and receipt["base_revision"] == BASE_REVISION
+        assert receipt["base_revision"] == BASE_REVISION
         source = receipt["source"]
         assert source["eos_token_id"] == end_id and source["adapter_tensors_checked"] == 372
         assert source["template_sha256"] == digest(tokdir/"chat_template.jinja")
         assert source["adapter_sha256"] == hashes[label] and source["base_revision"] == BASE_REVISION
-        assert receipt["context"] == 3072
         expected = {f"{mode}/{table.name}.jsonl.gz" for mode in MODES for table,_ in panels}
         assert expected | {f"{m}/complete.json" for m in MODES} == set(receipt["files"])
         for mode in MODES:
@@ -270,7 +313,8 @@ def report(root=ROOT):
         indices[:,0,:] = np.arange(ns)
         for label in LABELS:
             for mode in MODES:
-                choices, stats = load_actions(root_data/label, table, ns, mode, index, tokenizer, end_id, prompt_ids)
+                choices, stats = load_actions(root_data/label, table, ns, mode, index, tokenizer, end_id, prompt_ids,
+                                             contexts[label], max_tokens)
                 obs = receipts[label]["modes"][mode]["games"][table.name]
                 assert stats["reasons"] == {k:v for k,v in obs["status_counts"].items() if v}
                 assert stats["draws"] == obs["responses"] and stats["total_output_tokens"] == obs["generated_tokens"]
@@ -317,20 +361,27 @@ def report(root=ROOT):
                          exploitability_change=mean(f["exploitability"]-baseline["exploitability"] for f in finals),
                          half_differences=[mean(f["halves"][h]["payoff"] for f in finals)-baseline["halves"][h]["payoff"] for h in (0,1)])
             pattern = signal(diffs)
+            included = (base, *LABELS[2:])
             pattern["coverage_sufficient"] = all(outcomes[label][mode][table.name]["valid"]>=.5
-                                                 for label in (base,*LABELS[2:]) for table,_ in panels)
+                                                 for label in included for table,_ in panels)
             pattern["resolved"] = (pattern["replicated_pattern"]!="mixed" and pattern["coverage_sufficient"]
                                    and pattern["intervals_support_both_directions"])
+            if not legacy:
+                pattern["unequal_context_truncation"] = unequal_context_truncation(contexts, outcomes, included, mode)
+                if pattern["unequal_context_truncation"]:
+                    pattern["resolved"] = False
             baseline_comparisons[base] = dict(differences=diffs, **pattern)
         comparisons[mode] = baseline_comparisons
-    on = comparisons["on"]["warm"]
-    gain = any(r["warm"]["resolved"] and r["warm"]["replicated_pattern"]=="joint_gain" for r in comparisons.values())
-    split = on["resolved"] and on["replicated_pattern"] in ("poker_up_dice_down","poker_down_dice_up")
-    decision = "joint_gain_in_a_mode" if gain else "focused_training_indicated" if split else "no_resolved_on_split"
+    decision = continuation_decision(comparisons)
+    different_windows = len(set(contexts.values())) > 1
     data = {"base_revision":BASE_REVISION,"hashes":raw_hashes,"outcomes":outcomes,"thinking_on_minus_off":mode_effects,
             "continuation_vs_baselines":comparisons,"decision":decision,
-            "protocol_sha256":digest(Path("docs/gamekit-thinking-transfer.md")),
+            "protocol_sha256":digest(Path(protocol)),
             "bootstrap":{"draw_replicates":REPEATS,"seed_base":941700,"resampling_unit":"matched draw within decision point; fixed games and training seeds"}}
+    if not legacy:
+        data["generation"] = {"max_tokens": max_tokens, "context_by_checkpoint": contexts}
+    responses_heading = ("## Responses within 2,048 output tokens" if legacy
+                         else "## Responses using each checkpoint’s full context window")
     lines = ["# Thinking on held-out poker and liar’s dice", "",
              "Scores are normalized expected payoff against a fixed solver, averaged across both seats. "
              "The poker score weights four-rank poker and Leduc equally; dice uses a three-face escalating-stakes game.", "",
@@ -350,8 +401,19 @@ def report(root=ROOT):
     lines.extend(["",*(outcome_text(m,comparisons[m]["warm"])+"\n" for m in MODES),
                  "The intervals capture finite action sampling for these five checkpoints. All three training seeds share the same warm-up. "
                  "The intervals leave uncertainty about other training seeds, game variants and opponents unmeasured.","",
-                 "## Responses within 2,048 output tokens","",
-                 "| Checkpoint | Mode | Legal | Truncated | Mean completion tokens | Generation minutes |",
+                 responses_heading,""])
+    if not legacy:
+        if different_windows:
+            windows = ", ".join(f"{label} {contexts[label]:,}" for label in LABELS)
+            lines.extend([f"Prompt and output window in tokens by checkpoint: {windows}.", ""])
+        else:
+            lines.extend([f"Each checkpoint had {contexts['original']:,} tokens for prompt and output combined.", ""])
+        for mode in MODES:
+            for base, comparison in comparisons[mode].items():
+                if comparison["unequal_context_truncation"]:
+                    lines.extend([f"With thinking {mode}, the comparison against {base} included unequal context "
+                                  "windows and at least one truncated response. Its payoff estimates are descriptive.", ""])
+    lines.extend(["| Checkpoint | Mode | Legal | Truncated | Mean completion tokens | Generation minutes |",
                  "|---|---|---:|---:|---:|---:|"])
     for label in LABELS:
         for mode in MODES:
@@ -363,12 +425,14 @@ def report(root=ROOT):
             lines.append(f"| {label} | {mode} | {valid:.1%} | {trunc:.1%} | {tok:.0f} | {mins:.1f} |")
     lines.extend(["", f"Prespecified decision: `{decision}`. An invalid decision uses the uniform legal fallback in the sensitivity check. "
                   "Uniform play can score above a systematically bad policy. A payoff increase alone can therefore accompany many missing actions.","",
-                  "[Predeclared method](../../docs/gamekit-thinking-transfer.md) · [Per-game measurements and comparisons](results.json)"])
+                  f"[Predeclared method](../../{protocol}) · [Per-game measurements and comparisons](results.json)"])
     durable(root/"results.json",json.dumps(data,indent=2,allow_nan=False)+"\n")
     durable(root/"results.md","\n".join(lines)+"\n")
     return data
 
 
 if __name__=="__main__":
-    result = report()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run-dir", type=Path, default=ROOT)
+    result = report(parser.parse_args().run_dir)
     print(result["decision"])

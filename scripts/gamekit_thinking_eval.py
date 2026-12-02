@@ -1,7 +1,7 @@
 """Score frozen game-kit adapters with and without Qwen native thinking on RunPod.
 
 Run one checkpoint with python -m scripts.gamekit_thinking_eval <label>. Both modes
-receive the same user text, per-draw random seeds and generated-token budget.
+receive the same user text and per-draw random seeds and can use the available context.
 The local report can reconstruct strategies from each reply and its token IDs.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ from selfplay.gamekit.run import point_name
 from selfplay.poker.game import Rules
 
 
-ROOT = Path("runs/gamekit-thinking-transfer-v1")
+ROOT = Path("runs/gamekit-thinking-transfer-v2")
 BASE = "Qwen/Qwen3.5-2B"
 BASE_REVISION = "15852e8c16360a2fea060d615a32b45270f8a8fc"
 TEMPLATE_SHA256 = "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
@@ -34,8 +34,6 @@ WEIGHTS = {
     "selfplay-7203": "e0406cafbf74fb6ea5137b09480bac948483a58f96396702c068d310f9814812",
 }
 LABELS = tuple(WEIGHTS)
-MAX_TOKENS = 2048
-CONTEXT = 3072
 REQUESTS_PER_BATCH = 192
 
 
@@ -108,8 +106,9 @@ def load_engine(adapter, expected):
     args = GRPOConfig(
         output_dir="/workspace/thinking-eval-inference", max_steps=1, seed=817991,
         per_device_train_batch_size=128, num_generations=2, gradient_accumulation_steps=1,
-        max_completion_length=MAX_TOKENS, beta=0.0, use_vllm=True, vllm_mode="colocate",
-        vllm_gpu_memory_utilization=0.60, vllm_max_model_length=CONTEXT, vllm_enable_sleep_mode=False,
+        max_completion_length=None, beta=0.0, use_vllm=True, vllm_mode="colocate",
+        # vLLM's -1 selects the largest supported context that fits on this GPU.
+        vllm_gpu_memory_utilization=0.60, vllm_max_model_length=-1, vllm_enable_sleep_mode=False,
         report_to="none", save_strategy="no", disable_tqdm=True, shuffle_dataset=False,
     )
     lora = LoraConfig(
@@ -145,15 +144,15 @@ def load_engine(adapter, expected):
     }
 
 
-def prompt_ids(tokenizer, prompt, thinking):
+def prompt_ids(tokenizer, prompt, thinking, context):
     template = tokenizer.apply_chat_template(
         [{"role": "user", "content": prompt}], tokenize=False, add_generation_prompt=True, enable_thinking=thinking)
     suffix = "<|im_start|>assistant\n<think>\n" if thinking else "<|im_start|>assistant\n<think>\n\n</think>\n\n"
     if not template.endswith(suffix):
         raise ValueError("Thinking mode was not applied by the tokenizer")
     ids = tokenizer(template, add_special_tokens=False)["input_ids"]
-    if len(ids) + MAX_TOKENS > CONTEXT:
-        raise ValueError("Prompt would leave less than the allocated completion budget")
+    if len(ids) >= context:
+        raise ValueError(f"Prompt of {len(ids)} tokens leaves no space in the {context}-token context")
     return ids
 
 
@@ -171,10 +170,11 @@ def evaluate_game(llm, tokenizer, game_index, table, draws, thinking, folder):
         for first in range(0, len(points), points_per_batch):
             batch = points[first:first+points_per_batch]
             prompts = [table.show(pt, "brief") for pt in batch]
-            inputs = [prompt_ids(tokenizer, prompt, thinking) for prompt in prompts]
+            inputs = [prompt_ids(tokenizer, prompt, thinking, llm.model_config.max_model_len) for prompt in prompts]
             requests = [{"prompt_token_ids": ids} for ids in inputs for _ in range(draws)]
             seeds = [sample_seed(game_index, first+j, d) for j in range(len(batch)) for d in range(draws)]
-            params = [SamplingParams(n=1, temperature=1.0, top_p=1.0, top_k=-1, max_tokens=MAX_TOKENS,
+            # Explicit None gives each request the remaining context. Omitting it defaults to 16.
+            params = [SamplingParams(n=1, temperature=1.0, top_p=1.0, top_k=-1, max_tokens=None,
                                      seed=seed, stop_token_ids=[tokenizer.eos_token_id]) for seed in seeds]
             outputs = llm.generate(requests, sampling_params=params, use_tqdm=False)
             if len(outputs) != len(requests):
@@ -220,7 +220,8 @@ def run(label):
     trainer, tokenizer, source = load_engine(ROOT / "inputs" / label, WEIGHTS[label])
     order = ("off", "on") if LABELS.index(label) % 2 == 0 else ("on", "off")
     result = {"label": label, "adapter_sha256": WEIGHTS[label], "base_revision": BASE_REVISION, "source": source,
-              "max_tokens": MAX_TOKENS, "context": CONTEXT, "mode_order": order, "modes": {}, "files": {}}
+              "max_tokens": None, "context": trainer.vllm_generation.llm.model_config.max_model_len,
+              "mode_order": order, "modes": {}, "files": {}}
     for mode in order:
         folder = dest / mode
         folder.mkdir()

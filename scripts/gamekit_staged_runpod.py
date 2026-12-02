@@ -1,4 +1,8 @@
-"""Run the two December 2 game-kit stages on bounded, independently recoverable RunPod workers."""
+"""Run game-kit stages on bounded, independently recoverable RunPod workers.
+
+`thinking` selects the new evaluation. Use `thinking-v1 costs` to read the
+closed 2,048-token trial's saved reconciliation.
+"""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -19,7 +23,6 @@ from selfplay.orderbook_lab import cloud
 SHARED_MODULES = ("gamekit_rule_flip", "gamekit_rule_flip_runpod", "gamekit_warm_transfer",
                   "gamekit_warm_runpod", "gamekit_staged_runpod")
 PREVIOUS = Path("runs/gamekit-warm-transfer-120-v1/recovered")
-THINK_LABELS = ("original", "warm", "selfplay-7201", "selfplay-7202", "selfplay-7203")
 
 
 @dataclass
@@ -32,26 +35,23 @@ class Stage:
     labels: tuple[str, ...]
     files: list[Path]
     adapters: dict[Path, Path]
-
-    @property
-    def name(self):
-        return "gamekit-" + self.key + "-20261202"
+    name: str
 
 
 def stage_for(key):
     if key == "thinking":
-        module = "gamekit_thinking_eval"
-        root = Path("runs/gamekit-thinking-transfer-v1")
+        from scripts import gamekit_thinking_eval as thinking
+        root = thinking.ROOT
         paths = {root/"inputs"/label: (flip.OLD if label == "original" else PREVIOUS/label/"adapter")
-                 for label in THINK_LABELS}
-        stage = Stage(key, root, module, "gkthinkmode", 10., THINK_LABELS,
-                      [Path("docs/gamekit-thinking-transfer.md")], paths)
+                 for label in thinking.LABELS}
+        stage = Stage(key, root, "gamekit_thinking_eval", "gkthinkv2", 10., thinking.LABELS,
+                      [Path("docs/gamekit-thinking-transfer-v2.md")], paths, name=root.name)
     elif key == "mixed":
         from scripts import gamekit_mixed_transfer as mixed
         root = mixed.ROOT
         stage = Stage(key, root, "gamekit_mixed_transfer", "gkmixboth", 9., tuple(mixed.LABELS),
                       [root/"bank.json", Path("docs/gamekit-mixed-transfer.md")],
-                      {mixed.START: PREVIOUS/"warm/adapter"})
+                      {mixed.START: PREVIOUS/"warm/adapter"}, name="gamekit-mixed-20261202")
     else:
         raise ValueError(key)
     stage.files += [Path("scripts")/(n+".py") for n in (*SHARED_MODULES,stage.module)]
@@ -166,13 +166,13 @@ def start(stage):
     assert (not api.pods() and cloud.quote(api,"NVIDIA A40",stage.hours,40)["usd_per_hour"]<.596
             and budget["commitments_usd"]<=budget["limit_usd"])
     snap={str(p):flip.digest(p) for p in stage.files}
-    expected={"original":flip.START_HASH}
-    for label in THINK_LABELS[1:]:
-        expected[label]=flip.read(PREVIOUS/label/"complete.json")["end"]
+    weights = {}
     for target,source in stage.adapters.items():
-        assert flip.digest(source/"adapter_model.safetensors")==expected[target.name]
+        expected = flip.START_HASH if target.name == "original" else flip.read(PREVIOUS/target.name/"complete.json")["end"]
+        assert flip.digest(source/"adapter_model.safetensors") == expected
+        weights[str(target)] = expected
     flip.save(root/"intent.json",dict(time=time.time(),hours=stage.hours,files=snap,
-              weights={str(d):expected[d.name] for d in stage.adapters},labels=stage.labels,budget=flip.digest(root/"budget.json")))
+              weights=weights,labels=stage.labels,budget=flip.digest(root/"budget.json")))
     vol=api.call("POST","/global-volumes",{"name":stage.name})
     volume=vol["id"]
     flip.save(root/"volume.json",{"id":volume,"name":vol["name"]})
@@ -246,8 +246,11 @@ def costs(stage):
 
 
 if __name__=="__main__":
-    stage=stage_for(sys.argv[1])
-    action=sys.argv[2]
+    key, action = sys.argv[1:]
+    if (key, action) == ("thinking-v1", "costs"):
+        print(Path("runs/gamekit-thinking-transfer-v1/cost-reconciliation.json").read_text())
+        sys.exit(0)
+    stage=stage_for(key)
     if action=="start":
         start(stage)
     elif action=="finish":
