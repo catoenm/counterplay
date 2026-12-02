@@ -1,0 +1,568 @@
+{
+  "outcomes": {
+    "original": {
+      "fresh": {
+        "correct": 0,
+        "pairs": 96,
+        "accuracy": 0.0,
+        "by_wording": {
+          "referee": 0,
+          "note": 0
+        },
+        "decisions": {
+          "call_correct": 1,
+          "invalid": 191,
+          "fold_correct": 0
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.1513865497817018,
+        "fallback": -0.15398400399991152,
+        "exploitability": 0.33414770472868516,
+        "valid": 0.9635416666666666,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.19573935283505903,
+        "fallback": -0.19960292133475674,
+        "exploitability": 0.35048886214484265,
+        "valid": 0.98125,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -1.1892422178809023,
+        "fallback": -1.1720792485398168,
+        "exploitability": 1.7409184625616039,
+        "valid": 0.9331597222222222,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.1735629513083804,
+        "fallback": -0.17679346266733414,
+        "exploitability": 0.3423182834367639,
+        "valid": 0.9723958333333333
+      }
+    },
+    "warm": {
+      "fresh": {
+        "correct": 33,
+        "pairs": 96,
+        "accuracy": 0.34375,
+        "by_wording": {
+          "referee": 0.4583333333333333,
+          "note": 0.22916666666666666
+        },
+        "decisions": {
+          "call_correct": 67,
+          "invalid": 6,
+          "fold_correct": 38
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.1647359807646272,
+        "fallback": -0.1649030738807678,
+        "exploitability": 0.3045258919894488,
+        "valid": 1.0,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.2178358928316391,
+        "fallback": -0.22368616481960527,
+        "exploitability": 0.32950817329675364,
+        "valid": 0.996875,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -0.707860598787658,
+        "fallback": -0.5879600769051343,
+        "exploitability": 1.7499637182268089,
+        "valid": 0.9991319444444444,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.19128593679813316,
+        "fallback": -0.19429461935018655,
+        "exploitability": 0.3170170326431012,
+        "valid": 0.9984375
+      }
+    },
+    "selfplay-7201": {
+      "fresh": {
+        "correct": 1,
+        "pairs": 96,
+        "accuracy": 0.010416666666666666,
+        "by_wording": {
+          "referee": 0.020833333333333332,
+          "note": 0
+        },
+        "decisions": {
+          "call_correct": 95,
+          "invalid": 3,
+          "fold_correct": 1
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.1144523338432316,
+        "fallback": -0.11310664593150334,
+        "exploitability": 0.33329790249433106,
+        "valid": 0.9965277777777778,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.14245082035199882,
+        "fallback": -0.1366711283342544,
+        "exploitability": 0.2663521857717138,
+        "valid": 0.9958333333333333,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -1.1305338948883799,
+        "fallback": -1.1291880226438027,
+        "exploitability": 1.5651929574004013,
+        "valid": 0.9939236111111112,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.1284515770976152,
+        "fallback": -0.12488888713287888,
+        "exploitability": 0.29982504413302247,
+        "valid": 0.9961805555555556
+      }
+    },
+    "demo-7201": {
+      "fresh": {
+        "correct": 31,
+        "pairs": 96,
+        "accuracy": 0.3229166666666667,
+        "by_wording": {
+          "referee": 0.3541666666666667,
+          "note": 0.2916666666666667
+        },
+        "decisions": {
+          "call_correct": 55,
+          "invalid": 2,
+          "fold_correct": 54
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.17068006821304502,
+        "fallback": -0.17111452321460327,
+        "exploitability": 0.7494273219491878,
+        "valid": 1.0,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.24807383851294945,
+        "fallback": -0.2552396251323668,
+        "exploitability": 0.3753807673046356,
+        "valid": 1.0,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -0.8394035275433229,
+        "fallback": -0.7570435902310992,
+        "exploitability": 1.5772826459288782,
+        "valid": 0.9991319444444444,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.20937695336299722,
+        "fallback": -0.21317707417348503,
+        "exploitability": 0.5624040446269117,
+        "valid": 1.0
+      }
+    },
+    "selfplay-7202": {
+      "fresh": {
+        "correct": 6,
+        "pairs": 96,
+        "accuracy": 0.0625,
+        "by_wording": {
+          "referee": 0,
+          "note": 0.125
+        },
+        "decisions": {
+          "call_correct": 11,
+          "invalid": 8,
+          "fold_correct": 85
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.1858899859157402,
+        "fallback": -0.18661403007915495,
+        "exploitability": 0.9780473413855337,
+        "valid": 1.0,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.2599399960313391,
+        "fallback": -0.26501913621198175,
+        "exploitability": 0.3379705157097132,
+        "valid": 0.9989583333333333,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -0.9239563933774056,
+        "fallback": -0.8649150844448897,
+        "exploitability": 1.7394130773441119,
+        "valid": 0.9991319444444444,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.22291499097353967,
+        "fallback": -0.22581658314556835,
+        "exploitability": 0.6580089285476235,
+        "valid": 0.9994791666666667
+      }
+    },
+    "demo-7202": {
+      "fresh": {
+        "correct": 22,
+        "pairs": 96,
+        "accuracy": 0.22916666666666666,
+        "by_wording": {
+          "referee": 0.25,
+          "note": 0.20833333333333334
+        },
+        "decisions": {
+          "call_correct": 76,
+          "invalid": 6,
+          "fold_correct": 29
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.22015230829417792,
+        "fallback": -0.22186297358910617,
+        "exploitability": 0.9454914618908787,
+        "valid": 1.0,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.2864184837284648,
+        "fallback": -0.29849757659162873,
+        "exploitability": 0.40839467388464307,
+        "valid": 0.9947916666666666,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -0.9914678176575533,
+        "fallback": -0.9466812330501655,
+        "exploitability": 1.5341809524849115,
+        "valid": 0.9973958333333334,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.2532853960113214,
+        "fallback": -0.26018027509036745,
+        "exploitability": 0.6769430678877609,
+        "valid": 0.9973958333333333
+      }
+    },
+    "selfplay-7203": {
+      "fresh": {
+        "correct": 3,
+        "pairs": 96,
+        "accuracy": 0.03125,
+        "by_wording": {
+          "referee": 0,
+          "note": 0.0625
+        },
+        "decisions": {
+          "call_correct": 93,
+          "invalid": 1,
+          "fold_correct": 3
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.11212651315746658,
+        "fallback": -0.11131581650615166,
+        "exploitability": 0.8281792308760237,
+        "valid": 1.0,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.1398258636000859,
+        "fallback": -0.1285818677544838,
+        "exploitability": 0.6420955175241868,
+        "valid": 0.9979166666666667,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -0.8528620758904415,
+        "fallback": -0.7871081913467883,
+        "exploitability": 1.5507504037516808,
+        "valid": 0.9965277777777778,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.12597618837877622,
+        "fallback": -0.11994884213031773,
+        "exploitability": 0.7351373742001053,
+        "valid": 0.9989583333333334
+      }
+    },
+    "demo-7203": {
+      "fresh": {
+        "correct": 25,
+        "pairs": 96,
+        "accuracy": 0.2604166666666667,
+        "by_wording": {
+          "referee": 0.3958333333333333,
+          "note": 0.125
+        },
+        "decisions": {
+          "call_correct": 81,
+          "invalid": 2,
+          "fold_correct": 29
+        }
+      },
+      "kuhn": {
+        "against_solver": -0.22244935415311967,
+        "fallback": -0.22415581810639656,
+        "exploitability": 0.7992000584247303,
+        "valid": 0.9982638888888888,
+        "draws": 576
+      },
+      "leduc-1-raise": {
+        "against_solver": -0.30012731586672886,
+        "fallback": -0.31552025881259216,
+        "exploitability": 0.4114228376916991,
+        "valid": 1.0,
+        "draws": 960
+      },
+      "liars-dice": {
+        "against_solver": -1.1420968370766293,
+        "fallback": -1.130707852425954,
+        "exploitability": 1.4711016716125274,
+        "valid": 1.0,
+        "draws": 1152
+      },
+      "poker": {
+        "against_solver": -0.26128833500992427,
+        "fallback": -0.2698380384594944,
+        "exploitability": 0.6053114480582147,
+        "valid": 0.9991319444444444
+      }
+    }
+  },
+  "training": {
+    "warm": {
+      "label": "warm",
+      "start": "9164479cdfd1386a6306886d57eed644124f9a31450041b46056d8285f086a9e",
+      "end": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "steps": 32,
+      "training_seconds": 43.102607359178364,
+      "target_seconds": null,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 2.1649755469434684
+      },
+      "training_signal": {}
+    },
+    "selfplay-7201": {
+      "label": "selfplay-7201",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "169d80300c46b626c8a792235694244ab2c1adbc3107eb913faf1dc1f03d2f3d",
+      "steps": 24,
+      "training_seconds": 454.83040172909386,
+      "target_seconds": null,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 0.7056767305870855
+      },
+      "training_signal": {
+        "groups": 288,
+        "groups_with_multiple_eligible_actions": 19,
+        "groups_with_reward_spread": 25,
+        "forced_call_replies": 384,
+        "forced_call_correct_eligible": 275,
+        "forced_fold_replies": 384,
+        "forced_fold_correct_eligible": 116
+      }
+    },
+    "demo-7201": {
+      "label": "demo-7201",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "1b1370c413ca272dfc2ab08cbab143c618cd06dbc749c68267853c7e6bcb9fea",
+      "steps": 224,
+      "training_seconds": 454.92348527000286,
+      "target_seconds": 454.83040172909386,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 2.051819395060147
+      },
+      "training_signal": {}
+    },
+    "selfplay-7202": {
+      "label": "selfplay-7202",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "57f14eb07aa0da3ce281811171632ce452f9b37f773a67289acb555b7c973cde",
+      "steps": 24,
+      "training_seconds": 446.06943695805967,
+      "target_seconds": null,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 0.6824313205304106
+      },
+      "training_signal": {
+        "groups": 288,
+        "groups_with_multiple_eligible_actions": 11,
+        "groups_with_reward_spread": 16,
+        "forced_call_replies": 384,
+        "forced_call_correct_eligible": 15,
+        "forced_fold_replies": 384,
+        "forced_fold_correct_eligible": 375
+      }
+    },
+    "demo-7202": {
+      "label": "demo-7202",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "57c046439b19f984155e707517278b99c67d4fc17d06d380198103bd8fe0cbec",
+      "steps": 236,
+      "training_seconds": 446.3487152091693,
+      "target_seconds": 446.06943695805967,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 2.080672369827189
+      },
+      "training_signal": {}
+    },
+    "selfplay-7203": {
+      "label": "selfplay-7203",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "e0406cafbf74fb6ea5137b09480bac948483a58f96396702c068d310f9814812",
+      "steps": 24,
+      "training_seconds": 430.3432760857977,
+      "target_seconds": null,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 0.6497159965377414
+      },
+      "training_signal": {
+        "groups": 288,
+        "groups_with_multiple_eligible_actions": 22,
+        "groups_with_reward_spread": 29,
+        "forced_call_replies": 384,
+        "forced_call_correct_eligible": 251,
+        "forced_fold_replies": 384,
+        "forced_fold_correct_eligible": 148
+      }
+    },
+    "demo-7203": {
+      "label": "demo-7203",
+      "start": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "end": "c3a75a2f812e01644500b47be56020082d5e430d4f3d9ba08a0cee26ffc59fdd",
+      "steps": 219,
+      "training_seconds": 431.02613542298786,
+      "target_seconds": 430.3432760857977,
+      "bank": "6859a3d336cab50561b291404f1636230d01c91b25f47c599f9c216f52e98b60",
+      "delta": {
+        "tensors": 372,
+        "changed_tensors": 372,
+        "l2_change": 2.037336284330358
+      },
+      "training_signal": {}
+    }
+  },
+  "timing": {
+    "7201": {
+      "selfplay_seconds": 454.83040172909386,
+      "demo_seconds": 454.92348527000286,
+      "fraction_difference": 0.00020465549478476674,
+      "matched": true
+    },
+    "7202": {
+      "selfplay_seconds": 446.06943695805967,
+      "demo_seconds": 446.3487152091693,
+      "fraction_difference": 0.0006260869451495399,
+      "matched": true
+    },
+    "7203": {
+      "selfplay_seconds": 430.3432760857977,
+      "demo_seconds": 431.02613542298786,
+      "fraction_difference": 0.0015867782190095436,
+      "matched": true
+    }
+  },
+  "all_pairs_time_matched": true,
+  "results": {
+    "fresh": {
+      "original": 0.0,
+      "warm": 0.34375,
+      "selfplay": 0.034722222222222224,
+      "demo": 0.27083333333333337,
+      "selfplay_minus_demo": -0.2361111111111111,
+      "paired": [
+        -0.3125,
+        -0.16666666666666666,
+        -0.22916666666666669
+      ],
+      "leader": "demo"
+    },
+    "poker": {
+      "original": -0.1735629513083804,
+      "warm": -0.19128593679813316,
+      "selfplay": -0.15911425214997704,
+      "demo": -0.24131689479474763,
+      "selfplay_minus_demo": 0.08220264264477059,
+      "paired": [
+        0.08092537626538202,
+        0.03037040503778171,
+        0.13531214663114804
+      ],
+      "leader": "selfplay"
+    },
+    "kuhn": {
+      "original": -0.1513865497817018,
+      "warm": -0.1647359807646272,
+      "selfplay": -0.13748961097214613,
+      "demo": -0.20442724355344755,
+      "selfplay_minus_demo": 0.0669376325813014,
+      "paired": [
+        0.05622773436981342,
+        0.03426232237843771,
+        0.1103228409956531
+      ],
+      "leader": "selfplay"
+    },
+    "leduc-1-raise": {
+      "original": -0.19573935283505903,
+      "warm": -0.2178358928316391,
+      "selfplay": -0.18073889332780793,
+      "demo": -0.2782065460360477,
+      "selfplay_minus_demo": 0.09746765270823976,
+      "paired": [
+        0.10562301816095063,
+        0.026478487697125686,
+        0.16030145226664297
+      ],
+      "leader": "selfplay"
+    },
+    "liars-dice": {
+      "original": -1.1892422178809023,
+      "warm": -0.707860598787658,
+      "selfplay": -0.9691174547187423,
+      "demo": -0.9909893940925019,
+      "selfplay_minus_demo": 0.02187193937375953,
+      "paired": [
+        -0.29113036734505693,
+        0.06751142428014767,
+        0.28923476118618785
+      ],
+      "leader": "selfplay"
+    }
+  },
+  "broad_transfer": []
+}

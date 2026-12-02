@@ -1,0 +1,16 @@
+[train]
+practice = "targeted"
+steps = 96
+answers = 8
+points_per_step = 24
+rival = "latest"
+
+[measure]
+panel = "practice-endpoints"
+every = 96
+named_every = 96
+games = 12
+table_samples = 24
+named = ["kuhn", "leduc", "liars-dice"]
+named_samples = 16
+named_answers = 768

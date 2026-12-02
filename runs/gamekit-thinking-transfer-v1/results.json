@@ -1,0 +1,2134 @@
+{
+  "base_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "hashes": {
+    "original": {
+      "adapter": "9164479cdfd1386a6306886d57eed644124f9a31450041b46056d8285f086a9e",
+      "complete": "d86620446200f4c81911338b87f5aefbf246fed378e401f90b75eafdab2df6be"
+    },
+    "warm": {
+      "adapter": "0b7fc0caba4ff14de180fb932942af0a66991467640bf6131bcdd587ba2cbb95",
+      "complete": "e95a8809aaa5fb5475109112251e9a899ca32cfa7da6eb4fda770f5ad0554ccf"
+    },
+    "selfplay-7201": {
+      "adapter": "169d80300c46b626c8a792235694244ab2c1adbc3107eb913faf1dc1f03d2f3d",
+      "complete": "704a8a92cd51fe2d355668a6d9950c147d3fdb781c633d257de0f74621402543"
+    },
+    "selfplay-7202": {
+      "adapter": "57f14eb07aa0da3ce281811171632ce452f9b37f773a67289acb555b7c973cde",
+      "complete": "095839822121edfdc085a6d79204507bba338d92c4859697e2876f32a8526641"
+    },
+    "selfplay-7203": {
+      "adapter": "e0406cafbf74fb6ea5137b09480bac948483a58f96396702c068d310f9814812",
+      "complete": "d68c7ebf95f5daa24391820e4f1711c212e2c978356d5074c148b31ea8fe9ef3"
+    }
+  },
+  "outcomes": {
+    "original": {
+      "off": {
+        "ante-two-kuhn": {
+          "payoff": -0.15710303213643856,
+          "fallback": -0.156744362848736,
+          "exploitability": 0.33864222222222223,
+          "fallback_exploitability": 0.3409722222222222,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.9869791666666666,
+          "truncated": 0.013020833333333334,
+          "reasons": {
+            "valid": 379,
+            "truncated": 5
+          },
+          "seat_counts": [
+            {
+              "valid": 189,
+              "truncated": 3
+            },
+            {
+              "valid": 190,
+              "truncated": 2
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 212.54947916666666,
+          "total_output_tokens": 81619,
+          "generation_seconds": 45.30800856184214,
+          "halves": [
+            {
+              "payoff": -0.1594155676484037,
+              "fallback": -0.15904706665813878
+            },
+            {
+              "payoff": -0.1537849290859455,
+              "fallback": -0.1544416590393331
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.11954904131615454,
+          "fallback": -0.10720289436372923,
+          "exploitability": 0.3609197109411444,
+          "fallback_exploitability": 0.3739346590909091,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.984375,
+          "truncated": 0.015625,
+          "reasons": {
+            "valid": 945,
+            "truncated": 15
+          },
+          "seat_counts": [
+            {
+              "valid": 472,
+              "truncated": 8
+            },
+            {
+              "valid": 473,
+              "truncated": 7
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 213.10833333333332,
+          "total_output_tokens": 204584,
+          "generation_seconds": 116.52820902806707,
+          "halves": [
+            {
+              "payoff": -0.13742438362081774,
+              "fallback": -0.11707007793296188
+            },
+            {
+              "payoff": -0.11901630297475943,
+              "fallback": -0.09642083914577347
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.32765151915822416,
+          "fallback": -0.353025426708381,
+          "exploitability": 0.6998172670730907,
+          "fallback_exploitability": 0.806521815375982,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.9739583333333334,
+          "truncated": 0.0234375,
+          "reasons": {
+            "valid": 748,
+            "truncated": 18,
+            "illegal_action": 1,
+            "missing_action": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 377,
+              "truncated": 6,
+              "illegal_action": 1
+            },
+            {
+              "truncated": 12,
+              "valid": 371,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 262.33984375,
+          "total_output_tokens": 201477,
+          "generation_seconds": 101.46262121899053,
+          "halves": [
+            {
+              "payoff": -0.30406851446697547,
+              "fallback": -0.3411177083475565
+            },
+            {
+              "payoff": -0.3272511551924245,
+              "fallback": -0.38148587031633807
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.13832603672629656,
+          "fallback": -0.13197362860623263,
+          "valid": 0.9856770833333333,
+          "truncated": 0.014322916666666668,
+          "exploitability": 0.34978096658168334,
+          "fallback_exploitability": 0.35745344065656565,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.14841997563461073,
+              "fallback": -0.13805857229555032
+            },
+            {
+              "payoff": -0.13640061603035247,
+              "fallback": -0.1254312490925533
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.32765151915822416,
+          "fallback": -0.353025426708381,
+          "exploitability": 0.6998172670730907,
+          "fallback_exploitability": 0.806521815375982,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.9739583333333334,
+          "truncated": 0.0234375,
+          "reasons": {
+            "valid": 748,
+            "truncated": 18,
+            "illegal_action": 1,
+            "missing_action": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 377,
+              "truncated": 6,
+              "illegal_action": 1
+            },
+            {
+              "truncated": 12,
+              "valid": 371,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 262.33984375,
+          "total_output_tokens": 201477,
+          "generation_seconds": 101.46262121899053,
+          "halves": [
+            {
+              "payoff": -0.30406851446697547,
+              "fallback": -0.3411177083475565
+            },
+            {
+              "payoff": -0.3272511551924245,
+              "fallback": -0.38148587031633807
+            }
+          ]
+        }
+      },
+      "on": {
+        "ante-two-kuhn": {
+          "payoff": -0.15609608814506587,
+          "fallback": -0.1496510242128632,
+          "exploitability": 0.3812499999999999,
+          "fallback_exploitability": 0.3739583333333333,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.010416666666666666,
+          "truncated": 0.9895833333333334,
+          "reasons": {
+            "truncated": 380,
+            "valid": 4
+          },
+          "seat_counts": [
+            {
+              "truncated": 190,
+              "valid": 2
+            },
+            {
+              "truncated": 190,
+              "valid": 2
+            }
+          ],
+          "points_without_any_legal_answer": 13,
+          "mean_output_tokens": 2038.0234375,
+          "total_output_tokens": 782601,
+          "generation_seconds": 157.81799992918968,
+          "halves": [
+            {
+              "payoff": -0.14857468740851462,
+              "fallback": -0.14900674629838853
+            },
+            {
+              "payoff": -0.15656313607446382,
+              "fallback": -0.1502953021273378
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.1993302003619343,
+          "fallback": -0.1991908098008712,
+          "exploitability": 0.3568181818181818,
+          "fallback_exploitability": 0.36392045454545463,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.005208333333333333,
+          "truncated": 0.9947916666666666,
+          "reasons": {
+            "truncated": 955,
+            "valid": 5
+          },
+          "seat_counts": [
+            {
+              "truncated": 477,
+              "valid": 3
+            },
+            {
+              "truncated": 478,
+              "valid": 2
+            }
+          ],
+          "points_without_any_legal_answer": 115,
+          "mean_output_tokens": 2043.9552083333333,
+          "total_output_tokens": 1962197,
+          "generation_seconds": 400.40731116198003,
+          "halves": [
+            {
+              "payoff": -0.1993302003619343,
+              "fallback": -0.1992372733212256
+            },
+            {
+              "payoff": -0.19914434628051686,
+              "fallback": -0.19914434628051686
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.2533426843506599,
+          "fallback": -0.2533426843506599,
+          "exploitability": 0.3905723905723905,
+          "fallback_exploitability": 0.3905723905723905,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.0,
+          "truncated": 1.0,
+          "reasons": {
+            "truncated": 768
+          },
+          "seat_counts": [
+            {
+              "truncated": 384
+            },
+            {
+              "truncated": 384
+            }
+          ],
+          "points_without_any_legal_answer": 96,
+          "mean_output_tokens": 2048,
+          "total_output_tokens": 1572864,
+          "generation_seconds": 326.7032075119205,
+          "halves": [
+            {
+              "payoff": -0.2533426843506599,
+              "fallback": -0.2533426843506599
+            },
+            {
+              "payoff": -0.2533426843506599,
+              "fallback": -0.2533426843506599
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.1777131442535001,
+          "fallback": -0.17442091700686718,
+          "valid": 0.0078125,
+          "truncated": 0.9921875,
+          "exploitability": 0.3690340909090909,
+          "fallback_exploitability": 0.36893939393939396,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.17395244388522446,
+              "fallback": -0.17412200980980708
+            },
+            {
+              "payoff": -0.17785374117749034,
+              "fallback": -0.17471982420392734
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.2533426843506599,
+          "fallback": -0.2533426843506599,
+          "exploitability": 0.3905723905723905,
+          "fallback_exploitability": 0.3905723905723905,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.0,
+          "truncated": 1.0,
+          "reasons": {
+            "truncated": 768
+          },
+          "seat_counts": [
+            {
+              "truncated": 384
+            },
+            {
+              "truncated": 384
+            }
+          ],
+          "points_without_any_legal_answer": 96,
+          "mean_output_tokens": 2048,
+          "total_output_tokens": 1572864,
+          "generation_seconds": 326.7032075119205,
+          "halves": [
+            {
+              "payoff": -0.2533426843506599,
+              "fallback": -0.2533426843506599
+            },
+            {
+              "payoff": -0.2533426843506599,
+              "fallback": -0.2533426843506599
+            }
+          ]
+        }
+      }
+    },
+    "warm": {
+      "off": {
+        "ante-two-kuhn": {
+          "payoff": -0.1503823745883736,
+          "fallback": -0.15012448699177053,
+          "exploitability": 0.26978,
+          "fallback_exploitability": 0.2663194444444444,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 1.0,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 384
+          },
+          "seat_counts": [
+            {
+              "valid": 192
+            },
+            {
+              "valid": 192
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 49.020833333333336,
+          "total_output_tokens": 18824,
+          "generation_seconds": 6.575183427892625,
+          "halves": [
+            {
+              "payoff": -0.14891342720516776,
+              "fallback": -0.14847037545134223
+            },
+            {
+              "payoff": -0.15290492140420087,
+              "fallback": -0.15250864933457242
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.18004887209232132,
+          "fallback": -0.17749236305515967,
+          "exploitability": 0.33051254428140575,
+          "fallback_exploitability": 0.3367305871212121,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 1.0,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 960
+          },
+          "seat_counts": [
+            {
+              "valid": 480
+            },
+            {
+              "valid": 480
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 46.140625,
+          "total_output_tokens": 44295,
+          "generation_seconds": 18.535385377937928,
+          "halves": [
+            {
+              "payoff": -0.21592984548419042,
+              "fallback": -0.22211009559423836
+            },
+            {
+              "payoff": -0.1568423339606398,
+              "fallback": -0.14676688931890466
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.22885423265483118,
+          "fallback": -0.21351960474657014,
+          "exploitability": 0.7665464413658427,
+          "fallback_exploitability": 0.9040009469696969,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.98046875,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 753,
+            "missing_action": 15
+          },
+          "seat_counts": [
+            {
+              "valid": 379,
+              "missing_action": 5
+            },
+            {
+              "valid": 374,
+              "missing_action": 10
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 51.927083333333336,
+          "total_output_tokens": 39880,
+          "generation_seconds": 18.578327420866117,
+          "halves": [
+            {
+              "payoff": -0.22899314831757928,
+              "fallback": -0.21137237869811185
+            },
+            {
+              "payoff": -0.24135671123074323,
+              "fallback": -0.21965030927464319
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.16521562334034745,
+          "fallback": -0.1638084250234651,
+          "valid": 1.0,
+          "truncated": 0.0,
+          "exploitability": 0.3001462721407029,
+          "fallback_exploitability": 0.30152501578282825,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.1824216363446791,
+              "fallback": -0.18529023552279028
+            },
+            {
+              "payoff": -0.15487362768242033,
+              "fallback": -0.14963776932673856
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.22885423265483118,
+          "fallback": -0.21351960474657014,
+          "exploitability": 0.7665464413658427,
+          "fallback_exploitability": 0.9040009469696969,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.98046875,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 753,
+            "missing_action": 15
+          },
+          "seat_counts": [
+            {
+              "valid": 379,
+              "missing_action": 5
+            },
+            {
+              "valid": 374,
+              "missing_action": 10
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 51.927083333333336,
+          "total_output_tokens": 39880,
+          "generation_seconds": 18.578327420866117,
+          "halves": [
+            {
+              "payoff": -0.22899314831757928,
+              "fallback": -0.21137237869811185
+            },
+            {
+              "payoff": -0.24135671123074323,
+              "fallback": -0.21965030927464319
+            }
+          ]
+        }
+      },
+      "on": {
+        "ante-two-kuhn": {
+          "payoff": -0.12232927739891367,
+          "fallback": -0.14209989763198996,
+          "exploitability": 0.31598958333333327,
+          "fallback_exploitability": 0.33819444444444446,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.20833333333333334,
+          "truncated": 0.7838541666666666,
+          "reasons": {
+            "truncated": 301,
+            "valid": 80,
+            "missing_action": 2,
+            "malformed_thinking": 1
+          },
+          "seat_counts": [
+            {
+              "truncated": 140,
+              "valid": 50,
+              "missing_action": 1,
+              "malformed_thinking": 1
+            },
+            {
+              "truncated": 161,
+              "valid": 30,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 1737.1927083333333,
+          "total_output_tokens": 667082,
+          "generation_seconds": 144.60978479497135,
+          "halves": [
+            {
+              "payoff": -0.11003978241392665,
+              "fallback": -0.1394704164750428
+            },
+            {
+              "payoff": -0.13802148921864496,
+              "fallback": -0.14454799901174287
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.16319013069358024,
+          "fallback": -0.18636963373847204,
+          "exploitability": 0.3362794612794613,
+          "fallback_exploitability": 0.34327429569128787,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.12916666666666668,
+          "truncated": 0.865625,
+          "reasons": {
+            "valid": 124,
+            "truncated": 831,
+            "malformed_thinking": 5
+          },
+          "seat_counts": [
+            {
+              "valid": 64,
+              "truncated": 412,
+              "malformed_thinking": 4
+            },
+            {
+              "valid": 60,
+              "truncated": 419,
+              "malformed_thinking": 1
+            }
+          ],
+          "points_without_any_legal_answer": 38,
+          "mean_output_tokens": 1865.8145833333333,
+          "total_output_tokens": 1791182,
+          "generation_seconds": 379.8168405080214,
+          "halves": [
+            {
+              "payoff": -0.18587430471308758,
+              "fallback": -0.18901318090918073
+            },
+            {
+              "payoff": -0.16817051540748873,
+              "fallback": -0.1841219699303898
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.2752656214540799,
+          "fallback": -0.26410854123417965,
+          "exploitability": 0.5189183562415886,
+          "fallback_exploitability": 0.45200178872053876,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.19010416666666666,
+          "truncated": 0.8033854166666666,
+          "reasons": {
+            "valid": 146,
+            "truncated": 617,
+            "malformed_thinking": 5
+          },
+          "seat_counts": [
+            {
+              "valid": 93,
+              "truncated": 289,
+              "malformed_thinking": 2
+            },
+            {
+              "truncated": 328,
+              "valid": 53,
+              "malformed_thinking": 3
+            }
+          ],
+          "points_without_any_legal_answer": 18,
+          "mean_output_tokens": 1766.0247395833333,
+          "total_output_tokens": 1356307,
+          "generation_seconds": 299.99781549791805,
+          "halves": [
+            {
+              "payoff": -0.2733456764297825,
+              "fallback": -0.2730085733723557
+            },
+            {
+              "payoff": -0.2590330379417494,
+              "fallback": -0.25585929966365284
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.14275970404624694,
+          "fallback": -0.164234765685231,
+          "valid": 0.16875,
+          "truncated": 0.8247395833333333,
+          "exploitability": 0.3261345223063973,
+          "fallback_exploitability": 0.34073437006786617,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.1479570435635071,
+              "fallback": -0.16424179869211175
+            },
+            {
+              "payoff": -0.15309600231306686,
+              "fallback": -0.16433498447106631
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.2752656214540799,
+          "fallback": -0.26410854123417965,
+          "exploitability": 0.5189183562415886,
+          "fallback_exploitability": 0.45200178872053876,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.19010416666666666,
+          "truncated": 0.8033854166666666,
+          "reasons": {
+            "valid": 146,
+            "truncated": 617,
+            "malformed_thinking": 5
+          },
+          "seat_counts": [
+            {
+              "valid": 93,
+              "truncated": 289,
+              "malformed_thinking": 2
+            },
+            {
+              "truncated": 328,
+              "valid": 53,
+              "malformed_thinking": 3
+            }
+          ],
+          "points_without_any_legal_answer": 18,
+          "mean_output_tokens": 1766.0247395833333,
+          "total_output_tokens": 1356307,
+          "generation_seconds": 299.99781549791805,
+          "halves": [
+            {
+              "payoff": -0.2733456764297825,
+              "fallback": -0.2730085733723557
+            },
+            {
+              "payoff": -0.2590330379417494,
+              "fallback": -0.25585929966365284
+            }
+          ]
+        }
+      }
+    },
+    "selfplay-7201": {
+      "off": {
+        "ante-two-kuhn": {
+          "payoff": -0.1240189390476925,
+          "fallback": -0.12301554851260862,
+          "exploitability": 0.301945,
+          "fallback_exploitability": 0.29999999999999993,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.9973958333333334,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 383,
+            "missing_action": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 191,
+              "missing_action": 1
+            },
+            {
+              "valid": 192
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 51.140625,
+          "total_output_tokens": 19638,
+          "generation_seconds": 7.004457080038264,
+          "halves": [
+            {
+              "payoff": -0.1247239536560546,
+              "fallback": -0.1227754482037073
+            },
+            {
+              "payoff": -0.12476117909002374,
+              "fallback": -0.12325564882150997
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.07484751710647618,
+          "fallback": -0.062380786466630145,
+          "exploitability": 0.31475472171416957,
+          "fallback_exploitability": 0.3121212121212121,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.99375,
+          "truncated": 0.0010416666666666667,
+          "reasons": {
+            "valid": 954,
+            "missing_action": 5,
+            "truncated": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 479,
+              "missing_action": 1
+            },
+            {
+              "valid": 475,
+              "missing_action": 4,
+              "truncated": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 52.623958333333334,
+          "total_output_tokens": 50519,
+          "generation_seconds": 34.508093279087916,
+          "halves": [
+            {
+              "payoff": -0.08686491726841822,
+              "fallback": -0.06418505809508336
+            },
+            {
+              "payoff": -0.08628355740684437,
+              "fallback": -0.060576514838176936
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.27565723033140554,
+          "fallback": -0.27764392438174484,
+          "exploitability": 0.40711564264195843,
+          "fallback_exploitability": 0.3852062289562289,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.99609375,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 765,
+            "missing_action": 1,
+            "illegal_action": 2
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "illegal_action": 1
+            },
+            {
+              "valid": 382,
+              "missing_action": 1,
+              "illegal_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 80.53385416666667,
+          "total_output_tokens": 61850,
+          "generation_seconds": 23.264921905007213,
+          "halves": [
+            {
+              "payoff": -0.2759494423613338,
+              "fallback": -0.2829923234685397
+            },
+            {
+              "payoff": -0.27106821442013906,
+              "fallback": -0.2731547396594013
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.09943322807708434,
+          "fallback": -0.09269816748961938,
+          "valid": 0.9955729166666667,
+          "truncated": 0.0005208333333333333,
+          "exploitability": 0.3083498608570848,
+          "fallback_exploitability": 0.30606060606060603,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.10579443546223641,
+              "fallback": -0.09348025314939533
+            },
+            {
+              "payoff": -0.10552236824843406,
+              "fallback": -0.09191608182984345
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.27565723033140554,
+          "fallback": -0.27764392438174484,
+          "exploitability": 0.40711564264195843,
+          "fallback_exploitability": 0.3852062289562289,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.99609375,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 765,
+            "missing_action": 1,
+            "illegal_action": 2
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "illegal_action": 1
+            },
+            {
+              "valid": 382,
+              "missing_action": 1,
+              "illegal_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 80.53385416666667,
+          "total_output_tokens": 61850,
+          "generation_seconds": 23.264921905007213,
+          "halves": [
+            {
+              "payoff": -0.2759494423613338,
+              "fallback": -0.2829923234685397
+            },
+            {
+              "payoff": -0.27106821442013906,
+              "fallback": -0.2731547396594013
+            }
+          ]
+        }
+      },
+      "on": {
+        "ante-two-kuhn": {
+          "payoff": -0.1228656226222788,
+          "fallback": -0.13647294967026785,
+          "exploitability": 0.30326714951714956,
+          "fallback_exploitability": 0.3309895833333333,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.2734375,
+          "truncated": 0.7135416666666666,
+          "reasons": {
+            "truncated": 274,
+            "valid": 105,
+            "malformed_thinking": 5
+          },
+          "seat_counts": [
+            {
+              "truncated": 135,
+              "valid": 55,
+              "malformed_thinking": 2
+            },
+            {
+              "truncated": 139,
+              "valid": 50,
+              "malformed_thinking": 3
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 1678.640625,
+          "total_output_tokens": 644598,
+          "generation_seconds": 141.91719472105615,
+          "halves": [
+            {
+              "payoff": -0.12540848121820428,
+              "fallback": -0.1362828630516605
+            },
+            {
+              "payoff": -0.10684584264729224,
+              "fallback": -0.13679658079983095
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.12843453133200516,
+          "fallback": -0.1797011731398549,
+          "exploitability": 0.34745291456228955,
+          "fallback_exploitability": 0.36022227894176134,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.16666666666666666,
+          "truncated": 0.8322916666666667,
+          "reasons": {
+            "valid": 160,
+            "truncated": 799,
+            "malformed_thinking": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 76,
+              "truncated": 403,
+              "malformed_thinking": 1
+            },
+            {
+              "truncated": 396,
+              "valid": 84
+            }
+          ],
+          "points_without_any_legal_answer": 28,
+          "mean_output_tokens": 1838.1729166666667,
+          "total_output_tokens": 1764646,
+          "generation_seconds": 376.5810004931409,
+          "halves": [
+            {
+              "payoff": -0.15107708190899938,
+              "fallback": -0.17337749399454494
+            },
+            {
+              "payoff": -0.1759420309335435,
+              "fallback": -0.18607165500787498
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.24693658717710393,
+          "fallback": -0.24804840509270332,
+          "exploitability": 0.4221463310352199,
+          "fallback_exploitability": 0.39708719135802467,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.11067708333333333,
+          "truncated": 0.8828125,
+          "reasons": {
+            "valid": 85,
+            "truncated": 678,
+            "missing_action": 1,
+            "malformed_thinking": 4
+          },
+          "seat_counts": [
+            {
+              "valid": 51,
+              "truncated": 331,
+              "malformed_thinking": 2
+            },
+            {
+              "truncated": 347,
+              "valid": 34,
+              "missing_action": 1,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 41,
+          "mean_output_tokens": 1926.1263020833333,
+          "total_output_tokens": 1479265,
+          "generation_seconds": 314.3578492531087,
+          "halves": [
+            {
+              "payoff": -0.2496979404799351,
+              "fallback": -0.2506208646492683
+            },
+            {
+              "payoff": -0.2469286165940026,
+              "fallback": -0.2462891078638507
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.12565007697714198,
+          "fallback": -0.15808706140506137,
+          "valid": 0.22005208333333331,
+          "truncated": 0.7729166666666667,
+          "exploitability": 0.3253600320397195,
+          "fallback_exploitability": 0.34560593113754734,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.1382427815636018,
+              "fallback": -0.1548301785231027
+            },
+            {
+              "payoff": -0.14139393679041787,
+              "fallback": -0.16143411790385298
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.24693658717710393,
+          "fallback": -0.24804840509270332,
+          "exploitability": 0.4221463310352199,
+          "fallback_exploitability": 0.39708719135802467,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.11067708333333333,
+          "truncated": 0.8828125,
+          "reasons": {
+            "valid": 85,
+            "truncated": 678,
+            "missing_action": 1,
+            "malformed_thinking": 4
+          },
+          "seat_counts": [
+            {
+              "valid": 51,
+              "truncated": 331,
+              "malformed_thinking": 2
+            },
+            {
+              "truncated": 347,
+              "valid": 34,
+              "missing_action": 1,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 41,
+          "mean_output_tokens": 1926.1263020833333,
+          "total_output_tokens": 1479265,
+          "generation_seconds": 314.3578492531087,
+          "halves": [
+            {
+              "payoff": -0.2496979404799351,
+              "fallback": -0.2506208646492683
+            },
+            {
+              "payoff": -0.2469286165940026,
+              "fallback": -0.2462891078638507
+            }
+          ]
+        }
+      }
+    },
+    "selfplay-7202": {
+      "off": {
+        "ante-two-kuhn": {
+          "payoff": -0.18679910047871293,
+          "fallback": -0.18864646161983198,
+          "exploitability": 0.7756652777777777,
+          "fallback_exploitability": 0.7975694444444444,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.9973958333333334,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 383,
+            "illegal_action": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 191,
+              "illegal_action": 1
+            },
+            {
+              "valid": 192
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 49.018229166666664,
+          "total_output_tokens": 18823,
+          "generation_seconds": 6.787927739089355,
+          "halves": [
+            {
+              "payoff": -0.18479464794098285,
+              "fallback": -0.1882919067433823
+            },
+            {
+              "payoff": -0.18544673630244302,
+              "fallback": -0.18900101649628168
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.3283868212186975,
+          "fallback": -0.3446631853184882,
+          "exploitability": 0.39722458928563176,
+          "fallback_exploitability": 0.3768939393939394,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 1.0,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 960
+          },
+          "seat_counts": [
+            {
+              "valid": 480
+            },
+            {
+              "valid": 480
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 48.186458333333334,
+          "total_output_tokens": 46259,
+          "generation_seconds": 19.07018157118,
+          "halves": [
+            {
+              "payoff": -0.3156409057937331,
+              "fallback": -0.3450952512897026
+            },
+            {
+              "payoff": -0.31511394045938707,
+              "fallback": -0.3442311193472738
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.34920650566645717,
+          "fallback": -0.38137669002431596,
+          "exploitability": 0.7523668905965557,
+          "fallback_exploitability": 0.9494752209595958,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.9973958333333334,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 766,
+            "missing_action": 2
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "missing_action": 1
+            },
+            {
+              "valid": 383,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 63.692708333333336,
+          "total_output_tokens": 48916,
+          "generation_seconds": 20.852234091842547,
+          "halves": [
+            {
+              "payoff": -0.3559410586171134,
+              "fallback": -0.4284156711861384
+            },
+            {
+              "payoff": -0.3015801142872681,
+              "fallback": -0.33565944920194235
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.2575929608487052,
+          "fallback": -0.2666548234691601,
+          "valid": 0.9986979166666667,
+          "truncated": 0.0,
+          "exploitability": 0.5864449335317048,
+          "fallback_exploitability": 0.5872316919191919,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.25021777686735797,
+              "fallback": -0.26669357901654245
+            },
+            {
+              "payoff": -0.250280338380915,
+              "fallback": -0.2666160679217777
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.34920650566645717,
+          "fallback": -0.38137669002431596,
+          "exploitability": 0.7523668905965557,
+          "fallback_exploitability": 0.9494752209595958,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.9973958333333334,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 766,
+            "missing_action": 2
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "missing_action": 1
+            },
+            {
+              "valid": 383,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 63.692708333333336,
+          "total_output_tokens": 48916,
+          "generation_seconds": 20.852234091842547,
+          "halves": [
+            {
+              "payoff": -0.3559410586171134,
+              "fallback": -0.4284156711861384
+            },
+            {
+              "payoff": -0.3015801142872681,
+              "fallback": -0.33565944920194235
+            }
+          ]
+        }
+      },
+      "on": {
+        "ante-two-kuhn": {
+          "payoff": -0.1797189750816629,
+          "fallback": -0.15372362613900056,
+          "exploitability": 0.6573206018518518,
+          "fallback_exploitability": 0.4190682870370369,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.0703125,
+          "truncated": 0.9296875,
+          "reasons": {
+            "truncated": 357,
+            "valid": 27
+          },
+          "seat_counts": [
+            {
+              "truncated": 175,
+              "valid": 17
+            },
+            {
+              "truncated": 182,
+              "valid": 10
+            }
+          ],
+          "points_without_any_legal_answer": 2,
+          "mean_output_tokens": 1943.9895833333333,
+          "total_output_tokens": 746492,
+          "generation_seconds": 153.90053937002085,
+          "halves": [
+            {
+              "payoff": -0.1662987312960857,
+              "fallback": -0.15463313782765908
+            },
+            {
+              "payoff": -0.16480385541767675,
+              "fallback": -0.15269106938619234
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.24049559244503957,
+          "fallback": -0.21139368547290818,
+          "exploitability": 0.3817813552188552,
+          "fallback_exploitability": 0.37081668738162876,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.042708333333333334,
+          "truncated": 0.95625,
+          "reasons": {
+            "truncated": 918,
+            "valid": 41,
+            "malformed_thinking": 1
+          },
+          "seat_counts": [
+            {
+              "truncated": 457,
+              "valid": 22,
+              "malformed_thinking": 1
+            },
+            {
+              "truncated": 461,
+              "valid": 19
+            }
+          ],
+          "points_without_any_legal_answer": 86,
+          "mean_output_tokens": 1986.428125,
+          "total_output_tokens": 1906971,
+          "generation_seconds": 393.49890885781497,
+          "halves": [
+            {
+              "payoff": -0.19524532432939629,
+              "fallback": -0.1972425223972431
+            },
+            {
+              "payoff": -0.24307637510430685,
+              "fallback": -0.22504648720034395
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.2791615367959064,
+          "fallback": -0.2666447687793804,
+          "exploitability": 0.46854357062690394,
+          "fallback_exploitability": 0.43795770202020196,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.10807291666666667,
+          "truncated": 0.8893229166666666,
+          "reasons": {
+            "truncated": 683,
+            "valid": 83,
+            "malformed_thinking": 2
+          },
+          "seat_counts": [
+            {
+              "truncated": 344,
+              "valid": 40
+            },
+            {
+              "truncated": 339,
+              "valid": 43,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 47,
+          "mean_output_tokens": 1905.921875,
+          "total_output_tokens": 1463748,
+          "generation_seconds": 312.2041256451048,
+          "halves": [
+            {
+              "payoff": -0.2749503148604284,
+              "fallback": -0.27924508477203686
+            },
+            {
+              "payoff": -0.25430075028609,
+              "fallback": -0.2538155479414318
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.21010728376335125,
+          "fallback": -0.18255865580595437,
+          "valid": 0.05651041666666667,
+          "truncated": 0.94296875,
+          "exploitability": 0.5195509785353535,
+          "fallback_exploitability": 0.39494248720933284,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.180772027812741,
+              "fallback": -0.1759378301124511
+            },
+            {
+              "payoff": -0.20394011526099182,
+              "fallback": -0.18886877829326815
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.2791615367959064,
+          "fallback": -0.2666447687793804,
+          "exploitability": 0.46854357062690394,
+          "fallback_exploitability": 0.43795770202020196,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.10807291666666667,
+          "truncated": 0.8893229166666666,
+          "reasons": {
+            "truncated": 683,
+            "valid": 83,
+            "malformed_thinking": 2
+          },
+          "seat_counts": [
+            {
+              "truncated": 344,
+              "valid": 40
+            },
+            {
+              "truncated": 339,
+              "valid": 43,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 47,
+          "mean_output_tokens": 1905.921875,
+          "total_output_tokens": 1463748,
+          "generation_seconds": 312.2041256451048,
+          "halves": [
+            {
+              "payoff": -0.2749503148604284,
+              "fallback": -0.27924508477203686
+            },
+            {
+              "payoff": -0.25430075028609,
+              "fallback": -0.2538155479414318
+            }
+          ]
+        }
+      }
+    },
+    "selfplay-7203": {
+      "off": {
+        "ante-two-kuhn": {
+          "payoff": -0.1240649209466016,
+          "fallback": -0.12275493864918233,
+          "exploitability": 0.67684,
+          "fallback_exploitability": 0.6854166666666666,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 1.0,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 384
+          },
+          "seat_counts": [
+            {
+              "valid": 192
+            },
+            {
+              "valid": 192
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 47.651041666666664,
+          "total_output_tokens": 18298,
+          "generation_seconds": 6.430585528956726,
+          "halves": [
+            {
+              "payoff": -0.12705947386609714,
+              "fallback": -0.12470976932463565
+            },
+            {
+              "payoff": -0.12345055569602952,
+              "fallback": -0.120800107973729
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.20304630058951775,
+          "fallback": -0.19999373025335465,
+          "exploitability": 0.5773286635790922,
+          "fallback_exploitability": 0.6017045454545454,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.996875,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 957,
+            "missing_action": 3
+          },
+          "seat_counts": [
+            {
+              "valid": 479,
+              "missing_action": 1
+            },
+            {
+              "valid": 478,
+              "missing_action": 2
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 43.246875,
+          "total_output_tokens": 41517,
+          "generation_seconds": 17.535969430115074,
+          "halves": [
+            {
+              "payoff": -0.20521004031218934,
+              "fallback": -0.2001220643954481
+            },
+            {
+              "payoff": -0.20429230500453582,
+              "fallback": -0.19986539611126117
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.32521605259775105,
+          "fallback": -0.3483283798372909,
+          "exploitability": 0.6198383930441347,
+          "fallback_exploitability": 0.7095959595959596,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.99609375,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 765,
+            "illegal_action": 3
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "illegal_action": 1
+            },
+            {
+              "valid": 382,
+              "illegal_action": 2
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 47.122395833333336,
+          "total_output_tokens": 36190,
+          "generation_seconds": 17.93873054999858,
+          "halves": [
+            {
+              "payoff": -0.29611834920186886,
+              "fallback": -0.3216734701415268
+            },
+            {
+              "payoff": -0.3260046849879878,
+              "fallback": -0.3748361288729356
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.1635556107680597,
+          "fallback": -0.16137433445126848,
+          "valid": 0.9984375,
+          "truncated": 0.0,
+          "exploitability": 0.627084331789546,
+          "fallback_exploitability": 0.643560606060606,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.16613475708914324,
+              "fallback": -0.16241591686004186
+            },
+            {
+              "payoff": -0.16387143035028268,
+              "fallback": -0.16033275204249509
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.32521605259775105,
+          "fallback": -0.3483283798372909,
+          "exploitability": 0.6198383930441347,
+          "fallback_exploitability": 0.7095959595959596,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.99609375,
+          "truncated": 0.0,
+          "reasons": {
+            "valid": 765,
+            "illegal_action": 3
+          },
+          "seat_counts": [
+            {
+              "valid": 383,
+              "illegal_action": 1
+            },
+            {
+              "valid": 382,
+              "illegal_action": 2
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 47.122395833333336,
+          "total_output_tokens": 36190,
+          "generation_seconds": 17.93873054999858,
+          "halves": [
+            {
+              "payoff": -0.29611834920186886,
+              "fallback": -0.3216734701415268
+            },
+            {
+              "payoff": -0.3260046849879878,
+              "fallback": -0.3748361288729356
+            }
+          ]
+        }
+      },
+      "on": {
+        "ante-two-kuhn": {
+          "payoff": -0.12469215978874786,
+          "fallback": -0.14339961338596768,
+          "exploitability": 0.5530224116161616,
+          "fallback_exploitability": 0.442042824074074,
+          "uniform_payoff": -0.1490417353379126,
+          "draws": 384,
+          "valid": 0.2526041666666667,
+          "truncated": 0.7421875,
+          "reasons": {
+            "valid": 97,
+            "truncated": 285,
+            "malformed_thinking": 1,
+            "missing_action": 1
+          },
+          "seat_counts": [
+            {
+              "valid": 48,
+              "truncated": 144
+            },
+            {
+              "truncated": 141,
+              "valid": 49,
+              "malformed_thinking": 1,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 0,
+          "mean_output_tokens": 1698.7526041666667,
+          "total_output_tokens": 652321,
+          "generation_seconds": 143.004063062137,
+          "halves": [
+            {
+              "payoff": -0.12652396439200916,
+              "fallback": -0.14637228790381512
+            },
+            {
+              "payoff": -0.1249160484850195,
+              "fallback": -0.14039515015426712
+            }
+          ]
+        },
+        "asymmetric-leduc": {
+          "payoff": -0.17600518337583396,
+          "fallback": -0.1921160342759885,
+          "exploitability": 0.40073784722222217,
+          "fallback_exploitability": 0.37302717729048296,
+          "uniform_payoff": -0.19914434628051686,
+          "draws": 960,
+          "valid": 0.11354166666666667,
+          "truncated": 0.88125,
+          "reasons": {
+            "truncated": 846,
+            "malformed_thinking": 4,
+            "valid": 109,
+            "missing_action": 1
+          },
+          "seat_counts": [
+            {
+              "truncated": 425,
+              "malformed_thinking": 2,
+              "valid": 53
+            },
+            {
+              "truncated": 421,
+              "malformed_thinking": 2,
+              "valid": 56,
+              "missing_action": 1
+            }
+          ],
+          "points_without_any_legal_answer": 49,
+          "mean_output_tokens": 1897.5583333333334,
+          "total_output_tokens": 1821656,
+          "generation_seconds": 382.4306048429571,
+          "halves": [
+            {
+              "payoff": -0.19000826513608243,
+              "fallback": -0.19397839364623398
+            },
+            {
+              "payoff": -0.18136562061314437,
+              "fallback": -0.18996163007790728
+            }
+          ]
+        },
+        "double-rising-dice": {
+          "payoff": -0.2566334561911394,
+          "fallback": -0.25426396502035753,
+          "exploitability": 0.4133009917771822,
+          "fallback_exploitability": 0.39679608585858583,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.06380208333333333,
+          "truncated": 0.9322916666666666,
+          "reasons": {
+            "truncated": 716,
+            "valid": 49,
+            "malformed_thinking": 3
+          },
+          "seat_counts": [
+            {
+              "truncated": 354,
+              "valid": 29,
+              "malformed_thinking": 1
+            },
+            {
+              "truncated": 362,
+              "valid": 20,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 51,
+          "mean_output_tokens": 1962.8190104166667,
+          "total_output_tokens": 1507445,
+          "generation_seconds": 317.0120568680577,
+          "halves": [
+            {
+              "payoff": -0.25356441800142804,
+              "fallback": -0.25311462940698937
+            },
+            {
+              "payoff": -0.25231279864400585,
+              "fallback": -0.25406210296554577
+            }
+          ]
+        },
+        "poker": {
+          "payoff": -0.1503486715822909,
+          "fallback": -0.1677578238309781,
+          "valid": 0.18307291666666667,
+          "truncated": 0.81171875,
+          "exploitability": 0.4768801294191919,
+          "fallback_exploitability": 0.4075350006822785,
+          "uniform_payoff": -0.17409304080921473,
+          "halves": [
+            {
+              "payoff": -0.15826611476404578,
+              "fallback": -0.17017534077502455
+            },
+            {
+              "payoff": -0.15314083454908195,
+              "fallback": -0.1651783901160872
+            }
+          ]
+        },
+        "dice": {
+          "payoff": -0.2566334561911394,
+          "fallback": -0.25426396502035753,
+          "exploitability": 0.4133009917771822,
+          "fallback_exploitability": 0.39679608585858583,
+          "uniform_payoff": -0.2533426843506599,
+          "draws": 768,
+          "valid": 0.06380208333333333,
+          "truncated": 0.9322916666666666,
+          "reasons": {
+            "truncated": 716,
+            "valid": 49,
+            "malformed_thinking": 3
+          },
+          "seat_counts": [
+            {
+              "truncated": 354,
+              "valid": 29,
+              "malformed_thinking": 1
+            },
+            {
+              "truncated": 362,
+              "valid": 20,
+              "malformed_thinking": 2
+            }
+          ],
+          "points_without_any_legal_answer": 51,
+          "mean_output_tokens": 1962.8190104166667,
+          "total_output_tokens": 1507445,
+          "generation_seconds": 317.0120568680577,
+          "halves": [
+            {
+              "payoff": -0.25356441800142804,
+              "fallback": -0.25311462940698937
+            },
+            {
+              "payoff": -0.25231279864400585,
+              "fallback": -0.25406210296554577
+            }
+          ]
+        }
+      }
+    }
+  },
+  "thinking_on_minus_off": {
+    "original": {
+      "poker": {
+        "estimate": -0.039387107527203535,
+        "draw_interval95": [
+          -0.05016428057813421,
+          -0.02703669178477221
+        ]
+      },
+      "dice": {
+        "estimate": 0.07430883480756428,
+        "draw_interval95": [
+          0.03360574938908144,
+          0.11637428585780334
+        ]
+      }
+    },
+    "warm": {
+      "poker": {
+        "estimate": 0.022455919294100513,
+        "draw_interval95": [
+          -0.009375839093297108,
+          0.048396124067166195
+        ]
+      },
+      "dice": {
+        "estimate": -0.04641138879924872,
+        "draw_interval95": [
+          -0.09009628580776559,
+          -6.958927779112048e-05
+        ]
+      }
+    },
+    "selfplay-7201": {
+      "poker": {
+        "estimate": -0.02621684890005764,
+        "draw_interval95": [
+          -0.051189138955062614,
+          -0.01802345686903065
+        ]
+      },
+      "dice": {
+        "estimate": 0.028720643154301617,
+        "draw_interval95": [
+          0.0035150641873520627,
+          0.05721841483307043
+        ]
+      }
+    },
+    "selfplay-7202": {
+      "poker": {
+        "estimate": 0.04748567708535395,
+        "draw_interval95": [
+          0.03473886398307824,
+          0.07529541781787293
+        ]
+      },
+      "dice": {
+        "estimate": 0.07004496887055078,
+        "draw_interval95": [
+          0.02821752091533545,
+          0.11936498877899258
+        ]
+      }
+    },
+    "selfplay-7203": {
+      "poker": {
+        "estimate": 0.01320693918576879,
+        "draw_interval95": [
+          -0.002753293412497147,
+          0.021089185264956123
+        ]
+      },
+      "dice": {
+        "estimate": 0.06858259640661163,
+        "draw_interval95": [
+          0.043297115609713006,
+          0.09621168454455259
+        ]
+      }
+    }
+  },
+  "continuation_vs_baselines": {
+    "off": {
+      "warm": {
+        "differences": {
+          "poker": {
+            "estimate": -0.008311643224268958,
+            "draw_interval95": [
+              -0.02360670665841904,
+              0.009957299030797586
+            ],
+            "per_checkpoint": [
+              0.06578239526326311,
+              -0.09237733750835775,
+              0.0016600125722877612
+            ],
+            "fallback_per_checkpoint": [
+              0.07111025753384571,
+              -0.10284639844569499,
+              0.0024340905721966233
+            ],
+            "exploitability_change": 0.20714676991874234,
+            "half_differences": [
+              0.008372646538433226,
+              -0.018351084644123578
+            ]
+          },
+          "dice": {
+            "estimate": -0.08783903021037341,
+            "draw_interval95": [
+              -0.11695995963189534,
+              -0.05751617741786138
+            ],
+            "per_checkpoint": [
+              -0.046802997676574365,
+              -0.12035227301162599,
+              -0.09636181994291987
+            ],
+            "fallback_per_checkpoint": [
+              -0.0641243196351747,
+              -0.16785708527774582,
+              -0.13480877509072078
+            ],
+            "exploitability_change": -0.1734394659382931,
+            "half_differences": [
+              -0.08034313507585938,
+              -0.05819429333438844
+            ]
+          }
+        },
+        "mean_directions": "joint_loss",
+        "checkpoints_matching_both_with_fallback": [
+          "selfplay-7202"
+        ],
+        "fallback_mean_directions_agree": true,
+        "replicated_pattern": "mixed",
+        "intervals_support_both_directions": false,
+        "coverage_sufficient": true,
+        "resolved": false
+      },
+      "original": {
+        "differences": {
+          "poker": {
+            "estimate": -0.035201229838319845,
+            "draw_interval95": [
+              -0.046801102591753185,
+              -0.024927673701479757
+            ],
+            "per_checkpoint": [
+              0.03889280864921223,
+              -0.11926692412240864,
+              -0.025229574041763125
+            ],
+            "fallback_per_checkpoint": [
+              0.039275461116613244,
+              -0.13468119486292746,
+              -0.029400705845035846
+            ],
+            "exploitability_change": 0.1575120754777619,
+            "half_differences": [
+              -0.02562901417163513,
+              -0.03682409629619143
+            ]
+          },
+          "dice": {
+            "estimate": 0.010958256293019572,
+            "draw_interval95": [
+              -0.03348117362023694,
+              0.056828230937198784
+            ],
+            "per_checkpoint": [
+              0.05199428882681861,
+              -0.02155498650823301,
+              0.0024354665604731096
+            ],
+            "fallback_per_checkpoint": [
+              0.07538150232663615,
+              -0.02835126331593496,
+              0.0046970468710900715
+            ],
+            "exploitability_change": -0.10671029164554106,
+            "half_differences": [
+              -0.00526776892646319,
+              0.027700150627292808
+            ]
+          }
+        },
+        "mean_directions": "poker_down_dice_up",
+        "checkpoints_matching_both_with_fallback": [
+          "selfplay-7203"
+        ],
+        "fallback_mean_directions_agree": true,
+        "replicated_pattern": "mixed",
+        "intervals_support_both_directions": false,
+        "coverage_sufficient": true,
+        "resolved": false
+      }
+    },
+    "on": {
+      "warm": {
+        "differences": {
+          "poker": {
+            "estimate": -0.01927564006134777,
+            "draw_interval95": [
+              -0.04549055063448979,
+              0.014685859242257154
+            ],
+            "per_checkpoint": [
+              0.01710962706910496,
+              -0.06734757971710431,
+              -0.007588967536043961
+            ],
+            "fallback_per_checkpoint": [
+              0.006147704280169614,
+              -0.018323890120723385,
+              -0.0035230581457471044
+            ],
+            "exploitability_change": 0.11446252435835769,
+            "half_differences": [
+              -0.011136597816622407,
+              -0.013062293220430343
+            ]
+          },
+          "dice": {
+            "estimate": 0.014355094732696657,
+            "draw_interval95": [
+              -0.024898925653551483,
+              0.05120577755791074
+            ],
+            "per_checkpoint": [
+              0.028329034276975973,
+              -0.0038959153418264836,
+              0.01863216526294048
+            ],
+            "fallback_per_checkpoint": [
+              0.016060136141476333,
+              -0.0025362275452007754,
+              0.00984457621382212
+            ],
+            "exploitability_change": -0.0842547250951532,
+            "half_differences": [
+              0.013941451982518671,
+              0.007852316100383283
+            ]
+          }
+        },
+        "mean_directions": "poker_down_dice_up",
+        "checkpoints_matching_both_with_fallback": [
+          "selfplay-7203"
+        ],
+        "fallback_mean_directions_agree": true,
+        "replicated_pattern": "mixed",
+        "intervals_support_both_directions": false,
+        "coverage_sufficient": false,
+        "resolved": false
+      },
+      "original": {
+        "differences": {
+          "poker": {
+            "estimate": 0.01567780014590539,
+            "draw_interval95": [
+              0.002470255733163406,
+              0.02517562719130671
+            ],
+            "per_checkpoint": [
+              0.05206306727635812,
+              -0.03239413950985115,
+              0.0273644726712092
+            ],
+            "fallback_per_checkpoint": [
+              0.016333855601805808,
+              -0.00813773879908719,
+              0.00666309317588909
+            ],
+            "exploitability_change": 0.07156295575566407,
+            "half_differences": [
+              0.014858802505094942,
+              0.011695445643993135
+            ]
+          },
+          "dice": {
+            "estimate": -0.0075678423707233695,
+            "draw_interval95": [
+              -0.018871054313818372,
+              0.007261542598595549
+            ],
+            "per_checkpoint": [
+              0.006406097173555947,
+              -0.02581885244524651,
+              -0.003290771840479545
+            ],
+            "fallback_per_checkpoint": [
+              0.005294279257956558,
+              -0.01330208442872055,
+              -0.000921280669697655
+            ],
+            "exploitability_change": 0.04409124057404484,
+            "half_differences": [
+              -0.006061540096603979,
+              0.0021619625092937356
+            ]
+          }
+        },
+        "mean_directions": "poker_up_dice_down",
+        "checkpoints_matching_both_with_fallback": [
+          "selfplay-7203"
+        ],
+        "fallback_mean_directions_agree": true,
+        "replicated_pattern": "mixed",
+        "intervals_support_both_directions": false,
+        "coverage_sufficient": false,
+        "resolved": false
+      }
+    }
+  },
+  "decision": "no_resolved_on_split",
+  "protocol_sha256": "ccf69bdcd0fd4357563dfd19a1983bf4b6b24bd3d52a80d0eba9077c150cabec",
+  "bootstrap": {
+    "draw_replicates": 1000,
+    "seed_base": 941700,
+    "resampling_unit": "matched draw within decision point; fixed games and training seeds"
+  }
+}

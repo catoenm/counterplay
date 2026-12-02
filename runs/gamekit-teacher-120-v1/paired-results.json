@@ -1,0 +1,1400 @@
+{
+  "bank_sha256": "78b3e9c999606f90f81e9b4d3cb9355817b4d0b84aaa10290f9c8acbdbc268f5",
+  "decisions": {
+    "fresh-poker": {
+      "mean_teacher_gain": -0.011386055426645928,
+      "mean_paired_gain": -0.004015727635362991,
+      "paired_advantages": 1,
+      "mean_teacher_exploitability_change": -0.0024447039502746293,
+      "passes": false
+    },
+    "rising-dice": {
+      "mean_teacher_gain": -0.01963465715814376,
+      "mean_paired_gain": -0.09624733981661031,
+      "paired_advantages": 0,
+      "mean_teacher_exploitability_change": 0.0018378683628666643,
+      "passes": false
+    }
+  },
+  "transfer_both": false,
+  "robust_both": false,
+  "pairs": [
+    {
+      "seed": 5401,
+      "arms": {
+        "random": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.20991283864589338,
+              "exploitability": 0.34378765807595735,
+              "fallback_against_solver": -0.21012084316153012,
+              "legal": 0.99375
+            },
+            "forced-high": {
+              "against_solver": -0.15566807092098206,
+              "exploitability": 0.3837828485454555,
+              "fallback_against_solver": -0.1559316363592655,
+              "legal": 0.99609375,
+              "correct": 1.0
+            },
+            "forced-low": {
+              "against_solver": -0.15583515994619734,
+              "exploitability": 0.40626586253123687,
+              "fallback_against_solver": -0.15482250034846617,
+              "legal": 0.9973958333333334,
+              "correct": 0.020833333333333332
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11200487933333246,
+              "exploitability": 0.27130704003540185,
+              "fallback_against_solver": -0.11122240356153595,
+              "legal": 0.99609375
+            },
+            "kuhn": {
+              "against_solver": -0.14052013045019085,
+              "exploitability": 0.3383848773422091,
+              "fallback_against_solver": -0.1405828900707637,
+              "legal": 0.9921875
+            },
+            "leduc": {
+              "against_solver": -0.10140850351021849,
+              "exploitability": 0.27748589121705297,
+              "fallback_against_solver": -0.10080331788606961,
+              "legal": 0.9952256944444444
+            },
+            "liars-dice": {
+              "against_solver": -0.8685656008468889,
+              "exploitability": 1.5533673582177192,
+              "fallback_against_solver": -0.8045952787037511,
+              "legal": 0.986328125
+            },
+            "rising-dice": {
+              "against_solver": -0.2838316775336626,
+              "exploitability": 0.6506118449676026,
+              "fallback_against_solver": -0.2773770300747458,
+              "legal": 0.994140625
+            },
+            "kit": {
+              "against_solver": -0.2107510810119083,
+              "exploitability": 0.33494982692782027,
+              "fallback_against_solver": -0.20319663146132477,
+              "legal": 0.9937644675925926
+            },
+            "fresh-poker": {
+              "against_solver": -0.16095885898961293,
+              "exploitability": 0.3075473490556796,
+              "fallback_against_solver": -0.16067162336153304,
+              "legal": 0.994921875
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": -0.01139975804331153,
+              "exploitability": 0.013075521228710363,
+              "fallback_against_solver": -0.011978423138862798,
+              "legal": 0.009895833333333326
+            },
+            "forced-high": {
+              "against_solver": -0.02339798733040832,
+              "exploitability": 0.032283653952637936,
+              "fallback_against_solver": -0.02538319741756273,
+              "legal": 0.08723958333333337,
+              "correct": 0.125
+            },
+            "forced-low": {
+              "against_solver": -0.0026429112797878296,
+              "exploitability": 0.0370852766451909,
+              "fallback_against_solver": -0.0027872643266798336,
+              "legal": 0.0859375,
+              "correct": 0.020833333333333332
+            },
+            "four-rank-kuhn": {
+              "against_solver": 0.00040806176169656816,
+              "exploitability": -0.005263299160637391,
+              "fallback_against_solver": 0.002106062648934079,
+              "legal": 0.02473958333333337
+            },
+            "kuhn": {
+              "against_solver": 0.004322124395950311,
+              "exploitability": -0.00683773627226536,
+              "fallback_against_solver": 0.0038716168909572746,
+              "legal": 0.02473958333333337
+            },
+            "leduc": {
+              "against_solver": 0.017670203073436322,
+              "exploitability": -0.020865489842168572,
+              "fallback_against_solver": 0.019512247750214567,
+              "legal": 0.01453993055555558
+            },
+            "liars-dice": {
+              "against_solver": 0.21214562056261688,
+              "exploitability": -0.17012771233870616,
+              "fallback_against_solver": 0.2508816190113108,
+              "legal": 0.05078125
+            },
+            "rising-dice": {
+              "against_solver": 0.06248144301444525,
+              "exploitability": -0.14148570472036537,
+              "fallback_against_solver": 0.06748296772641788,
+              "legal": 0.05859375
+            },
+            "kit": {
+              "against_solver": 0.04558915689100626,
+              "exploitability": -0.05553201886249193,
+              "fallback_against_solver": 0.05931414324940576,
+              "legal": 0.09629629629629632
+            },
+            "fresh-poker": {
+              "against_solver": -0.005495848140807502,
+              "exploitability": 0.0039061110340364857,
+              "fallback_against_solver": -0.004936180244964367,
+              "legal": 0.017317708333333348
+            }
+          },
+          "final_sha256": "f748978e2c565cd39e133510c4c7e2fd5d1daae7fd9bf2dfc509c05049b52b11"
+        },
+        "teacher": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.1812036387060259,
+              "exploitability": 0.2962445007870054,
+              "fallback_against_solver": -0.181464086276438,
+              "legal": 0.9932291666666667
+            },
+            "forced-high": {
+              "against_solver": -0.1288619784188568,
+              "exploitability": 0.3396850884395619,
+              "fallback_against_solver": -0.12830574111376775,
+              "legal": 0.9921875,
+              "correct": 0.9583333333333334
+            },
+            "forced-low": {
+              "against_solver": -0.14541280925085984,
+              "exploitability": 0.35785795855105684,
+              "fallback_against_solver": -0.14524913695830954,
+              "legal": 0.9908854166666666,
+              "correct": 0.0625
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.1437657119443726,
+              "exploitability": 0.2538609836448345,
+              "fallback_against_solver": -0.14313172917591716,
+              "legal": 0.9908854166666666
+            },
+            "kuhn": {
+              "against_solver": -0.1491463274604592,
+              "exploitability": 0.34189015327750205,
+              "fallback_against_solver": -0.14869563313599948,
+              "legal": 0.9947916666666666
+            },
+            "leduc": {
+              "against_solver": -0.11819395665103816,
+              "exploitability": 0.31072967850423255,
+              "fallback_against_solver": -0.11898833015755245,
+              "legal": 0.9958767361111112
+            },
+            "liars-dice": {
+              "against_solver": -1.015850322526188,
+              "exploitability": 1.6275990437819643,
+              "fallback_against_solver": -0.9840223777548063,
+              "legal": 0.9895833333333334
+            },
+            "rising-dice": {
+              "against_solver": -0.34222133310638353,
+              "exploitability": 0.7418468597191291,
+              "fallback_against_solver": -0.3454531525151472,
+              "legal": 0.9934895833333334
+            },
+            "kit": {
+              "against_solver": -0.26165973401991655,
+              "exploitability": 0.40262108776220684,
+              "fallback_against_solver": -0.2567073321704037,
+              "legal": 0.9912181712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.16248467532519925,
+              "exploitability": 0.27505274221591997,
+              "fallback_against_solver": -0.16229790772617758,
+              "legal": 0.9920572916666667
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": 0.01730944189655595,
+              "exploitability": -0.03446763606024156,
+              "fallback_against_solver": 0.016678333746229318,
+              "legal": 0.009375000000000022
+            },
+            "forced-high": {
+              "against_solver": 0.003408105171716941,
+              "exploitability": -0.011814106153255677,
+              "fallback_against_solver": 0.002242697827935014,
+              "legal": 0.08333333333333337,
+              "correct": 0.08333333333333337
+            },
+            "forced-low": {
+              "against_solver": 0.007779439415549677,
+              "exploitability": -0.011322627334989122,
+              "fallback_against_solver": 0.006786099063476797,
+              "legal": 0.07942708333333326,
+              "correct": 0.0625
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.03135277084934357,
+              "exploitability": -0.022709355551204735,
+              "fallback_against_solver": -0.029803262965447122,
+              "legal": 0.01953125
+            },
+            "kuhn": {
+              "against_solver": -0.004304072614318033,
+              "exploitability": -0.0033324603369724315,
+              "fallback_against_solver": -0.00424112617427852,
+              "legal": 0.02734375
+            },
+            "leduc": {
+              "against_solver": 0.0008847499326166547,
+              "exploitability": 0.01237829744501101,
+              "fallback_against_solver": 0.0013272354787317309,
+              "legal": 0.015190972222222321
+            },
+            "liars-dice": {
+              "against_solver": 0.06486089888331792,
+              "exploitability": -0.09589602677446107,
+              "fallback_against_solver": 0.07145451996025565,
+              "legal": 0.05403645833333337
+            },
+            "rising-dice": {
+              "against_solver": 0.004091787441724337,
+              "exploitability": -0.05025068996883886,
+              "fallback_against_solver": -0.0005931547139835236,
+              "legal": 0.05794270833333337
+            },
+            "kit": {
+              "against_solver": -0.005319496117001998,
+              "exploitability": 0.012139241971894643,
+              "fallback_against_solver": 0.005803442540326831,
+              "legal": 0.09375
+            },
+            "fresh-poker": {
+              "against_solver": -0.007021664476393824,
+              "exploitability": -0.028588495805723146,
+              "fallback_against_solver": -0.006562464609608909,
+              "legal": 0.014453125000000067
+            }
+          },
+          "final_sha256": "7639c94a7d38320ece8b119c0fcbfe1c578120031a1a417611827737d55facf4"
+        }
+      },
+      "paired": {
+        "changed-leduc": {
+          "against_solver": 0.02870919993986748,
+          "exploitability": -0.04754315728895192,
+          "fallback_against_solver": 0.028656756885092116,
+          "legal": -0.0005208333333333037
+        },
+        "forced-high": {
+          "against_solver": 0.02680609250212526,
+          "exploitability": -0.04409776010589361,
+          "fallback_against_solver": 0.027625895245497745,
+          "legal": -0.00390625,
+          "correct": -0.04166666666666663
+        },
+        "forced-low": {
+          "against_solver": 0.010422350695337507,
+          "exploitability": -0.04840790398018002,
+          "fallback_against_solver": 0.00957336339015663,
+          "legal": -0.006510416666666741,
+          "correct": 0.04166666666666667
+        },
+        "four-rank-kuhn": {
+          "against_solver": -0.03176083261104014,
+          "exploitability": -0.017446056390567344,
+          "fallback_against_solver": -0.0319093256143812,
+          "legal": -0.00520833333333337
+        },
+        "kuhn": {
+          "against_solver": -0.008626197010268344,
+          "exploitability": 0.0035052759352929286,
+          "fallback_against_solver": -0.008112743065235795,
+          "legal": 0.0026041666666666297
+        },
+        "leduc": {
+          "against_solver": -0.016785453140819667,
+          "exploitability": 0.03324378728717958,
+          "fallback_against_solver": -0.018185012271482837,
+          "legal": 0.0006510416666667407
+        },
+        "liars-dice": {
+          "against_solver": -0.14728472167929896,
+          "exploitability": 0.07423168556424509,
+          "fallback_against_solver": -0.17942709905105514,
+          "legal": 0.0032552083333333703
+        },
+        "rising-dice": {
+          "against_solver": -0.05838965557272091,
+          "exploitability": 0.09123501475152651,
+          "fallback_against_solver": -0.0680761224404014,
+          "legal": -0.0006510416666666297
+        },
+        "kit": {
+          "against_solver": -0.05090865300800826,
+          "exploitability": 0.06767126083438657,
+          "fallback_against_solver": -0.05351070070907893,
+          "legal": -0.0025462962962963243
+        },
+        "fresh-poker": {
+          "against_solver": -0.001525816335586322,
+          "exploitability": -0.03249460683975963,
+          "fallback_against_solver": -0.0016262843646445424,
+          "legal": -0.0028645833333332815
+        }
+      }
+    },
+    {
+      "seed": 5402,
+      "arms": {
+        "random": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.20916098904614144,
+              "exploitability": 0.338813352746282,
+              "fallback_against_solver": -0.20885529343737164,
+              "legal": 0.9963541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13119632960091637,
+              "exploitability": 0.38378320599029137,
+              "fallback_against_solver": -0.1304910867392645,
+              "legal": 0.9466145833333334,
+              "correct": 0.9791666666666666
+            },
+            "forced-low": {
+              "against_solver": -0.14886660927510442,
+              "exploitability": 0.38687450803118906,
+              "fallback_against_solver": -0.14952042859075615,
+              "legal": 0.94921875,
+              "correct": 0.020833333333333332
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.12195105787234431,
+              "exploitability": 0.29307089046556123,
+              "fallback_against_solver": -0.12173825822736176,
+              "legal": 0.9908854166666666
+            },
+            "kuhn": {
+              "against_solver": -0.14792447110064522,
+              "exploitability": 0.3380208333333333,
+              "fallback_against_solver": -0.1483576559238777,
+              "legal": 0.9908854166666666
+            },
+            "leduc": {
+              "against_solver": -0.11101471170609677,
+              "exploitability": 0.28683953703041737,
+              "fallback_against_solver": -0.11149957560887125,
+              "legal": 0.9928385416666666
+            },
+            "liars-dice": {
+              "against_solver": -0.8632501371485963,
+              "exploitability": 1.5480861516852138,
+              "fallback_against_solver": -0.8124917912518699,
+              "legal": 0.91796875
+            },
+            "rising-dice": {
+              "against_solver": -0.24780746687591848,
+              "exploitability": 0.6945432433407838,
+              "fallback_against_solver": -0.23766395124177045,
+              "legal": 0.9427083333333334
+            },
+            "kit": {
+              "against_solver": -0.20395888540045334,
+              "exploitability": 0.3330247283421613,
+              "fallback_against_solver": -0.2181059938532118,
+              "legal": 0.9076244212962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.16555602345924286,
+              "exploitability": 0.3159421216059216,
+              "fallback_against_solver": -0.16529677583236668,
+              "legal": 0.9936197916666667
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": -0.01064790844355959,
+              "exploitability": 0.008101215899035008,
+              "fallback_against_solver": -0.01071287341470431,
+              "legal": 0.012499999999999956
+            },
+            "forced-high": {
+              "against_solver": 0.0010737539896573667,
+              "exploitability": 0.03228401139747378,
+              "fallback_against_solver": 5.7352202438271105e-05,
+              "legal": 0.03776041666666674,
+              "correct": 0.10416666666666663
+            },
+            "forced-low": {
+              "against_solver": 0.004325639391305092,
+              "exploitability": 0.017693922145143093,
+              "fallback_against_solver": 0.0025148074310301916,
+              "legal": 0.03776041666666663,
+              "correct": 0.020833333333333332
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.00953811677731528,
+              "exploitability": 0.01650055126952199,
+              "fallback_against_solver": -0.008409792016891723,
+              "legal": 0.01953125
+            },
+            "kuhn": {
+              "against_solver": -0.0030822162545040555,
+              "exploitability": -0.007201780281141157,
+              "fallback_against_solver": -0.0039031489621567383,
+              "legal": 0.0234375
+            },
+            "leduc": {
+              "against_solver": 0.008063994877558045,
+              "exploitability": -0.011511844028804175,
+              "fallback_against_solver": 0.008815990027412929,
+              "legal": 0.01215277777777779
+            },
+            "liars-dice": {
+              "against_solver": 0.2174610842609095,
+              "exploitability": -0.17540891887121157,
+              "fallback_against_solver": 0.24298510646319205,
+              "legal": -0.017578125
+            },
+            "rising-dice": {
+              "against_solver": 0.09850565367218939,
+              "exploitability": -0.0975543063471842,
+              "fallback_against_solver": 0.10719604655939322,
+              "legal": 0.00716145833333337
+            },
+            "kit": {
+              "against_solver": 0.052381352502461204,
+              "exploitability": -0.05745711744815091,
+              "fallback_against_solver": 0.04440478085751873,
+              "legal": 0.010156249999999978
+            },
+            "fresh-poker": {
+              "against_solver": -0.010093012610437435,
+              "exploitability": 0.0123008835842785,
+              "fallback_against_solver": -0.00956133271579801,
+              "legal": 0.01601562500000009
+            }
+          },
+          "final_sha256": "ef0c551e6f8fb5abec075e3b079c93aaa171fcb546e37a54430254ac4522cfde"
+        },
+        "teacher": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.19237752939875913,
+              "exploitability": 0.3254770965713598,
+              "fallback_against_solver": -0.19122246363151552,
+              "legal": 0.9708333333333333
+            },
+            "forced-high": {
+              "against_solver": -0.13639301465494238,
+              "exploitability": 0.35164112987905916,
+              "fallback_against_solver": -0.13498257152929596,
+              "legal": 0.8841145833333334,
+              "correct": 0.9583333333333334
+            },
+            "forced-low": {
+              "against_solver": -0.15685231197148747,
+              "exploitability": 0.36380072131521396,
+              "fallback_against_solver": -0.1565309735544147,
+              "legal": 0.89453125,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.12163679467710464,
+              "exploitability": 0.2671787470709742,
+              "fallback_against_solver": -0.12111561626635887,
+              "legal": 0.95703125
+            },
+            "kuhn": {
+              "against_solver": -0.13766529660768334,
+              "exploitability": 0.34239517567105066,
+              "fallback_against_solver": -0.13796342528886948,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.1042763624400666,
+              "exploitability": 0.3041648092106518,
+              "fallback_against_solver": -0.10313539171254665,
+              "legal": 0.9605034722222222
+            },
+            "liars-dice": {
+              "against_solver": -0.8574603561108078,
+              "exploitability": 1.6673049039981955,
+              "fallback_against_solver": -0.8192339195990712,
+              "legal": 0.8860677083333334
+            },
+            "rising-dice": {
+              "against_solver": -0.3358707715144606,
+              "exploitability": 0.7301229752836956,
+              "fallback_against_solver": -0.33783631157933053,
+              "legal": 0.9016927083333334
+            },
+            "kit": {
+              "against_solver": -0.2669355652697008,
+              "exploitability": 0.4125335880536034,
+              "fallback_against_solver": -0.2803447063098803,
+              "legal": 0.8594328703703703
+            },
+            "fresh-poker": {
+              "against_solver": -0.15700716203793189,
+              "exploitability": 0.296327921821167,
+              "fallback_against_solver": -0.1561690399489372,
+              "legal": 0.9639322916666666
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": 0.0061355512038227256,
+              "exploitability": -0.005235040275887171,
+              "fallback_against_solver": 0.00691995639115181,
+              "legal": -0.01302083333333337
+            },
+            "forced-high": {
+              "against_solver": -0.004122931064368646,
+              "exploitability": 0.00014193528624156793,
+              "fallback_against_solver": -0.004434132587593204,
+              "legal": -0.02473958333333326,
+              "correct": 0.08333333333333337
+            },
+            "forced-low": {
+              "against_solver": -0.003660063305077954,
+              "exploitability": -0.005379864570832005,
+              "fallback_against_solver": -0.004495737532628358,
+              "legal": -0.01692708333333337,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.009223853582075614,
+              "exploitability": -0.009391592125065018,
+              "fallback_against_solver": -0.007787150055888842,
+              "legal": -0.01432291666666663
+            },
+            "kuhn": {
+              "against_solver": 0.00717695823845782,
+              "exploitability": -0.0028274379434238273,
+              "fallback_against_solver": 0.006491081672851479,
+              "legal": 0.0
+            },
+            "leduc": {
+              "against_solver": 0.014802344143588206,
+              "exploitability": 0.005813428151430267,
+              "fallback_against_solver": 0.017180173923737524,
+              "legal": -0.02018229166666663
+            },
+            "liars-dice": {
+              "against_solver": 0.22325086529869798,
+              "exploitability": -0.05619016655822984,
+              "fallback_against_solver": 0.2362429781159907,
+              "legal": -0.04947916666666663
+            },
+            "rising-dice": {
+              "against_solver": 0.010442349033647269,
+              "exploitability": -0.06197457440427234,
+              "fallback_against_solver": 0.007023686221833136,
+              "legal": -0.03385416666666663
+            },
+            "kit": {
+              "against_solver": -0.010595327366786256,
+              "exploitability": 0.022051742263291207,
+              "fallback_against_solver": -0.017833931599149755,
+              "legal": -0.038035300925926
+            },
+            "fresh-poker": {
+              "against_solver": -0.001544151189126458,
+              "exploitability": -0.007313316200476094,
+              "fallback_against_solver": -0.00043359683236851576,
+              "legal": -0.013671875
+            }
+          },
+          "final_sha256": "22b4b05c17b41d60559bbede04fc99c7cee640e1740163bdab52031357c9a60b"
+        }
+      },
+      "paired": {
+        "changed-leduc": {
+          "against_solver": 0.016783459647382315,
+          "exploitability": -0.013336256174922179,
+          "fallback_against_solver": 0.01763282980585612,
+          "legal": -0.025520833333333326
+        },
+        "forced-high": {
+          "against_solver": -0.005196685054026012,
+          "exploitability": -0.03214207611123221,
+          "fallback_against_solver": -0.004491484790031475,
+          "legal": -0.0625,
+          "correct": -0.02083333333333326
+        },
+        "forced-low": {
+          "against_solver": -0.007985702696383046,
+          "exploitability": -0.023073786715975098,
+          "fallback_against_solver": -0.007010544963658549,
+          "legal": -0.0546875,
+          "correct": -0.020833333333333332
+        },
+        "four-rank-kuhn": {
+          "against_solver": 0.00031426319523966684,
+          "exploitability": -0.02589214339458701,
+          "fallback_against_solver": 0.0006226419610028816,
+          "legal": -0.03385416666666663
+        },
+        "kuhn": {
+          "against_solver": 0.010259174492961876,
+          "exploitability": 0.00437434233771733,
+          "fallback_against_solver": 0.010394230635008217,
+          "legal": -0.0234375
+        },
+        "leduc": {
+          "against_solver": 0.006738349266030161,
+          "exploitability": 0.01732527218023444,
+          "fallback_against_solver": 0.008364183896324595,
+          "legal": -0.03233506944444442
+        },
+        "liars-dice": {
+          "against_solver": 0.005789781037788488,
+          "exploitability": 0.11921875231298174,
+          "fallback_against_solver": -0.006742128347201337,
+          "legal": -0.03190104166666663
+        },
+        "rising-dice": {
+          "against_solver": -0.08806330463854212,
+          "exploitability": 0.03557973194291186,
+          "fallback_against_solver": -0.10017236033756008,
+          "legal": -0.041015625
+        },
+        "kit": {
+          "against_solver": -0.06297667986924746,
+          "exploitability": 0.07950885971144211,
+          "fallback_against_solver": -0.06223871245666848,
+          "legal": -0.048191550925925974
+        },
+        "fresh-poker": {
+          "against_solver": 0.008548861421310977,
+          "exploitability": -0.019614199784754593,
+          "fallback_against_solver": 0.009127735883429494,
+          "legal": -0.02968750000000009
+        }
+      }
+    },
+    {
+      "seed": 5403,
+      "arms": {
+        "random": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.1945269689746089,
+              "exploitability": 0.3388463500725878,
+              "fallback_against_solver": -0.1947153944437039,
+              "legal": 0.9973958333333334
+            },
+            "forced-high": {
+              "against_solver": -0.12448243400097755,
+              "exploitability": 0.3626970454841818,
+              "fallback_against_solver": -0.12478842897262102,
+              "legal": 0.9934895833333334,
+              "correct": 0.9791666666666666
+            },
+            "forced-low": {
+              "against_solver": -0.1431849597903079,
+              "exploitability": 0.4045101605161622,
+              "fallback_against_solver": -0.14328186246843458,
+              "legal": 0.9908854166666666,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.1294432979682097,
+              "exploitability": 0.26983503329052705,
+              "fallback_against_solver": -0.12882386914992283,
+              "legal": 0.99609375
+            },
+            "kuhn": {
+              "against_solver": -0.1477551316429469,
+              "exploitability": 0.3307593761740395,
+              "fallback_against_solver": -0.14773276470854455,
+              "legal": 0.9934895833333334
+            },
+            "leduc": {
+              "against_solver": -0.1125668468862396,
+              "exploitability": 0.27771013532959415,
+              "fallback_against_solver": -0.11299358179134648,
+              "legal": 0.9973958333333334
+            },
+            "liars-dice": {
+              "against_solver": -0.7584783421089376,
+              "exploitability": 1.5374292912992602,
+              "fallback_against_solver": -0.6737439812805845,
+              "legal": 0.9928385416666666
+            },
+            "rising-dice": {
+              "against_solver": -0.27746216925934286,
+              "exploitability": 0.7617196749837857,
+              "fallback_against_solver": -0.2677978897842662,
+              "legal": 0.9889322916666666
+            },
+            "kit": {
+              "against_solver": -0.19610648799488464,
+              "exploitability": 0.3231398671101329,
+              "fallback_against_solver": -0.18828049081759898,
+              "legal": 0.9873263888888889
+            },
+            "fresh-poker": {
+              "against_solver": -0.1619851334714093,
+              "exploitability": 0.3043406916815574,
+              "fallback_against_solver": -0.16176963179681336,
+              "legal": 0.9967447916666667
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": 0.003986111627972966,
+              "exploitability": 0.008134213225340803,
+              "fallback_against_solver": 0.003427025578963433,
+              "legal": 0.013541666666666674
+            },
+            "forced-high": {
+              "against_solver": 0.007787649589596185,
+              "exploitability": 0.011197850891364214,
+              "fallback_against_solver": 0.005760009969081742,
+              "legal": 0.08463541666666674,
+              "correct": 0.10416666666666663
+            },
+            "forced-low": {
+              "against_solver": 0.010007288876101611,
+              "exploitability": 0.03532957463011621,
+              "fallback_against_solver": 0.008753373553351762,
+              "legal": 0.07942708333333326,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.017030356873180663,
+              "exploitability": -0.00673530590551219,
+              "fallback_against_solver": -0.015495402939452799,
+              "legal": 0.02473958333333337
+            },
+            "kuhn": {
+              "against_solver": -0.002912876796805741,
+              "exploitability": -0.014463237440434984,
+              "fallback_against_solver": -0.003278257746823582,
+              "legal": 0.02604166666666674
+            },
+            "leduc": {
+              "against_solver": 0.006511859697415218,
+              "exploitability": -0.02064124572962739,
+              "fallback_against_solver": 0.007321983844937693,
+              "legal": 0.01671006944444453
+            },
+            "liars-dice": {
+              "against_solver": 0.3222328793005682,
+              "exploitability": -0.18606577925716516,
+              "fallback_against_solver": 0.3817329164344774,
+              "legal": 0.05729166666666663
+            },
+            "rising-dice": {
+              "against_solver": 0.068850951288765,
+              "exploitability": -0.030377874704182295,
+              "fallback_against_solver": 0.07706210801689745,
+              "legal": 0.05338541666666663
+            },
+            "kit": {
+              "against_solver": 0.060233749908029904,
+              "exploitability": -0.06734197868017933,
+              "fallback_against_solver": 0.07423028389313155,
+              "legal": 0.0898582175925926
+            },
+            "fresh-poker": {
+              "against_solver": -0.006522122622603876,
+              "exploitability": 0.0006994536599143064,
+              "fallback_against_solver": -0.00603418868024469,
+              "legal": 0.019140625000000133
+            }
+          },
+          "final_sha256": "eb0290f5c2496c0e2394eba243c437cd9751c7b18aadc6c11463bfaa8f2b89c2"
+        },
+        "teacher": {
+          "before": {
+            "changed-leduc": {
+              "against_solver": -0.19851308060258185,
+              "exploitability": 0.330712136847247,
+              "fallback_against_solver": -0.19814242002266733,
+              "legal": 0.9838541666666667
+            },
+            "forced-high": {
+              "against_solver": -0.13227008359057374,
+              "exploitability": 0.3514991945928176,
+              "fallback_against_solver": -0.13054843894170276,
+              "legal": 0.9088541666666666,
+              "correct": 0.875
+            },
+            "forced-low": {
+              "against_solver": -0.15319224866640951,
+              "exploitability": 0.36918058588604596,
+              "fallback_against_solver": -0.15203523602178634,
+              "legal": 0.9114583333333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.11241294109502903,
+              "exploitability": 0.27657033919603924,
+              "fallback_against_solver": -0.11332846621047003,
+              "legal": 0.9713541666666666
+            },
+            "kuhn": {
+              "against_solver": -0.14484225484614116,
+              "exploitability": 0.3452226136144745,
+              "fallback_against_solver": -0.14445450696172096,
+              "legal": 0.9674479166666666
+            },
+            "leduc": {
+              "against_solver": -0.11907870658365481,
+              "exploitability": 0.29835138105922154,
+              "fallback_against_solver": -0.12031556563628418,
+              "legal": 0.9806857638888888
+            },
+            "liars-dice": {
+              "against_solver": -1.0807112214095058,
+              "exploitability": 1.7234950705564254,
+              "fallback_against_solver": -1.055476897715062,
+              "legal": 0.935546875
+            },
+            "rising-dice": {
+              "against_solver": -0.34631312054810787,
+              "exploitability": 0.792097549687968,
+              "fallback_against_solver": -0.34485999780116366,
+              "legal": 0.935546875
+            },
+            "kit": {
+              "against_solver": -0.25634023790291455,
+              "exploitability": 0.3904818457903122,
+              "fallback_against_solver": -0.26251077471073053,
+              "legal": 0.8974681712962963
+            },
+            "fresh-poker": {
+              "against_solver": -0.15546301084880543,
+              "exploitability": 0.3036412380216431,
+              "fallback_against_solver": -0.15573544311656867,
+              "legal": 0.9776041666666666
+            }
+          },
+          "after": {
+            "changed-leduc": {
+              "against_solver": -0.22749347160770123,
+              "exploitability": 0.3682019853442824,
+              "fallback_against_solver": -0.2305476485553144,
+              "legal": 0.9947916666666666
+            },
+            "forced-high": {
+              "against_solver": -0.13577467205279103,
+              "exploitability": 0.36567961626139805,
+              "fallback_against_solver": -0.13611322080992536,
+              "legal": 0.9856770833333334,
+              "correct": 0.9791666666666666
+            },
+            "forced-low": {
+              "against_solver": -0.1625961911275516,
+              "exploitability": 0.3723746904405275,
+              "fallback_against_solver": -0.162402594618816,
+              "legal": 0.9856770833333334,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.13461725131874464,
+              "exploitability": 0.2962158910097546,
+              "fallback_against_solver": -0.13364535445806686,
+              "legal": 0.9934895833333334
+            },
+            "kuhn": {
+              "against_solver": -0.18850315437219062,
+              "exploitability": 0.3358685761805915,
+              "fallback_against_solver": -0.19017618012431806,
+              "legal": 0.9869791666666666
+            },
+            "leduc": {
+              "against_solver": -0.11401643576945084,
+              "exploitability": 0.26040995905524,
+              "fallback_against_solver": -0.1140566695124522,
+              "legal": 0.9947916666666666
+            },
+            "liars-dice": {
+              "against_solver": -1.152497566985439,
+              "exploitability": 1.7083774250440915,
+              "fallback_against_solver": -1.1494307105909891,
+              "legal": 0.9954427083333334
+            },
+            "rising-dice": {
+              "against_solver": -0.41975122849791074,
+              "exploitability": 0.9098364191496792,
+              "fallback_against_solver": -0.43734878798804927,
+              "legal": 0.9934895833333334
+            },
+            "kit": {
+              "against_solver": -0.20602325401613014,
+              "exploitability": 0.339598740266451,
+              "fallback_against_solver": -0.19902907782222015,
+              "legal": 0.9820457175925926
+            },
+            "fresh-poker": {
+              "against_solver": -0.18105536146322293,
+              "exploitability": 0.33220893817701846,
+              "fallback_against_solver": -0.18209650150669063,
+              "legal": 0.994140625
+            }
+          },
+          "change": {
+            "changed-leduc": {
+              "against_solver": -0.02898039100511937,
+              "exploitability": 0.037489848497035405,
+              "fallback_against_solver": -0.032405228532647073,
+              "legal": 0.010937499999999933
+            },
+            "forced-high": {
+              "against_solver": -0.003504588462217295,
+              "exploitability": 0.014180421668580467,
+              "fallback_against_solver": -0.005564781868222596,
+              "legal": 0.07682291666666674,
+              "correct": 0.10416666666666663
+            },
+            "forced-low": {
+              "against_solver": -0.009403942461142095,
+              "exploitability": 0.003194104554481547,
+              "fallback_against_solver": -0.010367358597029669,
+              "legal": 0.07421875,
+              "correct": 0.0
+            },
+            "four-rank-kuhn": {
+              "against_solver": -0.022204310223715606,
+              "exploitability": 0.019645551813715356,
+              "fallback_against_solver": -0.020316888247596823,
+              "legal": 0.02213541666666674
+            },
+            "kuhn": {
+              "against_solver": -0.04366089952604946,
+              "exploitability": -0.009354037433882967,
+              "fallback_against_solver": -0.04572167316259709,
+              "legal": 0.01953125
+            },
+            "leduc": {
+              "against_solver": 0.005062270814203976,
+              "exploitability": -0.03794142200398154,
+              "fallback_against_solver": 0.006258896123831972,
+              "legal": 0.01410590277777779
+            },
+            "liars-dice": {
+              "against_solver": -0.07178634557593311,
+              "exploitability": -0.015117645512333855,
+              "fallback_against_solver": -0.09395381287592719,
+              "legal": 0.05989583333333337
+            },
+            "rising-dice": {
+              "against_solver": -0.07343810794980288,
+              "exploitability": 0.11773886946171119,
+              "fallback_against_solver": -0.0924887901868856,
+              "legal": 0.05794270833333337
+            },
+            "kit": {
+              "against_solver": 0.050316983886784405,
+              "exploitability": -0.050883105523861216,
+              "fallback_against_solver": 0.06348169688851038,
+              "legal": 0.08457754629629632
+            },
+            "fresh-poker": {
+              "against_solver": -0.025592350614417503,
+              "exploitability": 0.028567700155375353,
+              "fallback_against_solver": -0.026361058390121955,
+              "legal": 0.016536458333333393
+            }
+          },
+          "final_sha256": "00d849b36df9b15433297d82e336d27753352f1c98c276ab5f7306442c64d43d"
+        }
+      },
+      "paired": {
+        "changed-leduc": {
+          "against_solver": -0.03296650263309234,
+          "exploitability": 0.029355635271694602,
+          "fallback_against_solver": -0.035832254111610506,
+          "legal": -0.0026041666666667407
+        },
+        "forced-high": {
+          "against_solver": -0.01129223805181348,
+          "exploitability": 0.0029825707772162535,
+          "fallback_against_solver": -0.011324791837304338,
+          "legal": -0.0078125,
+          "correct": 0.0
+        },
+        "forced-low": {
+          "against_solver": -0.019411231337243706,
+          "exploitability": -0.032135470075634665,
+          "fallback_against_solver": -0.01912073215038143,
+          "legal": -0.005208333333333259,
+          "correct": 0.0
+        },
+        "four-rank-kuhn": {
+          "against_solver": -0.005173953350534943,
+          "exploitability": 0.026380857719227546,
+          "fallback_against_solver": -0.0048214853081440245,
+          "legal": -0.0026041666666666297
+        },
+        "kuhn": {
+          "against_solver": -0.040748022729243716,
+          "exploitability": 0.005109200006552017,
+          "fallback_against_solver": -0.04244341541577351,
+          "legal": -0.006510416666666741
+        },
+        "leduc": {
+          "against_solver": -0.001449588883211242,
+          "exploitability": -0.01730017627435415,
+          "fallback_against_solver": -0.001063087721105721,
+          "legal": -0.0026041666666667407
+        },
+        "liars-dice": {
+          "against_solver": -0.3940192248765013,
+          "exploitability": 0.1709481337448313,
+          "fallback_against_solver": -0.47568672931040457,
+          "legal": 0.0026041666666667407
+        },
+        "rising-dice": {
+          "against_solver": -0.14228905923856788,
+          "exploitability": 0.1481167441658935,
+          "fallback_against_solver": -0.16955089820378305,
+          "legal": 0.004557291666666741
+        },
+        "kit": {
+          "against_solver": -0.009916766021245499,
+          "exploitability": 0.01645887315631811,
+          "fallback_against_solver": -0.010748587004621168,
+          "legal": -0.00528067129629628
+        },
+        "fresh-poker": {
+          "against_solver": -0.019070227991813626,
+          "exploitability": 0.027868246495461046,
+          "fallback_against_solver": -0.020326869709877265,
+          "legal": -0.0026041666666667407
+        }
+      }
+    }
+  ]
+}

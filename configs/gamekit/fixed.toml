@@ -1,0 +1,28 @@
+# The control for selfplay.toml: the same games in the same order, scored against random play, which never changes.
+# Practice at the games without an opponent that improves.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+steps = 300
+max_minutes = 700                # stop cleanly before a 12.5-hour pod deadline
+answers = 8
+points_per_step = 24             # every decision point of the step's game (no game drawn has more)
+learning_rate = 3e-5
+style = "brief"
+min_reason_words = 25
+rival = "random"                 # a fixed opponent: the control
+pull = 0.5
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 30
+games = 12                       # two of each kind of game
+table_samples = 24
+named = ["kuhn", "liars-dice", "leduc-1-raise", "leduc"]
+named_every = 100
+named_samples = 16

@@ -1,0 +1,29 @@
+# Self-play on the kit's games: a new game at every step, each put together from the parts in selfplay/gamekit
+# (what is dealt, a betting round or a ladder of claims, who wins, the stakes, the words). Measured at fixed games
+# of the same parts that are never trained on, and at named games kept out of training altogether.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+steps = 300
+max_minutes = 700                # stop cleanly before a 12.5-hour pod deadline
+answers = 8
+points_per_step = 24             # every decision point of the step's game (no game drawn has more)
+learning_rate = 3e-5
+style = "brief"
+min_reason_words = 25
+rival = "latest"                 # self-play
+pull = 0.5
+save_every = 100
+engine_memory = 0.35
+
+[measure]
+every = 30
+games = 12                       # two of each kind of game
+table_samples = 24
+named = ["kuhn", "liars-dice", "leduc-1-raise", "leduc"]
+named_every = 100
+named_samples = 16

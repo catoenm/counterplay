@@ -1,0 +1,19 @@
+{
+  "file_hashes": {
+    "scripts/gamekit_teacher_study.py": "b8363b51f0daa01dcb3920eb10f190431e07e61106da71168744c745804bd7b8",
+    "scripts/gamekit_teacher_propose.py": "ea582a2924de907a8f33c55b78ff2f646244548ee6499680faae6bb510ee9f1e",
+    "scripts/gamekit_teacher_runpod.py": "a05c1410ed4a66f70c96fb18a771f4448f54b2f147c234f6e4c81771fc73495f",
+    "scripts/gamekit_teacher_results.py": "0b70ac8d8aed85265744cc2381b68721dfc039b6a8d6b8e8625620f10359b9c1",
+    "docs/gamekit-teacher-120.md": "ce8bab020d349b34dc1d4fd949b47064464cf496da2b89d96139d4bc6c43520a",
+    "selfplay/gamekit/run.py": "110f541a40c6c570ea10903f2bf4e606665b43be22d42519494784083f891d77",
+    "selfplay/gamekit/named.py": "16cd8a2253ac9dc23f5622308e74fc68867076d6b373e843ecdd4417870bd9c9"
+  },
+  "curriculum": "78b3e9c999606f90f81e9b4d3cb9355817b4d0b84aaa10290f9c8acbdbc268f5",
+  "weights": "9164479cdfd1386a6306886d57eed644124f9a31450041b46056d8285f086a9e",
+  "seeds": [
+    5401,
+    5402,
+    5403
+  ],
+  "steps": 96
+}

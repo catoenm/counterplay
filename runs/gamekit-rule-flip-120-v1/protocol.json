@@ -1,0 +1,27 @@
+{
+ "recorded": "2026-12-01T19:14:42.833564+00:00",
+ "inputs": {
+  "docs/gamekit-rule-flip-120.md": "f0065b6bc9abe19c92698f3c09451e70115b4d5e072f225ccc240d3284f92a3c",
+  "runs/gamekit-rule-flip-120-v1/hands.json": "b2f00a5375bb9a03a86dc5073261847947be6fa1a98117d403ef82b4cdd78222",
+  "runs/gamekit-rule-flip-120-v1/dispatch.json": "bce01df76b279a545280cc5ace5d1008f8869c81b87d7dbb316b6667c0778802",
+  "runs/gamekit-rule-flip-120-v1/budget.json": "28a9e8d23674685782d9b1427d09aa4492313a328006e183b8848bdc287bcfaa"
+ },
+ "deployed_hashes": {
+  "scripts/gamekit_rule_flip.py": "d3e58e56f7a7f864650be6d8019379af449b29312ad13052b29f6189c5e9c615",
+  "scripts/gamekit_rule_flip_runpod.py": "d7f05f4d54fecd6588d82c858fdfa45c17a6b1be60c42d28ac25a215e8b0c230",
+  "runs/gamekit-rule-flip-120-v1/hands.json": "b2f00a5375bb9a03a86dc5073261847947be6fa1a98117d403ef82b4cdd78222",
+  "runs/gamekit/rule-flip-start-0120/adapter_model.safetensors": "9164479cdfd1386a6306886d57eed644124f9a31450041b46056d8285f086a9e",
+  "runs/gamekit/rule-flip-start-0120/adapter_config.json": "166163c616fa9d3b4d88994e91a63d2164f3cacfdf7a52a32b90cf2c565105f8",
+  "selfplay/gamekit/run.py": "110f541a40c6c570ea10903f2bf4e606665b43be22d42519494784083f891d77",
+  "selfplay/gamekit/config.py": "ab06859653a9b77fe7f742c7fcb6c4e0489335990434510d8d11fe292a632b08",
+  "selfplay/gamekit/__init__.py": "b67483ac2991431f1308c00db172d7b51489ebd95e93f9d1e22fb84a9fbcbc35",
+  "selfplay/gamekit/practice.py": "f894e1c58c51e575a046f75304f87f6ea75c808fc8fb4d9e7085d2049beff55d",
+  "selfplay/gamekit/spec.py": "425a6fa58e3d105fb4ca71e2606346947ff0b54f9ba5662e2a07f1655d0172d8",
+  "selfplay/gamekit/engine.py": "7d1bf0c5e9e388bcf96583013e2311445af93be227365a9152b2de405b3ba77f",
+  "selfplay/gamekit/text.py": "2aedbc1e3c873e5022f41ec54a4200969a528d5c4c9e6ebbbc22bcf1a5c10a24",
+  "selfplay/gamekit/family.py": "2dd1bf353f0809ab9af99bf0df018f419cd472db868d8c9f64232313bf71abd3",
+  "selfplay/gamekit/solve.py": "bdb76383ca448531abd215340b96078ef45f9a81f7223bcdb2f261a6d5e65d55",
+  "selfplay/gamekit/__main__.py": "dd150467698dad181f0d4e906a11577a02a822c4e4a991b926cd1b73aa7c1e09",
+  "selfplay/gamekit/named.py": "16cd8a2253ac9dc23f5622308e74fc68867076d6b373e843ecdd4417870bd9c9"
+ }
+}

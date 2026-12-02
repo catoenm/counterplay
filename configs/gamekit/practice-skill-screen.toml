@@ -1,0 +1,16 @@
+# Generate five candidates along one training trajectory and measure each on two independent
+# sets of twelve kit games. Named games and the final kit evaluation panel are never sampled.
+[train]
+steps = 160
+save_every = 40
+max_minutes = 410
+answers = 8
+points_per_step = 24
+rival = "latest"
+
+[measure]
+panel = "skill-screen"
+games = 12
+every = 40
+table_samples = 24
+named = []

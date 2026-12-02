@@ -1,0 +1,13007 @@
+{
+ "train": {
+  "6101": [
+   {
+    "values": [
+     31,
+     45,
+     75
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     23,
+     49
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     33,
+     51,
+     63,
+     71
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     63,
+     67,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     23,
+     39,
+     51,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     47,
+     71,
+     75,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     53,
+     67
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     23,
+     25
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     43,
+     59,
+     75,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     85,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     21,
+     25,
+     35,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     27,
+     31,
+     61,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     73,
+     75,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     37,
+     67,
+     81,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     81,
+     83,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     67,
+     77,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     47,
+     61,
+     77,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     45,
+     55,
+     77,
+     81
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     69,
+     93,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     81
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     25,
+     73,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     83,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     39,
+     79,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     63,
+     71
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     61,
+     65,
+     81,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     37,
+     75,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     33,
+     45,
+     49,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     37,
+     49,
+     81,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     21,
+     37,
+     83,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     69,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     45,
+     71,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     27,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     77,
+     81,
+     83,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     21,
+     55
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     33,
+     39
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     51,
+     55
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     23,
+     81,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     39,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     31,
+     59,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     27,
+     55,
+     61,
+     77
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     59,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     49,
+     65,
+     69
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     75,
+     81
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     59,
+     87,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     73,
+     77,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     79,
+     89,
+     91,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     41,
+     83,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     61,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     51,
+     63
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     67,
+     69,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     61,
+     67,
+     77,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     47,
+     75,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     67,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     31,
+     71
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     81,
+     83,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     55,
+     83,
+     91,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     55,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     65,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     57,
+     75,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     29,
+     39,
+     63
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     37,
+     63
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     39,
+     65,
+     73
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     29,
+     63,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     33,
+     63
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     81,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     45,
+     47,
+     55,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     49,
+     55
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     39,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     31,
+     51,
+     59,
+     61
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     33,
+     67
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     25,
+     37,
+     75,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     69,
+     81,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     69,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     25,
+     33,
+     67,
+     77
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     89,
+     91,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     45,
+     59,
+     81,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     25,
+     47
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     47,
+     67,
+     79,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     51,
+     57,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     41,
+     89
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     75,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     63,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     73,
+     75
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     59,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     63,
+     67,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     69,
+     77,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     67,
+     71,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     47,
+     67,
+     93,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     69,
+     85,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     63,
+     87,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     27,
+     49,
+     71
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     59,
+     71,
+     81,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     65,
+     77,
+     89,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     65,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     45,
+     77
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     63,
+     73,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     75,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     57,
+     61,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     43,
+     73,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     43,
+     69
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     57,
+     69,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     47,
+     49,
+     79,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     21,
+     31,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     53,
+     71
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     43,
+     63,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     33,
+     63,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     15,
+     51
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     43,
+     65,
+     75
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     65,
+     75,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     39,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     91,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     63,
+     65,
+     85,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     43,
+     45,
+     81
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     57,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     39,
+     77,
+     79,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     59,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     41,
+     67,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     73,
+     77,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     31,
+     59,
+     71,
+     77
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     67,
+     75,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     51,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     63,
+     69,
+     71,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     67,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     49,
+     61
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     61,
+     71,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     43,
+     51,
+     53,
+     65
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     59,
+     67,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     49,
+     51
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     49,
+     53
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     35,
+     51,
+     55,
+     61
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     65,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     47,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     57,
+     89
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     45,
+     49,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     33,
+     59,
+     71,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     57,
+     67,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     51,
+     61,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     49,
+     63,
+     85,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     71,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     45,
+     59
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     33,
+     49,
+     63
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     41,
+     57,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     49,
+     51,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     51,
+     67,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     49,
+     61,
+     85,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     53,
+     61
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     63,
+     73,
+     77,
+     81
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     41,
+     51
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     29,
+     51,
+     67,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     51,
+     53,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     45,
+     57,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     47,
+     69,
+     75,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     59,
+     71,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     71,
+     77,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     33,
+     73,
+     89,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     13,
+     43,
+     65,
+     75
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     51,
+     73,
+     75,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     61,
+     81,
+     83,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     23,
+     45,
+     81,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     57,
+     63
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     55,
+     65
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     61,
+     63
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     53,
+     81
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     69,
+     77,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     47,
+     63,
+     77
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     69,
+     77,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     33,
+     39
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     29,
+     33,
+     37,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     71,
+     83,
+     87,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     37,
+     49,
+     57
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     51,
+     65,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     61,
+     67
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     43,
+     49,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     59,
+     61
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     19,
+     69,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     81,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     79,
+     81,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     73,
+     91,
+     93,
+     97
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     47,
+     59
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     67,
+     69,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     37,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     39,
+     79,
+     91,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     51,
+     53,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     17,
+     25
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     69,
+     71
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     69,
+     89,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     53,
+     61,
+     77,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     49,
+     61,
+     81,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     37,
+     69,
+     71,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     63,
+     69,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     33,
+     69
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     55,
+     61,
+     63
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     31,
+     63
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     39,
+     55,
+     77,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     27,
+     47,
+     63
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     35,
+     45,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     61,
+     87,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     17,
+     33,
+     35,
+     73
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     29,
+     37,
+     73
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     51,
+     77,
+     89
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     47,
+     59,
+     83,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     39,
+     45,
+     53,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     27,
+     49
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     47,
+     51,
+     53,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     65,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     45,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     17,
+     69,
+     73
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     43,
+     65,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     31,
+     63,
+     67,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     61,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     73,
+     87
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     47,
+     51,
+     85,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     77,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     43,
+     49,
+     75,
+     81
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     49,
+     53,
+     59,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     37,
+     57
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     73,
+     77,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     39,
+     65,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     35,
+     51
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     37,
+     65,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     77,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     61,
+     75
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     39,
+     67
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     27,
+     95,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     67,
+     79,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     33,
+     37
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     29,
+     93,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     67,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     19,
+     35,
+     59,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     25,
+     77,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     51,
+     75,
+     87
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     69,
+     85,
+     87,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     63,
+     67,
+     87,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     55,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     49,
+     83,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     51
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     49,
+     67,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     95,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     41,
+     61,
+     67
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     41
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     65,
+     71,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     27,
+     67,
+     73
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     33,
+     61,
+     65,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     31,
+     33
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     49,
+     51,
+     89,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     43,
+     57,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     63,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     47,
+     61,
+     71
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     31,
+     59,
+     79,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     41,
+     49,
+     65,
+     67
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     53,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     55,
+     59
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     13,
+     45,
+     65
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     27
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     27,
+     43,
+     55
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   }
+  ],
+  "6102": [
+   {
+    "values": [
+     55,
+     71,
+     81,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     41,
+     51,
+     59
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     37,
+     45,
+     59,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     57,
+     59
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     75,
+     79
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     43,
+     67
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     65,
+     75,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     45,
+     69,
+     73
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     49,
+     63,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     33,
+     37
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     43,
+     67,
+     83,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     39,
+     59
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     61,
+     71,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     59,
+     65,
+     75,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     65,
+     75,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     61,
+     75
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     29,
+     45,
+     49,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     21,
+     45,
+     53,
+     63
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     27,
+     57,
+     61,
+     71
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     43,
+     45,
+     63,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     63,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     29,
+     55,
+     89,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     45,
+     67
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     61,
+     65,
+     77,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     59,
+     87,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     49,
+     55,
+     63,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     29,
+     49,
+     63,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     41,
+     51,
+     55
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     87
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     33,
+     53,
+     79,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     61,
+     69
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     23,
+     27,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     51,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     49,
+     69,
+     79
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     51,
+     61
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     55,
+     59,
+     71,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     61,
+     71,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     33
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     27,
+     47,
+     53,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     63,
+     73
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     47,
+     57,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     67,
+     79,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     29,
+     57
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     59,
+     69,
+     81
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     65,
+     67,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     61,
+     69,
+     71,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     79,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     29,
+     31,
+     73,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     59,
+     69,
+     71
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     31,
+     43,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     59,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     23,
+     51,
+     89
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     59,
+     69,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     63,
+     79
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     47,
+     63,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     83,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     61,
+     69,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     57,
+     61,
+     85,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     31,
+     45,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     31,
+     33,
+     49
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     49,
+     65,
+     73
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     45,
+     67,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     13,
+     45,
+     55,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     43,
+     45,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     37,
+     49,
+     73,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     63,
+     67,
+     71
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     29,
+     31,
+     41,
+     51
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     39,
+     47,
+     51,
+     73
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     33,
+     45,
+     55,
+     79
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     73,
+     77
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     31,
+     35,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     63,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     25,
+     31,
+     55,
+     69
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     35,
+     47,
+     71
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     41,
+     55,
+     61
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     33,
+     63,
+     65
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     57,
+     83,
+     91,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     45,
+     61,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     25,
+     29,
+     35,
+     59
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     23,
+     35,
+     47
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     49,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     45,
+     53
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     55,
+     57
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     37,
+     39,
+     41,
+     45
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     21,
+     53,
+     61,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     53,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     57,
+     69
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     27,
+     69,
+     83,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     51,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     49,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     47,
+     63
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     45,
+     49
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     39,
+     65,
+     73,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     41,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     59,
+     67,
+     91,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     53,
+     55
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     59,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     27,
+     43,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     55,
+     69,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     51,
+     57
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     43,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     61,
+     65,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     51,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     33
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     59,
+     69,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     21,
+     45,
+     87
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     43,
+     53,
+     69,
+     75
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     35,
+     73,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     31,
+     47
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     39,
+     43,
+     47
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     39,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     25,
+     43,
+     79,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     47,
+     67,
+     77,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     43,
+     59
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     51,
+     53,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     37,
+     59,
+     65
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     49,
+     57,
+     63,
+     67
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     19,
+     55,
+     59
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     49,
+     79,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     45,
+     91,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     47,
+     53,
+     69
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     33,
+     79,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     39,
+     69,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     59,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     55,
+     77,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     57,
+     71,
+     75,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     61,
+     73
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     39,
+     61,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     41,
+     57,
+     75,
+     87
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     35,
+     61,
+     73,
+     79
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     61,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     49
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     47,
+     71,
+     87
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     27,
+     31,
+     43,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     41,
+     77,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     27,
+     39,
+     55,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     51,
+     59
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     77,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     47,
+     57,
+     67,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     81,
+     83,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     59,
+     61,
+     85
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     33,
+     37,
+     57,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     33,
+     49,
+     73,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     35,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     31,
+     61,
+     75
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     53,
+     57,
+     73
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     45,
+     59,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     67,
+     81,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     39,
+     67,
+     69,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     71,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     39,
+     63,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     41,
+     65,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     43,
+     47,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     43,
+     63,
+     69
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     73,
+     87,
+     93,
+     97
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     71,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     39,
+     49
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     39,
+     45
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     35,
+     43,
+     55,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     41,
+     47
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     69,
+     81,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     59,
+     77,
+     87
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     43,
+     73,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     51,
+     79,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     69,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     69,
+     77,
+     81,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     43,
+     45,
+     67
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     63,
+     71,
+     83,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     21,
+     61
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     21,
+     69,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     53,
+     71,
+     73,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     55,
+     63
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     15,
+     25,
+     35
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     45,
+     77
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     49,
+     51
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     63,
+     77,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     63,
+     81,
+     85,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     69,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     41,
+     47,
+     75,
+     77
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     15,
+     79,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     63,
+     81,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     31,
+     53,
+     81,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     59,
+     75,
+     85,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     37,
+     77,
+     85,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     65,
+     87,
+     91,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     39,
+     73,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     35,
+     43,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     57,
+     63,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     25,
+     29,
+     57,
+     73
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     53,
+     69,
+     83,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     25,
+     73
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     35,
+     37,
+     49,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     77,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     53,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     41,
+     55,
+     59,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     73,
+     77
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     27,
+     29,
+     37,
+     65
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     71,
+     75,
+     77
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     55,
+     71
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     75,
+     77,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     33,
+     39,
+     53,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     29,
+     65
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     47,
+     49,
+     61
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     69,
+     87,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     43,
+     53,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     33,
+     49,
+     53,
+     81
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     33,
+     45,
+     61,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     35,
+     41,
+     73
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     73,
+     77,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     55,
+     63,
+     85,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     57,
+     63,
+     95,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     41,
+     71,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     49,
+     55,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     59,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     47,
+     49,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     43,
+     47,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     59,
+     65,
+     79,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     79,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     51,
+     61,
+     63
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     49,
+     55,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     57,
+     61,
+     63
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     69,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     65,
+     73,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     83,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     37,
+     53,
+     67,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     55,
+     61,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     35,
+     49,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     39,
+     61,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     87,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     63,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     19,
+     41,
+     47,
+     65
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     25,
+     77,
+     89,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     41,
+     75,
+     81
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     39,
+     51,
+     63
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     49,
+     61,
+     63,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     67,
+     87
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     51,
+     73,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     47,
+     51,
+     71
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     41,
+     65,
+     67,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     69,
+     77,
+     79
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     33,
+     43,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     17,
+     35,
+     39,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     31,
+     53
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     55,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     39,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     59,
+     73,
+     77,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     29,
+     51,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     63,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     21,
+     47,
+     59,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     35,
+     53,
+     77,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     55,
+     63,
+     65,
+     69
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     55,
+     61,
+     63,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     45,
+     67,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   }
+  ],
+  "6103": [
+   {
+    "values": [
+     29,
+     45,
+     57,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     29,
+     55,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     41,
+     57,
+     65,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     69,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     23,
+     65,
+     69
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     21,
+     43
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     27,
+     33,
+     43
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     17,
+     67
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     55,
+     61,
+     65,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     41,
+     63,
+     71,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     65,
+     73,
+     75
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     31,
+     61,
+     65,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     29,
+     43,
+     61,
+     75
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     37,
+     47,
+     79
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     49,
+     51,
+     55,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     27,
+     67,
+     71,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     51,
+     55
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     59,
+     63,
+     69,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     33,
+     47,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     49,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     31,
+     41,
+     53,
+     73
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     47,
+     63,
+     69
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     67,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     49,
+     53,
+     63,
+     65
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     29,
+     47
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     59,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     61,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     47,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     39,
+     67,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     55,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     35,
+     39,
+     55,
+     59
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     17,
+     19
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     57,
+     71,
+     77,
+     83
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     29,
+     59,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     57,
+     61,
+     67
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     55,
+     59,
+     71,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     17,
+     55,
+     65
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     25,
+     39,
+     85,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     47,
+     65,
+     73
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     83,
+     89,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     43,
+     45,
+     53,
+     79
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     67,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     71,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     17,
+     29,
+     47,
+     73
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     61,
+     63,
+     73
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     69,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     83
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     91,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     33,
+     35
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     41,
+     63,
+     75,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     33,
+     47,
+     63
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     53,
+     79,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     77,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     47,
+     57,
+     81
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     37,
+     49,
+     61
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     65,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     31,
+     37,
+     39,
+     47
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     29,
+     67,
+     87,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     19,
+     31,
+     41,
+     55
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     45,
+     65,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     37,
+     71,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     53,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     63,
+     79,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     27,
+     45,
+     53,
+     57
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     33,
+     39,
+     51,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     41,
+     57,
+     61,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     47,
+     73,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     89,
+     91
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     23,
+     75,
+     93,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     41,
+     93,
+     95
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     51,
+     73
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     45,
+     65,
+     67,
+     77
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     75,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     49,
+     57,
+     67,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     27,
+     29,
+     67,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     55,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     51,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     29,
+     55,
+     75,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     25,
+     47,
+     63,
+     73
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     41,
+     51,
+     59,
+     69
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     55,
+     61,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     33,
+     59,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     53,
+     67,
+     71,
+     77
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     39,
+     51,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     63,
+     71,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     29,
+     59,
+     61,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     45,
+     55,
+     65
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     29,
+     37,
+     73
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     69,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     17,
+     29,
+     45
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     69,
+     73,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     43,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     33,
+     73,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     65,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     25,
+     47,
+     75
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     37,
+     55,
+     61,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     27,
+     61,
+     63
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     85,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     21,
+     73,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     61,
+     81,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     57,
+     69,
+     73,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     47,
+     55,
+     77,
+     79
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     65,
+     75,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     35,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     69,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     59,
+     65,
+     73,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     39,
+     67,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     67,
+     69,
+     75,
+     85
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     17,
+     61,
+     81
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     21,
+     25,
+     27,
+     79
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     51,
+     65,
+     71
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     27,
+     45,
+     83,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     81,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     39,
+     61,
+     89,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     55,
+     67,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     65,
+     75,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     13,
+     63,
+     91,
+     93
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     45,
+     61,
+     75,
+     91
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     69,
+     81,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     41,
+     69,
+     73,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     69,
+     71,
+     73
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     65,
+     67,
+     71
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     27,
+     73
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     43,
+     57,
+     71,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     63,
+     65,
+     89,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     51,
+     71,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     29,
+     39,
+     69
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     23,
+     63,
+     73
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     37,
+     87,
+     89,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     33,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     51,
+     53,
+     59
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     51
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     53,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     57,
+     77,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     81,
+     83,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     79,
+     95
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     61,
+     65,
+     73,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     77,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     63,
+     87
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     17,
+     25,
+     33,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     41,
+     69,
+     89
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     33,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     19,
+     73
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     45,
+     49,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     63,
+     73
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     59,
+     81,
+     95
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     63,
+     75
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     73,
+     77
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     41,
+     63,
+     67
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     49,
+     57
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     43,
+     79,
+     89
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     47,
+     61,
+     77,
+     79
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     73,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     35,
+     51,
+     59,
+     85
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     39,
+     75,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     67,
+     75,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     47,
+     49,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     47,
+     71,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     73,
+     83,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     37,
+     81,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     49,
+     57,
+     75
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     55,
+     65,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     37,
+     55,
+     59,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     47,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     27,
+     35,
+     41,
+     67
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     35,
+     39
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     39,
+     57,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     83,
+     91,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     25,
+     33,
+     81
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     43,
+     45,
+     83,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     41,
+     45,
+     53,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     33,
+     57,
+     93,
+     95
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     57,
+     59,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     63,
+     71,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     19,
+     63,
+     71
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     45,
+     59
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     27,
+     55,
+     67,
+     93
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     31,
+     47,
+     85,
+     89
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     45,
+     53,
+     69
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     33,
+     71,
+     77,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     29,
+     39,
+     63,
+     81,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     45,
+     53,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     35,
+     39,
+     59,
+     85
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     61,
+     67,
+     89,
+     95
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     39,
+     41
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     13,
+     29,
+     51,
+     91
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     29,
+     33,
+     35,
+     57
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     29,
+     73,
+     85,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     33,
+     57,
+     71,
+     77
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     47,
+     51,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     49,
+     77
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     37,
+     57,
+     73,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     31,
+     71,
+     89
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     49,
+     71,
+     79
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     27,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     61,
+     81,
+     97
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     63,
+     71
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     15,
+     45,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     55,
+     97
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     49,
+     89,
+     91
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     37,
+     45,
+     71,
+     85
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     45,
+     47,
+     49,
+     75,
+     87
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     85,
+     93,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     47,
+     61
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     19,
+     57,
+     85,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     55,
+     65
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     25,
+     41,
+     47,
+     77
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     53,
+     57,
+     59,
+     83
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     43,
+     67,
+     83
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     83,
+     87,
+     89
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     57,
+     63,
+     79,
+     87
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     29,
+     35,
+     83
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     21,
+     31,
+     75,
+     79
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     43,
+     45,
+     53,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     35,
+     73,
+     87
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     43,
+     61,
+     71,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     29,
+     45,
+     67,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     49,
+     75,
+     79,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     37,
+     43,
+     55,
+     85
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     65,
+     93
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     47,
+     77,
+     79
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     55,
+     65,
+     89,
+     93
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     77,
+     81,
+     91,
+     93
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     31,
+     55,
+     73,
+     97
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     39,
+     49,
+     79
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     51,
+     73,
+     85
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     37,
+     41,
+     61,
+     63,
+     81
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     43,
+     53,
+     77,
+     93
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     21,
+     95
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     19,
+     29,
+     59
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     45,
+     49
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     67,
+     79,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     23,
+     47
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     31,
+     69,
+     91
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     19,
+     55,
+     57,
+     77
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     19,
+     43,
+     61
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     55,
+     73,
+     77,
+     97
+    ],
+    "top": true,
+    "ante": 1,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     35,
+     37
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     33,
+     63,
+     75
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     49,
+     59,
+     75
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     23,
+     29,
+     41,
+     69
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     35,
+     43,
+     55,
+     61,
+     71
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     19,
+     55,
+     75,
+     83
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     15,
+     21,
+     65,
+     67
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 2,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     13,
+     21,
+     71
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     33,
+     35,
+     65,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     11,
+     15,
+     45,
+     57,
+     87
+    ],
+    "top": false,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     23,
+     43,
+     63,
+     81
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 2,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     17,
+     21,
+     57,
+     91
+    ],
+    "top": true,
+    "ante": 6,
+    "bet": 8,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     21,
+     39,
+     97
+    ],
+    "top": false,
+    "ante": 1,
+    "bet": 5,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     39,
+     53,
+     75
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     25,
+     85,
+     87
+    ],
+    "top": false,
+    "ante": 6,
+    "bet": 5,
+    "seat": 1,
+    "skin": "tiles",
+    "wording": "original",
+    "stratum": "practice"
+   },
+   {
+    "values": [
+     41,
+     45,
+     63,
+     95,
+     97
+    ],
+    "top": true,
+    "ante": 3,
+    "bet": 8,
+    "seat": 1,
+    "skin": "cards",
+    "wording": "original",
+    "stratum": "practice"
+   }
+  ]
+ },
+ "eval": [
+  {
+   "values": [
+    12,
+    14,
+    36,
+    54,
+    58
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    28,
+    52,
+    86,
+    98
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 6,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    50,
+    62,
+    86
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    50,
+    66,
+    94
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    16,
+    28,
+    70,
+    88
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    46,
+    50,
+    72
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    30,
+    58,
+    64,
+    68,
+    80
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    50,
+    56,
+    68,
+    72,
+    96
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    50,
+    70,
+    92,
+    98
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    22,
+    32,
+    52
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    44,
+    70,
+    84,
+    86
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    24,
+    28,
+    30,
+    52,
+    70
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    22,
+    54,
+    72,
+    86
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 6,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    32,
+    44,
+    78,
+    90,
+    92
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    14,
+    58,
+    78
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    54,
+    90,
+    92,
+    98
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    34,
+    38,
+    70
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    34,
+    56,
+    58,
+    92,
+    98
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    52,
+    60,
+    70,
+    74
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    18,
+    40,
+    60,
+    68
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    16,
+    20,
+    60,
+    74
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    26,
+    42,
+    48,
+    76
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    12,
+    56,
+    76,
+    94
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    30,
+    56,
+    76,
+    92,
+    94
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat2-original"
+  },
+  {
+   "values": [
+    30,
+    58,
+    78,
+    92,
+    96
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    16,
+    24,
+    28,
+    42,
+    72
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    60,
+    74,
+    82
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    12,
+    18,
+    30,
+    34,
+    56
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    18,
+    20,
+    72
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    24,
+    44,
+    46
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 6,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    30,
+    40,
+    82
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    24,
+    40,
+    72,
+    74,
+    98
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 9,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    18,
+    26,
+    84
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    16,
+    18,
+    56,
+    58
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 6,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    34,
+    40,
+    48,
+    56
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    42,
+    46,
+    70,
+    76,
+    98
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    40,
+    42,
+    82,
+    84
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    20,
+    34,
+    42,
+    94
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    24,
+    30,
+    72,
+    84,
+    92
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    16,
+    34,
+    42
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    22,
+    28,
+    88,
+    96
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    18,
+    26,
+    90
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    64,
+    66,
+    76
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    40,
+    42,
+    62
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    34,
+    70,
+    96,
+    98
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    26,
+    70,
+    80,
+    88
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 9,
+   "seat": 1,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    26,
+    52,
+    74
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    34,
+    50,
+    56,
+    60,
+    84
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 1,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat2-retold"
+  },
+  {
+   "values": [
+    18,
+    26,
+    30,
+    64,
+    96
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    36,
+    42,
+    76
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    12,
+    24,
+    26,
+    50
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    36,
+    42,
+    56,
+    90,
+    98
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    18,
+    48,
+    90
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    38,
+    68,
+    74,
+    86,
+    90
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    18,
+    30,
+    54,
+    82
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    56,
+    64,
+    86,
+    98
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    12,
+    28,
+    48,
+    50,
+    56
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    36,
+    60,
+    70,
+    92
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    24,
+    40,
+    94
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 9,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    14,
+    36,
+    38
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    26,
+    30,
+    84,
+    92
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    20,
+    64,
+    76,
+    88
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    30,
+    36,
+    94
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    32,
+    38,
+    68,
+    84
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    32,
+    42,
+    86,
+    88,
+    98
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    16,
+    52,
+    62,
+    70
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    32,
+    72,
+    74,
+    96
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    12,
+    40,
+    88
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    26,
+    28,
+    30,
+    34
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    14,
+    38,
+    44,
+    72,
+    84
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    12,
+    92,
+    94
+   ],
+   "top": false,
+   "ante": 2,
+   "bet": 9,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    32,
+    48,
+    62,
+    68
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "original",
+   "stratum": "seat1-original"
+  },
+  {
+   "values": [
+    52,
+    56,
+    64,
+    68,
+    74
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    36,
+    58,
+    94
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    36,
+    54,
+    58,
+    64
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 9,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    24,
+    28,
+    72
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    34,
+    58,
+    82
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    80,
+    82,
+    84,
+    98
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    28,
+    60,
+    80,
+    86
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    30,
+    54,
+    86,
+    92
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    20,
+    32,
+    68,
+    74
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    22,
+    34,
+    44,
+    50,
+    58
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    26,
+    58,
+    66,
+    80
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    34,
+    72,
+    94
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    24,
+    46,
+    58,
+    62
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    36,
+    46,
+    80,
+    82,
+    92
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    28,
+    46,
+    68
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    28,
+    44,
+    78,
+    82,
+    84
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    22,
+    28,
+    50
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    50,
+    62,
+    68,
+    96
+   ],
+   "top": true,
+   "ante": 2,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    36,
+    40,
+    74,
+    80
+   ],
+   "top": false,
+   "ante": 7,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    50,
+    72,
+    92
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    24,
+    36,
+    78
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    42,
+    50,
+    58,
+    82,
+    88
+   ],
+   "top": true,
+   "ante": 7,
+   "bet": 6,
+   "seat": 0,
+   "skin": "cards",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    20,
+    42,
+    44,
+    52,
+    66
+   ],
+   "top": false,
+   "ante": 4,
+   "bet": 9,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  },
+  {
+   "values": [
+    24,
+    30,
+    86,
+    88
+   ],
+   "top": true,
+   "ante": 4,
+   "bet": 3,
+   "seat": 0,
+   "skin": "tiles",
+   "wording": "retold",
+   "stratum": "seat1-retold"
+  }
+ ],
+ "start": "9164479cdfd1386a6306886d57eed644124f9a31450041b46056d8285f086a9e"
+}

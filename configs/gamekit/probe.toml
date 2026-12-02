@@ -1,0 +1,27 @@
+# Six training steps, measured before and after: where the untrained model starts at the fixed and the named
+# games, whether its answers finish and name legal moves, and what a step and a measurement cost.
+[model]
+name = "Qwen/Qwen3.5-2B"
+thinking = false
+max_completion_tokens = 400
+context_tokens = 2048
+
+[train]
+steps = 6
+answers = 8
+points_per_step = 24
+learning_rate = 3e-5
+style = "brief"
+min_reason_words = 25
+rival = "latest"
+pull = 0.5
+engine_memory = 0.35
+
+[measure]
+every = 6
+games = 12
+table_samples = 24
+named = ["kuhn", "liars-dice", "leduc-1-raise", "leduc"]
+named_every = 6
+named_samples = 16
+keep_all = true                  # one whole reply per decision point, to read how the untrained model answers
